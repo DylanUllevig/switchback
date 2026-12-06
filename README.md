@@ -4,6 +4,8 @@ A van-life dashboard for two: an offline map of everything that matters on the r
 world-news bulletin, weather and local alerts, a trip journal, photos, budget, van maintenance,
 tank gauges, a distance odometer and collectible park badges. 70s national-park-poster style.
 
+Live: https://dylanullevig.github.io/switchback/
+
 It's an installable web app (PWA). Everything you enter stays in the browser on your laptop.
 No accounts, no API keys, no build step.
 
