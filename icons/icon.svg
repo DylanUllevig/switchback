@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#2f4a3a"/>
+  <circle cx="256" cy="256" r="196" fill="#f4e7c9"/>
+  <clipPath id="c"><circle cx="256" cy="256" r="186"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect x="0" y="0" width="512" height="512" fill="#f0a94a"/>
+    <rect x="0" y="0" width="512" height="150" fill="#f7d27a"/>
+    <rect x="0" y="150" width="512" height="34" fill="#f2c14e"/>
+    <circle cx="256" cy="250" r="78" fill="#fbf2dc"/>
+    <path d="M0 512 L0 330 L110 250 L190 310 L280 210 L380 300 L440 260 L512 300 L512 512Z" fill="#a8401f"/>
+    <path d="M280 210 L305 236 L290 240 L280 230 L268 242 L256 236Z" fill="#fbf2dc"/>
+    <path d="M0 512 L0 380 L150 350 L300 392 L420 352 L512 372 L512 512Z" fill="#8c3b4a"/>
+    <path d="M0 512 L0 420 L512 410 L512 512Z" fill="#2f4a3a"/>
+    <path d="M60 300 Q160 380 256 360 Q360 340 452 420" stroke="#f2c14e" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="30 22"/>
+  </g>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#3b2416" stroke-width="12"/>
+</svg>

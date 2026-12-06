@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06",
+  "sample": true,
+  "generated": "2026-12-06T00:00:00Z",
+  "lede": "This is a placeholder showing the layout. The first real bulletin replaces it after the daily news task runs.",
+  "items": [
+    { "rank": 1, "title": "Your top story appears here", "summary": "Two or three plain sentences on what happened, written for someone who has been off-grid for a while.", "why": "One line on why it matters to you.", "category": "World", "region": "Global", "sources": [] },
+    { "rank": 2, "title": "Stories are ranked by global significance", "summary": "Politics, conflict, economy, technology and AI, science, climate and health, and culture.", "why": "So you can come back from the road and still follow the conversation.", "category": "About", "region": "Global", "sources": [] },
+    { "rank": 3, "title": "Each one links its sources", "summary": "Every item cites at least one reputable outlet you can open when you have signal.", "why": "Check anything that surprises you.", "category": "About", "region": "Global", "sources": [] }
+  ],
+  "shifts": [
+    { "title": "Slow-moving shifts live here", "summary": "Bigger trends that don't make one day's headlines, like changes in AI, energy, or politics." }
+  ],
+  "glossary": [
+    { "term": "Glossary", "meaning": "New terms and names that started showing up in the news, explained in a sentence." }
+  ]
+}

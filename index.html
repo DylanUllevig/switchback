@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Switchback</title>
+  <meta name="description" content="Our vanlife dashboard: offline map, news, weather, journal, budget and van logs.">
+  <meta name="theme-color" content="#2f4a3a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="vendor/pmtiles.js"></script>
+  <script src="vendor/protomaps-basemaps.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .29  0 0 0 0 .17  0 0 0 0 .11  0 0 0 .55 0"/></filter>
+  </svg>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="shell">
+    <aside class="rail" aria-label="Main">
+      <a class="brand" href="#/home" aria-label="Switchback home">
+        <span class="brand-sun" aria-hidden="true"></span>
+        <span class="brand-word">Switchback</span>
+      </a>
+      <nav class="nav" id="nav"></nav>
+      <div class="rail-foot">
+        <span class="net" id="net-pill">online</span>
+      </div>
+    </aside>
+    <main id="view" class="view" tabindex="-1"></main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
