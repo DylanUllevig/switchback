@@ -1,17 +1,219 @@
 {
   "date": "2026-12-06",
-  "sample": true,
-  "generated": "2026-12-06T00:00:00Z",
-  "lede": "This is a placeholder showing the layout. The first real bulletin replaces it after the daily news task runs.",
+  "generated": "2026-12-06T19:25:25Z",
+  "lede": "The US-Iran war keeps Hormuz ablaze while Israel's Gadi Eisenkot moves to unseat Netanyahu and an AI-led sell-off meets a shrinking US job market.",
   "items": [
-    { "rank": 1, "title": "Your top story appears here", "summary": "Two or three plain sentences on what happened, written for someone who has been off-grid for a while.", "why": "One line on why it matters to you.", "category": "World", "region": "Global", "sources": [] },
-    { "rank": 2, "title": "Stories are ranked by global significance", "summary": "Politics, conflict, economy, technology and AI, science, climate and health, and culture.", "why": "So you can come back from the road and still follow the conversation.", "category": "About", "region": "Global", "sources": [] },
-    { "rank": 3, "title": "Each one links its sources", "summary": "Every item cites at least one reputable outlet you can open when you have signal.", "why": "Check anything that surprises you.", "category": "About", "region": "Global", "sources": [] }
+    {
+      "rank": 1,
+      "title": "The US-Iran war grinds on in the Strait of Hormuz",
+      "summary": "Iran's Revolutionary Guard said five to six oil tankers caught fire trying to transit the Strait of Hormuz, a day after a US F-16 went down near Oman's coast; the pilot was rescued and the Pentagon is treating it as a likely shootdown. The US continues to blockade Iranian ports, and Pakistan has offered to host US-Iran talks in Islamabad. Saudi Arabia, Iran and four other regional powers met in Doha on Sunday and called for intensified diplomacy.",
+      "why": "Hormuz carries a large share of the world's oil, so the war is the biggest single driver of fuel prices and Middle East risk right now.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran"
+        },
+        {
+          "name": "Al Jazeera live",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Eisenkot moves to end the Netanyahu era in Israel",
+      "summary": "Former military chief Gadi Eisenkot faced a Sunday midnight deadline to form a government after the October 27 election left neither bloc with a 61-seat majority; CNN reports he has announced a new government, though challenges remain. His bloc holds about 47 of 120 seats, so he is relying on abstentions or outside support, including Arab-led parties, and talks with ultra-Orthodox UTJ over military conscription are unresolved.",
+      "why": "If it survives a Knesset confidence vote, Benjamin Netanyahu would be out of office, though Eisenkot's positions on Gaza and Iran are broadly similar.",
+      "category": "Politics",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "RTE",
+          "url": "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+        },
+        {
+          "name": "CNN via KTVZ",
+          "url": "https://ktvz.com/news/national-world/cnn-world/2026/12/06/netanyahu-on-course-to-be-ousted-as-gadi-eiseknot-announces-new-government-but-challenges-remain/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "AI stocks slide as US jobs shrink and a Fed hike looms",
+      "summary": "On Friday the S&P 500 fell 1.5% and the Nasdaq 2.4% on doubts that AI spending will pay off, with Nvidia among the heaviest losers. The November jobs report showed payrolls down 6,000 and unemployment at 4.0%. The Federal Reserve is still widely expected to raise rates a quarter point on December 9, to 4.00-4.25%, because inflation (3.8% on its preferred gauge) remains high.",
+      "why": "Rising rates with a weakening job market is a squeeze on borrowing costs, savings and spending.",
+      "category": "Economy",
+      "region": "US",
+      "sources": [
+        {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+        },
+        {
+          "name": "BLS",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "name": "ABC News/AP",
+          "url": "https://abcnews.com/Business/wireStory/trump-federal-reserve-chair-warsh-reached-praise-economic-138649901"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Tech giants and the NSA warn AI is weakening encryption",
+      "summary": "OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare jointly urged organisations to speed up the move to post-quantum cryptography, and the NSA, CISA and the US cyber director said AI firms had disclosed discoveries affecting some cryptographic systems in use. Officials say there is no immediate widespread threat, and the specific findings have not been made public.",
+      "why": "The unusually urgent tone suggests AI may shorten the timeline before today's encryption, which protects banking and messaging, becomes vulnerable.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Russia pounds Ukraine as the West presses for talks",
+      "summary": "Russian strikes killed five and injured 40 in Ukraine's Zaporizhzhia region over a day, including a drone hit near a Christmas tree, after a Friday-night barrage of 123 drones and 25 cruise missiles. Kyiv was hit five days running. Ukraine, European, EU and NATO officials, after meeting US envoys, said they are ready for peace talks and asked Russia to set a date.",
+      "why": "Nearly four years in, the war is escalating in the air even as diplomacy restarts.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
+        },
+        {
+          "name": "ABC News/AP",
+          "url": "https://abcnews.com/International/wireStory/russian-airstrikes-ukraines-zaporizhzhia-wound-24-people-138703830"
+        },
+        {
+          "name": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-polytics/4191899-us-ukraine-eu-and-nato-declare-readiness-for-talks-with-russia.html"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Shutdown deadline: Congress fights over Iran war money",
+      "summary": "US government funding runs out December 11, and the main obstacle is whether to include funding for the Iran war. Some Senate Democrats want to bar war funds until Congress authorizes the conflict. A lapse would be the fourth shutdown of Trump's second term.",
+      "why": "Past shutdowns have closed or cut services at national parks and other federal lands, which matters on the road.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
+        },
+        {
+          "name": "Punchbowl News",
+          "url": "https://punchbowl.news/article/senate/senate-democrats-iran-funding/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Kabila-led rebels push toward Uvira in eastern Congo",
+      "summary": "Fighting between Congo's army and the FRN, a rebel movement led by former President Joseph Kabila and linked to M23, has spread across South Kivu toward the lakeside town of Uvira near Burundi. The IRC says at least 1,725 people, mostly children, have fled into Burundi since Monday.",
+      "why": "A second fall of Uvira would deepen one of the world's largest displacement crises and strain regional peace efforts.",
+      "category": "Conflict",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "US military carries out first execution since 1961",
+      "summary": "The Army executed Nidal Hasan by firing squad at Fort Hood on Saturday for the 2009 shooting that killed 13 and wounded more than 30. The Supreme Court declined to halt it without noted dissent.",
+      "why": "It revives military executions after 65 years and is likely to renew legal fights over the death penalty.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+        },
+        {
+          "name": "PBS NewsHour/AP",
+          "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Gambia's Barrow wins a contested third term",
+      "summary": "President Adama Barrow won about 39% of the vote to roughly 34% for Ousainou Darboe, the electoral commission said Sunday. Observers called the vote peaceful, but Barrow faced criticism for running again after promising a two-term limit.",
+      "why": "It is another test of term limits in West Africa, where frustration over living costs is driving migration toward Europe.",
+      "category": "Politics",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "AP via News4Jax",
+          "url": "https://www.news4jax.com/news/world/2026/12/06/president-adama-barrow-secures-controversial-third-term-in-gambias-election/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Tunnel fire in China kills 26",
+      "summary": "A truck caught fire late Friday in the 2.4-km Jikeng tunnel on an expressway in Fujian province, filling it with smoke and killing 26 people, most of them on a bus behind it. China's State Council will oversee the investigation.",
+      "why": "It is the world's deadliest road tunnel fire in years and will likely tighten tunnel safety rules.",
+      "category": "World",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years"
+        },
+        {
+          "name": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
+        }
+      ]
+    }
   ],
   "shifts": [
-    { "title": "Slow-moving shifts live here", "summary": "Bigger trends that don't make one day's headlines, like changes in AI, energy, or politics." }
+    {
+      "title": "Record El Nino through early 2027",
+      "summary": "The WMO says this El Nino is the strongest since records began in 1950, expected to peak in December-January and persist through March. It is already driving deadly floods in Ecuador and Peru, and typically brings a wetter winter to the US southern tier."
+    },
+    {
+      "title": "A wartime oil and rate environment",
+      "summary": "The US blockade of Iranian ports keeps Brent crude around $90 a barrel, and the Fed is raising rates while the 10-year Treasury yield sits near 5%. Expect expensive fuel and borrowing for the foreseeable future."
+    },
+    {
+      "title": "The race to post-quantum encryption",
+      "summary": "Governments and big tech now say AI, not just quantum computers, threatens current encryption, and the UK has set 2031 for priority migration. Most people will see this only as software updates, so keep devices updating automatically."
+    }
   ],
   "glossary": [
-    { "term": "Glossary", "meaning": "New terms and names that started showing up in the news, explained in a sentence." }
+    {
+      "term": "FRN",
+      "meaning": "Front for the Refoundation of the Nation, Joseph Kabila's rebel movement in eastern Congo, which Kinshasa says continues the AFC-M23 coalition."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "meaning": "Encryption methods designed to resist attacks by quantum computers, standardised by the US NIST."
+    },
+    {
+      "term": "UTJ",
+      "meaning": "United Torah Judaism, an ultra-Orthodox Israeli party whose seven seats are a swing factor in coalition talks."
+    }
   ]
 }
