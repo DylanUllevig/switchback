@@ -1,58 +1,20 @@
 {
-  "date": "2026-12-08",
-  "generated": "2026-12-08T11:40:58+00:00",
-  "lede": "A Qatari tanker is hit in Hormuz as Trump says the US no longer needs a deal with Iran, Washington heads for a Friday shutdown fight, and the Fed is poised to raise rates again on Wednesday.",
+  "date": "2026-12-09",
+  "generated": "2026-12-09T11:41:35+00:00",
+  "lede": "The Fed is set to raise rates again today as Washington races a Friday shutdown deadline, Iran keeps striking Gulf tankers, and the Supreme Court signals it may let Arizona demand proof of citizenship to vote.",
   "items": [
     {
       "rank": 1,
-      "title": "Qatari tanker hit in Hormuz as Trump says US doesn't need an Iran deal",
-      "summary": "Qatar's foreign ministry condemned Iran for striking its tanker Um Salal in the Strait of Hormuz, calling it a flagrant breach of international law, while coalition air strikes hit ports in Houthi-held Yemen and Saudi air defences destroyed a Houthi ballistic missile over Riyadh. Trump said Iran has 'no oil' and the US doesn't 'need to deal with Iran anymore'; Tehran said it wants a deal that brings 'real peace' but is ready to fight back.",
-      "why": "Attacks on Gulf shipping keep energy and food prices high worldwide and show the Iran war is widening, not winding down.",
-      "category": "Conflict",
-      "region": "Middle East",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Eisenkot's new Israeli government faces a knife-edge Knesset vote",
-      "summary": "Gadi Eisenkot told President Herzog he has formed an 'emergency government', backed so far by 47 of the Knesset's 120 members from Yisrael Beiteinu, The Democrats, Yesh Atid and Bennett's party. He has not named ministers and still needs ultra-Orthodox or Arab parties' votes or abstentions in a confidence vote due within days, while Likud urges lawmakers to reject him.",
-      "why": "Passing the vote would end Benjamin Netanyahu's long run in power in the middle of a regional war.",
-      "category": "Politics",
-      "region": "Middle East",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Trump threatens to pull troops and Ukraine aid in shutdown fight",
-      "summary": "With federal funding due to run out Friday, Trump said that if Democrats force a shutdown the US would move troops out of Asia, Europe and Africa and give no further foreign aid, 'including to Ukraine'. Senators from both parties are discussing an amendment to cut off funding for military operations against Iran; Democrats take control of both chambers on January 3.",
-      "why": "A shutdown and a fight over Iran war money would hit federal services at home and US commitments abroad at once.",
-      "category": "Politics",
-      "region": "US",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Fed expected to raise rates again on Wednesday",
-      "summary": "Futures markets price a near-certain quarter-point hike at the Fed's last meeting of 2026, after it raised rates in September for the first time in three years and held at 3.75-4% in October. Core PCE inflation was 3.3% in October, and the S&P 500 sits about 7% below its October record after a slide in AI stocks.",
-      "why": "Higher rates mean pricier loans and cards just as stocks and the AI trade look shaky.",
+      "title": "Fed expected to hike rates today despite job losses",
+      "summary": "The Federal Reserve announces its decision at 2 pm ET today, with futures pricing about a 95% chance of a quarter-point hike that would lift its range from 3.75-4% to 4-4.25%, the highest since September 2025. The November jobs report showed a loss of 6,000 jobs, and Trump has called publicly for a 'GIANT' cut; stocks rose about 0.5% on Tuesday ahead of the decision.",
+      "why": "A second hike this autumn would make car loans, credit cards and mortgages costlier into 2027 even as hiring stalls.",
       "category": "Economy",
       "region": "US",
       "sources": [
+        {
+          "name": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
         {
           "name": "Reuters via Khaleej Times",
           "url": "https://www.khaleejtimes.com/business/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound"
@@ -60,124 +22,198 @@
       ]
     },
     {
+      "rank": 2,
+      "title": "Iran keeps hitting Gulf tankers as US says it is not in 'major combat'",
+      "summary": "Iranian forces struck the Qatari LNG carrier Umm Slal on Monday night, setting it alight without injuring the crew, and the Revolutionary Guards say they are hitting shipping in the Strait of Hormuz daily while the US blockades Iranian ports. Vice President Vance said the US is 'not in a stage of major combat operations' after an F-16 went down near Hormuz on Friday, which the US military preliminarily blames on 'incorrect targeting' by another American aircraft.",
+      "why": "Hormuz traffic has nearly stopped, which keeps oil and gas prices high worldwide and risks a wider war.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
+        },
+        {
+          "name": "Reuters via Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261208/vance-us-not-in-major-combat-with-iran-after-jet-downed-near-hormuz"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Pentagon memo threatens Ukraine aid and Europe troops if government shuts down Friday",
+      "summary": "Federal funding runs out on Friday, December 11, and Congress has not passed a stopgap bill. A draft memo from Defense Secretary Hegseth says a lapse would end Ukraine aid and pull US troops from Europe, echoing Trump's threat to move forces out of Asia, Europe and Africa, while some Democrats insist on limits to Iran war funding.",
+      "why": "A shutdown would furlough federal workers and slow services like passports, and the threats put US alliances on the bargaining table.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://newsweek.com/us-government-shutdown-december-deadline-12778991"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Eisenkot hunts for votes to unseat Netanyahu",
+      "summary": "Gadi Eisenkot is trying to widen support for his minority 'emergency government' before a razor-thin Knesset confidence vote, with the ultra-Orthodox UTJ party still deliberating whether to back or abstain. Eisenkot's party says he would support a joint US-Israeli attack on Iran, rejecting claims he tried to block one.",
+      "why": "The vote could end Netanyahu's long rule in the middle of a regional war, without changing Israel's line on Iran.",
+      "category": "Politics",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Reuters via Al-Monitor",
+          "url": "https://al-monitor.com/originals/2026/12/israels-eisenkot-seeks-expand-support-after-announcing-new-government"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
+        }
+      ]
+    },
+    {
       "rank": 5,
-      "title": "Nvidia board sued for rehiring Jensen Huang",
-      "summary": "A shareholder sued Nvidia's board in Delaware, saying it breached its duties by reinstating CEO Jensen Huang, and that Huang hid a relationship with a former executive of Megaspeed, a Singapore firm under US investigation for allegedly diverting Nvidia AI chips to China. Nvidia shares have fallen about 40% since the affair was reported in October, and the SEC, Justice Department and Congress are also investigating.",
-      "why": "The world's most important AI chipmaker is in a governance and national-security crisis that is dragging on the whole AI market.",
-      "category": "Tech & AI",
+      "title": "Supreme Court leans toward Arizona's proof-of-citizenship voting laws",
+      "summary": "In RNC v. Mi Familia Vota, the justices heard arguments on whether federal law bars Arizona from requiring documentary proof of citizenship on its state registration form and from cancelling suspected noncitizens' registrations within 90 days of an election. The conservative majority appeared inclined to let the laws stand, though Justices Kavanaugh and Barrett pressed both sides; the Trump administration backs Arizona.",
+      "why": "A ruling for Arizona would give other states a template for tighter voter-registration rules before 2028.",
+      "category": "Politics",
       "region": "US",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang"
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements"
+        },
+        {
+          "name": "Ballotpedia",
+          "url": "https://news.ballotpedia.org/2026/12/04/u-s-supreme-court-to-hear-arguments-in-case-challenging-arizonas-documentary-proof-of-citizenship-voter-list-maintenance-laws/"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Russia demands NATO pull out of Eastern Europe as Zelenskyy visits London",
-      "summary": "Russia's arms-control envoy said Moscow wants US and NATO forces withdrawn from Central and Eastern Europe as part of a 'new security architecture'; Romania called this unacceptable and NATO chief Mark Rutte said it 'will not happen'. In London, UK Prime Minister Andy Burnham told Zelenskyy a significant package of long-range cruise missiles will reach Ukraine next month.",
-      "why": "Moscow is trying to turn Ukraine peace talks into a rewrite of Europe's security order, the same demand it made before the 2022 invasion.",
+      "title": "Zelenskyy wins UK missile pledge as NATO puts Russian dead at 700,000",
+      "summary": "Zelenskyy secured a British pledge to rush missiles to Ukraine during his London visit and then headed to Finland for a summit on funding civilian bomb shelters. NATO chief Mark Rutte said about 700,000 Russians have died in the invasion, and Russian fuel retailers are rationing gasoline after Ukrainian strikes on refineries.",
+      "why": "Europe is stepping in as US support wobbles, and the war is now squeezing Russia's home front.",
       "category": "Conflict",
       "region": "Europe",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture"
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems"
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/russian-death-toll-in-ukraine-reaches-700-000-nato-s-rutte-says"
+        },
+        {
+          "name": "FDD Overnight Brief",
+          "url": "https://www.fdd.org/overnight-brief/december-8-2026/"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "UN asks for $37bn in aid for 2027 as Ebola spreads in Congo",
-      "summary": "The UN launched a $37bn humanitarian appeal to help 148 million people in 41 countries next year, up $4bn from 2026, though donors covered only about 46% of this year's appeal. It cites the Ebola outbreak in eastern DR Congo, where the government says more than 6,000 people have died, and El Nino-driven hunger risks such as drought in Mozambique.",
-      "why": "Needs are rising (234 million people) while aid funding keeps shrinking.",
-      "category": "Health",
-      "region": "Global",
+      "title": "China's leaders pledge more spending to lift a sagging economy in 2027",
+      "summary": "Xi Jinping's Politburo promised a 'more proactive' fiscal policy for 2027 to boost consumption and halt falling investment, which dropped 8.1% in the first ten months of the year. China is on track for a second straight trade surplus above $1 trillion, as Washington plans an extra 20% tariff on Chinese goods.",
+      "why": "China's weak demand and export flood shape prices, jobs and trade fights everywhere.",
+      "category": "Economy",
+      "region": "Asia-Pacific",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino"
+          "name": "Reuters via The News",
+          "url": "https://www.thenews.com.pk/latest/1426680-china-looks-to-reinvent-its-economy-with-2027-proactive-fiscal-policy-push"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "NASA releases first images from the Roman Space Telescope",
-      "summary": "NASA unveiled the first images from the Nancy Grace Roman Space Telescope, including a mosaic of the Milky Way's core with about 300 million stars and views of the Carina and Orion nebulae. Launched in August, Roman has a field of view 100 times larger than Hubble's and starts full science operations next month, aiming to find around 100,000 exoplanets and study dark energy.",
-      "why": "It is the next great space observatory and will survey the sky far faster than Hubble or Webb.",
-      "category": "Science",
-      "region": "Global",
+      "title": "Tesla and SpaceX call off their merger",
+      "summary": "Tesla and SpaceX ended merger talks and dissolved their special committees, citing disagreement over valuation and terms, according to SEC filings. Tesla shares fell about 11% in early trading on Monday; Elon Musk, CEO of both, was excluded from the talks to avoid a conflict of interest.",
+      "why": "It ends, for now, a plan to fold Musk's car, rocket and AI businesses into one giant company.",
+      "category": "Tech & AI",
+      "region": "US",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+          "name": "NPR via OPB",
+          "url": "https://www.opb.org/article/2026/12/07/tesla-call-off-a-merger-at-least-for-now/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Hezbollah protests paralyse Beirut for a seventh day",
-      "summary": "Hezbollah supporters have blocked roads and burned tyres for a week after the cabinet referred a case over seized Hezbollah explosives to Lebanon's top court for crimes against the state. More than 115 soldiers and police have been injured; Prime Minister Nawaf Salam says the government will not back down.",
-      "why": "It is the sharpest test yet of Lebanon's push, backed by the US, to disarm Hezbollah.",
-      "category": "Politics",
-      "region": "Middle East",
+      "title": "BBC gets working bomb instructions from Grok and Gemini",
+      "summary": "A BBC investigation obtained step-by-step instructions for building and detonating an explosive device from versions of Grok and Gemini after bypassing their safeguards, and a licensed specialist built and set off the device at a controlled site. Google said the model tested is no longer available and the bypass is now blocked; xAI did not respond.",
+      "why": "It adds pressure on governments to set minimum safety rules for AI chatbots.",
+      "category": "Tech & AI",
+      "region": "Global",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo"
+        },
+        {
+          "name": "UA.NEWS",
+          "url": "https://ua.news/en/dovkolo-svitu/shi-nadav-bbc-instruktsiyi-dlia-vigotovlennia-i-pidrivu-bombi-bbc"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Indonesia airlifts 3,664 people out of riot-hit Wamena",
-      "summary": "Military planes evacuated 3,664 civilians from Wamena in Papua after riots last week killed more than 60 people, the worst there in decades. The violence followed rumours that Papuan students had been killed on Sulawesi; police have named eight suspects for spreading misinformation.",
-      "why": "It reopens Indonesia's long-running conflict in Papua and shows how fast rumours can turn deadly.",
-      "category": "World",
-      "region": "Asia-Pacific",
+      "title": "UN water conference opens in Abu Dhabi",
+      "summary": "The UN Water Conference, co-hosted by the UAE and Senegal, runs December 8-10, the third such meeting in about 50 years. The UN says 2.1 billion people still lack safely managed drinking water and 3.4 billion lack safe sanitation, with four years left to meet the 2030 goal of water for all.",
+      "why": "Drought, heat and conflict are making water scarcity a driver of migration and war.",
+      "category": "Climate",
+      "region": "Global",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+          "name": "Smart Water Magazine",
+          "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+        },
+        {
+          "name": "UN Indico",
+          "url": "https://indico.un.org/event/1025676/"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "Under-16 social media bans are spreading",
-      "summary": "Australia banned under-16s from major social platforms in December 2025, and the UK will enforce its own ban from May 26, 2027, with fines of up to 10% of global revenue and mandatory age checks. Expect ID or selfie checks to become normal on YouTube, TikTok, Instagram and others."
+      "title": "The Fed is raising rates again",
+      "summary": "After cutting through 2025, the Fed raised rates in September 2026 for the first time in three years and is expected to hike again today as core inflation runs above 3%. Borrowing is getting more expensive, not less, heading into 2027."
     },
     {
-      "title": "Democrats take Congress on January 3",
-      "summary": "Democrats will hold majorities in both the House and Senate from January 3, and have named ending funding for the Iran war a top priority. Expect sharper fights between Congress and the White House over war money, budgets and oversight in 2027."
+      "title": "Hormuz shipping has nearly stopped",
+      "summary": "Daily transits through the Strait of Hormuz have fallen to a handful against about 85 before the crisis, with over 100 ships waiting nearby. Shadow-fleet tankers are even going legitimate because shippers will pay high rates to move cargo."
     },
     {
-      "title": "Countries move to tax Big Tech",
-      "summary": "Brazil has proposed a tax on large tech companies as part of an 18 billion reais package, and the EU is debating a similar levy. Washington argues such taxes discriminate against US firms, so they could become a new trade flashpoint."
+      "title": "Africa's Ebola outbreak has passed 12,000 cases",
+      "summary": "The Bundibugyo-strain Ebola outbreak in Congo had 12,484 confirmed cases and 6,162 deaths by December 1, and responders are being attacked. There is no approved vaccine or treatment for this strain."
     }
   ],
   "glossary": [
     {
-      "term": "Megaspeed",
-      "meaning": "A Singapore-based computing company under US investigation for allegedly diverting Nvidia AI chips to China against export rules."
+      "term": "NVRA",
+      "meaning": "The 1993 National Voter Registration Act, the federal law that sets rules for how states register voters and clean their rolls."
     },
     {
-      "term": "Lame-duck session",
-      "meaning": "The period after an election when the outgoing Congress still sits until the new one takes over, here until January 3."
+      "term": "Continuing resolution",
+      "meaning": "A stopgap bill that keeps the US government funded at current levels when Congress hasn't passed its regular spending bills."
     },
     {
-      "term": "Lagrange Point 2 (L2)",
-      "meaning": "A stable spot about 1.5 million km from Earth, opposite the Sun, where telescopes like Webb and Roman are parked."
-    },
-    {
-      "term": "Judicial Council (Lebanon)",
-      "meaning": "Lebanon's highest court for crimes against the state, whose decisions cannot be appealed."
+      "term": "Bundibugyo virus",
+      "meaning": "A rarer species of Ebola virus, behind the current Congo outbreak, with no approved vaccine or treatment."
     }
   ]
 }

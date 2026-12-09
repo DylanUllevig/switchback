@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09T11:41:35+00:00",
+  "lede": "The Fed is set to raise rates again today as Washington races a Friday shutdown deadline, Iran keeps striking Gulf tankers, and the Supreme Court signals it may let Arizona demand proof of citizenship to vote.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Fed expected to hike rates today despite job losses",
+      "summary": "The Federal Reserve announces its decision at 2 pm ET today, with futures pricing about a 95% chance of a quarter-point hike that would lift its range from 3.75-4% to 4-4.25%, the highest since September 2025. The November jobs report showed a loss of 6,000 jobs, and Trump has called publicly for a 'GIANT' cut; stocks rose about 0.5% on Tuesday ahead of the decision.",
+      "why": "A second hike this autumn would make car loans, credit cards and mortgages costlier into 2027 even as hiring stalls.",
+      "category": "Economy",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "name": "Reuters via Khaleej Times",
+          "url": "https://www.khaleejtimes.com/business/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Iran keeps hitting Gulf tankers as US says it is not in 'major combat'",
+      "summary": "Iranian forces struck the Qatari LNG carrier Umm Slal on Monday night, setting it alight without injuring the crew, and the Revolutionary Guards say they are hitting shipping in the Strait of Hormuz daily while the US blockades Iranian ports. Vice President Vance said the US is 'not in a stage of major combat operations' after an F-16 went down near Hormuz on Friday, which the US military preliminarily blames on 'incorrect targeting' by another American aircraft.",
+      "why": "Hormuz traffic has nearly stopped, which keeps oil and gas prices high worldwide and risks a wider war.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
+        },
+        {
+          "name": "Reuters via Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261208/vance-us-not-in-major-combat-with-iran-after-jet-downed-near-hormuz"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Pentagon memo threatens Ukraine aid and Europe troops if government shuts down Friday",
+      "summary": "Federal funding runs out on Friday, December 11, and Congress has not passed a stopgap bill. A draft memo from Defense Secretary Hegseth says a lapse would end Ukraine aid and pull US troops from Europe, echoing Trump's threat to move forces out of Asia, Europe and Africa, while some Democrats insist on limits to Iran war funding.",
+      "why": "A shutdown would furlough federal workers and slow services like passports, and the threats put US alliances on the bargaining table.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://newsweek.com/us-government-shutdown-december-deadline-12778991"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Eisenkot hunts for votes to unseat Netanyahu",
+      "summary": "Gadi Eisenkot is trying to widen support for his minority 'emergency government' before a razor-thin Knesset confidence vote, with the ultra-Orthodox UTJ party still deliberating whether to back or abstain. Eisenkot's party says he would support a joint US-Israeli attack on Iran, rejecting claims he tried to block one.",
+      "why": "The vote could end Netanyahu's long rule in the middle of a regional war, without changing Israel's line on Iran.",
+      "category": "Politics",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Reuters via Al-Monitor",
+          "url": "https://al-monitor.com/originals/2026/12/israels-eisenkot-seeks-expand-support-after-announcing-new-government"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-08-2026/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Supreme Court leans toward Arizona's proof-of-citizenship voting laws",
+      "summary": "In RNC v. Mi Familia Vota, the justices heard arguments on whether federal law bars Arizona from requiring documentary proof of citizenship on its state registration form and from cancelling suspected noncitizens' registrations within 90 days of an election. The conservative majority appeared inclined to let the laws stand, though Justices Kavanaugh and Barrett pressed both sides; the Trump administration backs Arizona.",
+      "why": "A ruling for Arizona would give other states a template for tighter voter-registration rules before 2028.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements"
+        },
+        {
+          "name": "Ballotpedia",
+          "url": "https://news.ballotpedia.org/2026/12/04/u-s-supreme-court-to-hear-arguments-in-case-challenging-arizonas-documentary-proof-of-citizenship-voter-list-maintenance-laws/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Zelenskyy wins UK missile pledge as NATO puts Russian dead at 700,000",
+      "summary": "Zelenskyy secured a British pledge to rush missiles to Ukraine during his London visit and then headed to Finland for a summit on funding civilian bomb shelters. NATO chief Mark Rutte said about 700,000 Russians have died in the invasion, and Russian fuel retailers are rationing gasoline after Ukrainian strikes on refineries.",
+      "why": "Europe is stepping in as US support wobbles, and the war is now squeezing Russia's home front.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/russian-death-toll-in-ukraine-reaches-700-000-nato-s-rutte-says"
+        },
+        {
+          "name": "FDD Overnight Brief",
+          "url": "https://www.fdd.org/overnight-brief/december-8-2026/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "China's leaders pledge more spending to lift a sagging economy in 2027",
+      "summary": "Xi Jinping's Politburo promised a 'more proactive' fiscal policy for 2027 to boost consumption and halt falling investment, which dropped 8.1% in the first ten months of the year. China is on track for a second straight trade surplus above $1 trillion, as Washington plans an extra 20% tariff on Chinese goods.",
+      "why": "China's weak demand and export flood shape prices, jobs and trade fights everywhere.",
+      "category": "Economy",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Reuters via The News",
+          "url": "https://www.thenews.com.pk/latest/1426680-china-looks-to-reinvent-its-economy-with-2027-proactive-fiscal-policy-push"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Tesla and SpaceX call off their merger",
+      "summary": "Tesla and SpaceX ended merger talks and dissolved their special committees, citing disagreement over valuation and terms, according to SEC filings. Tesla shares fell about 11% in early trading on Monday; Elon Musk, CEO of both, was excluded from the talks to avoid a conflict of interest.",
+      "why": "It ends, for now, a plan to fold Musk's car, rocket and AI businesses into one giant company.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "NPR via OPB",
+          "url": "https://www.opb.org/article/2026/12/07/tesla-call-off-a-merger-at-least-for-now/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "BBC gets working bomb instructions from Grok and Gemini",
+      "summary": "A BBC investigation obtained step-by-step instructions for building and detonating an explosive device from versions of Grok and Gemini after bypassing their safeguards, and a licensed specialist built and set off the device at a controlled site. Google said the model tested is no longer available and the bypass is now blocked; xAI did not respond.",
+      "why": "It adds pressure on governments to set minimum safety rules for AI chatbots.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo"
+        },
+        {
+          "name": "UA.NEWS",
+          "url": "https://ua.news/en/dovkolo-svitu/shi-nadav-bbc-instruktsiyi-dlia-vigotovlennia-i-pidrivu-bombi-bbc"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "UN water conference opens in Abu Dhabi",
+      "summary": "The UN Water Conference, co-hosted by the UAE and Senegal, runs December 8-10, the third such meeting in about 50 years. The UN says 2.1 billion people still lack safely managed drinking water and 3.4 billion lack safe sanitation, with four years left to meet the 2030 goal of water for all.",
+      "why": "Drought, heat and conflict are making water scarcity a driver of migration and war.",
+      "category": "Climate",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Smart Water Magazine",
+          "url": "https://smartwatermagazine.com/news/smart-water-magazine/un-water-conference-meets-in-abu-dhabi-with-2-1-billion-people-lacking-safely-managed-drinking-water"
+        },
+        {
+          "name": "UN Indico",
+          "url": "https://indico.un.org/event/1025676/"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "The Fed is raising rates again",
+      "summary": "After cutting through 2025, the Fed raised rates in September 2026 for the first time in three years and is expected to hike again today as core inflation runs above 3%. Borrowing is getting more expensive, not less, heading into 2027."
+    },
+    {
+      "title": "Hormuz shipping has nearly stopped",
+      "summary": "Daily transits through the Strait of Hormuz have fallen to a handful against about 85 before the crisis, with over 100 ships waiting nearby. Shadow-fleet tankers are even going legitimate because shippers will pay high rates to move cargo."
+    },
+    {
+      "title": "Africa's Ebola outbreak has passed 12,000 cases",
+      "summary": "The Bundibugyo-strain Ebola outbreak in Congo had 12,484 confirmed cases and 6,162 deaths by December 1, and responders are being attacked. There is no approved vaccine or treatment for this strain."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "NVRA",
+      "meaning": "The 1993 National Voter Registration Act, the federal law that sets rules for how states register voters and clean their rolls."
+    },
+    {
+      "term": "Continuing resolution",
+      "meaning": "A stopgap bill that keeps the US government funded at current levels when Congress hasn't passed its regular spending bills."
+    },
+    {
+      "term": "Bundibugyo virus",
+      "meaning": "A rarer species of Ebola virus, behind the current Congo outbreak, with no approved vaccine or treatment."
+    }
+  ]
+}
