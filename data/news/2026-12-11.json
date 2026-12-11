@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-11T11:41:24+00:00",
+  "lede": "Gadi Eisenkot took power in Israel and ended the Netanyahu era as Wall Street fell 3% on sticky inflation and AI jitters, with a US shutdown deadline arriving tonight.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
+      "summary": "The Knesset approved Gadi Eisenkot's minority government 58-50 on Thursday, with 11 abstentions; Ra'am backed him and the Joint List's 11 lawmakers abstained, letting him govern without an absolute majority. Netanyahu, who held power for 19 years in total, moves to the opposition while still facing corruption charges. Eisenkot named Avigdor Lieberman defence minister and Yair Lapid foreign minister.",
+      "why": "Israel has its first non-Netanyahu government since 2022, and it has promised an October 7 inquiry within a week while saying it sees no imminent need to resume strikes on Iran.",
+      "category": "Politics",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        },
+        {
+          "name": "Haaretz",
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Stocks drop about 3% as inflation sticks and an AI data center stalls",
+      "summary": "The Dow fell about 1,587 points (3.1%) on Thursday, with the S&P 500 down 2.9% and the Nasdaq down 3.0%. November consumer prices slipped 0.1% but annual inflation held at 3.7%, a day after the Fed raised rates. British cloud firm Nscale paused a large West Virginia data center for Anthropic while it seeks financing, and Nvidia, AMD and Intel fell 5-7%.",
+      "why": "It was one of the year's worst days for markets and fed worries that both higher rates and the AI spending boom are running into limits.",
+      "category": "Economy",
+      "region": "US",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Shutdown deadline hits tonight as Senate plans vote on House stopgap",
+      "summary": "Federal funding runs out at the end of Friday. The House passed a stopgap 344-74 on Wednesday that funds most of the government to March 19 with no limits on the Iran war; Senate Democrats blocked a procedural vote that night, and Majority Leader John Thune said the Senate will vote on the House bill Friday.",
+      "why": "A lapse would furlough federal workers and pause many services heading into the holidays.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "US blockade has cost Iran more than $35 billion in oil sales, CENTCOM says",
+      "summary": "Adm. Brad Cooper said the US naval blockade has stopped Iranian seaborne oil exports since late summer and cut more than $35 billion in revenue, $10 billion more than his October estimate, leaving Iran facing a 2027 budget with no oil income. Iran shut its government for a day on Wednesday to save fuel as its currency hit a record low.",
+      "why": "The war that began in February is now mainly an economic siege, and its outcome may hinge on how long Iran's economy can hold.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3016002"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Time names Anthropic CEO Dario Amodei 2026 Person of the Year",
+      "summary": "Time picked Amodei, head of the company behind the Claude models, saying AI's fast-growing capabilities drove the year's biggest stories. The magazine noted rising pressure to rein in AI after test incidents this year, and Amodei has said he would back slowing the race if limits apply industry-wide.",
+      "why": "It marks AI's shift from tech story to the central political and economic issue, a year after Time honored the 'Architects of AI' as a group.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+        },
+        {
+          "name": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/2026/12/10/time-magazine-names-its-person-of-the-year-for-2026/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "US and China to extend trade truce before Trump-Xi meeting at G20",
+      "summary": "Trump said Thursday the US and China will extend their trade truce, under which both sides cut tariffs and hold off on new restrictions, past its January 10 expiry. He meets Xi Jinping next week at the G20 summit the US is hosting at Doral, Florida, their fourth meeting this year, and said China has promised to buy more soybeans.",
+      "why": "It removes a January tariff cliff for the world's two biggest economies at a moment when markets are already shaky.",
+      "category": "Economy",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Transport Topics",
+          "url": "https://www.ttnews.com/articles/trump-china-extend-truce"
+        },
+        {
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261211/trump-says-us-china-will-extend-trade-truce-ahead-of-xi-meeting"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Met Office: 2027 likely to be Earth's hottest year on record",
+      "summary": "The UK Met Office forecasts 2027 at about 1.70C above pre-industrial levels (range 1.58-1.82C), above the 1.55C record set in 2024, as a record El Nino peaks on top of human-caused warming. It expects 2026 to finish around 1.5C.",
+      "why": "A 1.7C year would push well past the Paris Agreement's 1.5C marker and likely bring more extreme heat, drought and storms in 2027.",
+      "category": "Climate",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Met Office",
+          "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Nvidia's Huang faces third grilling in Congress over chips reaching China",
+      "summary": "Nvidia CEO Jensen Huang testified Thursday in a classified House Intelligence Committee hearing, his third Capitol Hill appearance in about two weeks, over advanced chips diverted to China despite export controls. Lawmakers of both parties said afterward they were not satisfied; Huang had already conceded earlier this month that some chips reached China.",
+      "why": "The probe could tighten US chip export rules and is weighing on the company at the center of the AI boom.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        },
+        {
+          "name": "House Intelligence Committee",
+          "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "France's EDF approves six new nuclear reactors",
+      "summary": "EDF's board authorised the final investment decision for six EPR2 reactors at Penly, Gravelines and Bugey, estimated at 72.8 billion euros in 2020 money, with the first due at Penly in 2038. It depends on EU approval of a state loan covering 60% of the cost and a 40-year power price contract of about 100 euros per MWh; studies for eight more reactors also begin.",
+      "why": "It is Europe's largest new nuclear commitment in decades and a bet on nuclear for low-carbon power.",
+      "category": "Climate",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "EDF via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/en/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors.html"
+        },
+        {
+          "name": "World Nuclear News",
+          "url": "https://world-nuclear-news.org/articles/edf-estimates-epr2-programme-costs-at-eur728-billion"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "North Korea fires ballistic missiles for a second straight day",
+      "summary": "South Korea detected multiple short-range ballistic missiles launched from the Pyongyang area into the sea on Thursday, a day after another salvo, and held an emergency security meeting. The same day, South Korea's parliament voted 169-4 to impeach Chief Justice Jo Hee-de, a first in the country's history.",
+      "why": "Analysts read the launches as a bid for attention before next week's Trump-Xi meeting, keeping the Korean peninsula on edge.",
+      "category": "Conflict",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "The AI build-out is hitting money trouble",
+      "summary": "AI-linked chip stocks have fallen since summer as investors doubt the trillions going into data centers will pay off, and this week a major Anthropic data center paused for lack of financing. Expect AI news to move markets, power bills and local data center fights through 2027."
+    },
+    {
+      "title": "Israel after Netanyahu",
+      "summary": "Benjamin Netanyahu, Israel's longest-serving prime minister, is now opposition leader, and Gadi Eisenkot runs a fragile minority government that depends on Arab parties abstaining. Its first promises are an October 7 inquiry and holding the line on Iran without new strikes."
+    },
+    {
+      "title": "AI regulation is heading to Congress",
+      "summary": "Pressure to rein in AI has grown after incidents this year, and Democrats take both chambers on January 3. Even AI leaders like Time's Person of the Year say they would accept industry-wide limits, so expect serious AI legislation fights in 2027."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "EPR2",
+      "meaning": "France's simplified next-generation large pressurised-water nuclear reactor design, roughly 1.6-1.7 gigawatts each."
+    },
+    {
+      "term": "Nscale",
+      "meaning": "A British AI cloud company building large data centers, including one in West Virginia for Anthropic."
+    },
+    {
+      "term": "G20",
+      "meaning": "The Group of 20 major economies, whose leaders' summit the US hosts next week in Doral, Florida."
+    }
+  ]
+}

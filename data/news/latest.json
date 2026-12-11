@@ -1,211 +1,207 @@
 {
-  "date": "2026-12-10",
-  "generated": "2026-12-10T11:41:03+00:00",
-  "lede": "Israel's Knesset votes today on a government that would end Netanyahu's rule, a day after the Fed raised rates despite falling jobs and the House passed a stopgap to dodge Friday's shutdown.",
+  "date": "2026-12-11",
+  "generated": "2026-12-11T11:41:24+00:00",
+  "lede": "Gadi Eisenkot took power in Israel and ended the Netanyahu era as Wall Street fell 3% on sticky inflation and AI jitters, with a US shutdown deadline arriving tonight.",
   "items": [
     {
       "rank": 1,
-      "title": "Knesset votes today on Eisenkot government that would oust Netanyahu",
-      "summary": "Gadi Eisenkot faces a confidence vote in Israel's Knesset on Thursday; his coalition holds 54 of 120 seats against 46 for Netanyahu's bloc, but the 19 Arab-party lawmakers are expected to abstain, giving him a working majority for a minority government. The ultra-Orthodox UTJ party switched sides after he agreed to restore draft exemptions for full-time religious students, and on Wednesday the Knesset voted 65-44 to repeal a Netanyahu-era judicial appointments law.",
-      "why": "If it passes, Netanyahu loses office after the October election, with corruption charges and an ICC warrant still hanging over him and a new government promising an October 7 inquiry.",
+      "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
+      "summary": "The Knesset approved Gadi Eisenkot's minority government 58-50 on Thursday, with 11 abstentions; Ra'am backed him and the Joint List's 11 lawmakers abstained, letting him govern without an absolute majority. Netanyahu, who held power for 19 years in total, moves to the opposition while still facing corruption charges. Eisenkot named Avigdor Lieberman defence minister and Yair Lapid foreign minister.",
+      "why": "Israel has its first non-Netanyahu government since 2022, and it has promised an October 7 inquiry within a week while saying it sees no imminent need to resume strikes on Iran.",
       "category": "Politics",
       "region": "Middle East",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset"
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
         },
         {
-          "name": "Times of Israel",
-          "url": "https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/amp/"
+          "name": "Haaretz",
+          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Fed raises rates to 4-4.25% as jobs shrink",
-      "summary": "The Federal Reserve raised its target range a quarter point to 4-4.25% on Wednesday, its second hike of 2026 after September, in a unanimous vote, and signaled more increases next year. Chair Kevin Warsh said financial conditions had tightened for some households, while President Trump said the Fed should be cutting; the economy lost 6,000 jobs in November and November consumer prices are due this morning. The Bank of Canada also hiked, to 2.75%.",
-      "why": "Borrowing costs for cars, cards and mortgages keep rising into 2027 even as hiring stalls, and the White House-Fed clash is escalating.",
+      "title": "Stocks drop about 3% as inflation sticks and an AI data center stalls",
+      "summary": "The Dow fell about 1,587 points (3.1%) on Thursday, with the S&P 500 down 2.9% and the Nasdaq down 3.0%. November consumer prices slipped 0.1% but annual inflation held at 3.7%, a day after the Fed raised rates. British cloud firm Nscale paused a large West Virginia data center for Anthropic while it seeks financing, and Nvidia, AMD and Intel fell 5-7%.",
+      "why": "It was one of the year's worst days for markets and fed worries that both higher rates and the AI spending boom are running into limits.",
       "category": "Economy",
       "region": "US",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "House passes stopgap to avoid Friday shutdown; Senate stuck on Iran war",
-      "summary": "The House voted 344-74 on Wednesday for a bill funding most of the government through March, ahead of a midnight Friday lapse. The Senate has not taken it up: Democrats led by Sen. Tammy Duckworth want to cut off money for offensive operations against Iran, including the naval blockade, without new congressional approval, while Senate Republicans want a bigger package with the defense bill and a farm bill.",
-      "why": "Whether federal services and paychecks keep running past Friday now hinges on the fight over Congress's say in the Iran war.",
+      "title": "Shutdown deadline hits tonight as Senate plans vote on House stopgap",
+      "summary": "Federal funding runs out at the end of Friday. The House passed a stopgap 344-74 on Wednesday that funds most of the government to March 19 with no limits on the Iran war; Senate Democrats blocked a procedural vote that night, and Majority Leader John Thune said the Senate will vote on the House bill Friday.",
+      "why": "A lapse would furlough federal workers and pause many services heading into the holidays.",
       "category": "Politics",
       "region": "US",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
         },
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Iran shuts its government for a day to save fuel as US squeezes oil",
-      "summary": "Iran declared a one-day government shutdown on Wednesday to conserve fuel and warned of serious natural gas shortfalls, while Secretary of State Marco Rubio said economic pressure will stay the main US strategy and that the blockade targets only Iranian oil. Treasury announced new sanctions on Iran's oil trade, Iran says it will control the Strait of Hormuz 'forever', and Bloomberg reports more tankers are refusing cargoes near the strait after a week of mine and projectile hits.",
-      "why": "The war is now as much an economic siege as a military one, and Hormuz disruption keeps global fuel prices high.",
+      "title": "US blockade has cost Iran more than $35 billion in oil sales, CENTCOM says",
+      "summary": "Adm. Brad Cooper said the US naval blockade has stopped Iranian seaborne oil exports since late summer and cut more than $35 billion in revenue, $10 billion more than his October estimate, leaving Iran facing a 2027 budget with no oil income. Iran shut its government for a day on Wednesday to save fuel as its currency hit a record low.",
+      "why": "The war that began in February is now mainly an economic siege, and its outcome may hinge on how long Iran's economy can hold.",
       "category": "Conflict",
       "region": "Middle East",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz"
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3016002"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Far-right AfD takes power in a German state for the first time",
-      "summary": "State lawmakers in Magdeburg elected the AfD's Ulrich Siegmund, 36, premier of Saxony-Anhalt on Tuesday with 44 votes in a second round, after he fell one vote short in the first. The AfD won 43.8% in September's state election while Chancellor Merz's CDU fell to 17.2%; the state AfD branch is classified as extremist by state intelligence.",
-      "why": "It is the first far-right head of a German state government since World War II, a moment Chancellor Merz called a turning point for the country.",
-      "category": "Politics",
-      "region": "Europe",
+      "title": "Time names Anthropic CEO Dario Amodei 2026 Person of the Year",
+      "summary": "Time picked Amodei, head of the company behind the Claude models, saying AI's fast-growing capabilities drove the year's biggest stories. The magazine noted rising pressure to rein in AI after test incidents this year, and Amodei has said he would back slowing the race if limits apply industry-wide.",
+      "why": "It marks AI's shift from tech story to the central political and economic issue, a year after Time honored the 'Architects of AI' as a group.",
+      "category": "Tech & AI",
+      "region": "Global",
       "sources": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
         },
         {
-          "name": "Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/08/far-right-breakthrough-germanys-afd-wins-control-regional-government/"
+          "name": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/2026/12/10/time-magazine-names-its-person-of-the-year-for-2026/"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Putin vows to take all of Donetsk as Kyiv and allies align on talks",
-      "summary": "Vladimir Putin said Thursday he expects Russia to take full control of Donetsk, of which he says Ukraine still holds 8%, a day after vowing to seize all of Zaporizhzhia. Ukrainian, US, European and NATO officials agreed positions for the next negotiating rounds, but US envoy Jared Kushner said significant challenges remain and Rubio called Zelenskyy's complaint that Washington does not want Ukraine to win ungrateful.",
-      "why": "Moscow's maximal territorial goals and friction between Kyiv and Washington make a settlement before the war's fifth anniversary look unlikely.",
-      "category": "Conflict",
-      "region": "Europe",
+      "title": "US and China to extend trade truce before Trump-Xi meeting at G20",
+      "summary": "Trump said Thursday the US and China will extend their trade truce, under which both sides cut tariffs and hold off on new restrictions, past its January 10 expiry. He meets Xi Jinping next week at the G20 summit the US is hosting at Doral, Florida, their fourth meeting this year, and said China has promised to buy more soybeans.",
+      "why": "It removes a January tariff cliff for the world's two biggest economies at a moment when markets are already shaky.",
+      "category": "Economy",
+      "region": "Global",
       "sources": [
         {
-          "name": "Reuters via WTAQ",
-          "url": "https://wtaq.com/2026/12/10/putin-says-he-expects-russia-to-gain-full-control-of-donetsk-region-in-eastern-ukraine/"
+          "name": "Transport Topics",
+          "url": "https://www.ttnews.com/articles/trump-china-extend-truce"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261211/trump-says-us-china-will-extend-trade-truce-ahead-of-xi-meeting"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Saudi strikes pound Sanaa after Houthis hit Riyadh tower",
-      "summary": "Yemen's Saudi-backed government said 133 air strikes hit Houthi targets in Sanaa in 24 hours, after a Houthi attack on Riyadh's Kingdom Tower on Wednesday damaged the building and wounded 13 people. The Houthis reported 68 Saudi strikes across nine provinces.",
-      "why": "The Saudi-Houthi war that reignited in July is escalating into direct attacks on the Saudi capital, widening the region's conflicts beyond Iran.",
-      "category": "Conflict",
-      "region": "Middle East",
+      "title": "Met Office: 2027 likely to be Earth's hottest year on record",
+      "summary": "The UK Met Office forecasts 2027 at about 1.70C above pre-industrial levels (range 1.58-1.82C), above the 1.55C record set in 2024, as a record El Nino peaks on top of human-caused warming. It expects 2026 to finish around 1.5C.",
+      "why": "A 1.7C year would push well past the Paris Agreement's 1.5C marker and likely bring more extreme heat, drought and storms in 2027.",
+      "category": "Climate",
+      "region": "Global",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+          "name": "Met Office",
+          "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "WHO asks UN for six-month truce in Congo to stop Ebola",
-      "summary": "WHO chief Tedros told the UN Security Council on Wednesday the Congo outbreak has reached 12,700 confirmed cases and 6,300 deaths since May, and asked for a six-month humanitarian truce. Transmission has stopped in four of eight affected provinces but continues in the four with active fighting, and the UN mission head warned it could surpass the 2013-16 West Africa epidemic.",
-      "why": "This is on track to be the largest Ebola outbreak ever recorded, and conflict is the main thing keeping it alive.",
-      "category": "Health",
-      "region": "Africa",
+      "title": "Nvidia's Huang faces third grilling in Congress over chips reaching China",
+      "summary": "Nvidia CEO Jensen Huang testified Thursday in a classified House Intelligence Committee hearing, his third Capitol Hill appearance in about two weeks, over advanced chips diverted to China despite export controls. Lawmakers of both parties said afterward they were not satisfied; Huang had already conceded earlier this month that some chips reached China.",
+      "why": "The probe could tighten US chip export rules and is weighing on the company at the center of the AI boom.",
+      "category": "Tech & AI",
+      "region": "US",
       "sources": [
         {
-          "name": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168970"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns"
+          "name": "House Intelligence Committee",
+          "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "DeepSeek weighs $250 billion Shanghai IPO",
-      "summary": "Chinese AI lab DeepSeek is considering an IPO valuing it at about $250 billion, aiming to file by February 6 for a mid-2027 listing on Shanghai's STAR Market, Reuters reported citing two sources. That is nearly five times its $52 billion valuation in June; DeepSeek did not comment.",
-      "why": "It would be one of the biggest AI listings anywhere and a test of China's AI sector under tighter US chip export curbs.",
-      "category": "Tech & AI",
-      "region": "Asia-Pacific",
+      "title": "France's EDF approves six new nuclear reactors",
+      "summary": "EDF's board authorised the final investment decision for six EPR2 reactors at Penly, Gravelines and Bugey, estimated at 72.8 billion euros in 2020 money, with the first due at Penly in 2038. It depends on EU approval of a state loan covering 60% of the cost and a 40-year power price contract of about 100 euros per MWh; studies for eight more reactors also begin.",
+      "why": "It is Europe's largest new nuclear commitment in decades and a bet on nuclear for low-carbon power.",
+      "category": "Climate",
+      "region": "Europe",
       "sources": [
         {
-          "name": "Reuters via KFGO",
-          "url": "https://kfgo.com/2026/12/10/exclusive-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say/"
+          "name": "EDF via GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/en/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors.html"
         },
         {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
+          "name": "World Nuclear News",
+          "url": "https://world-nuclear-news.org/articles/edf-estimates-epr2-programme-costs-at-eur728-billion"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Modi begins tour to sign EU trade deal and court Canada",
-      "summary": "Indian Prime Minister Narendra Modi started a nine-day trip to Prague, Ottawa, the G20 summit in Miami and Brussels, where India and the EU are expected to sign a free-trade deal covering about 2 billion people. The EU would drop tariffs on 90% of Indian goods; it is Modi's first Canada visit since 2015, while US-India trade talks have stalled under threatened tariffs of up to 25%.",
-      "why": "Major economies are building trade ties that route around US tariffs.",
-      "category": "Economy",
-      "region": "Global",
+      "title": "North Korea fires ballistic missiles for a second straight day",
+      "summary": "South Korea detected multiple short-range ballistic missiles launched from the Pyongyang area into the sea on Thursday, a day after another salvo, and held an emergency security meeting. The same day, South Korea's parliament voted 169-4 to impeach Chief Justice Jo Hee-de, a first in the country's history.",
+      "why": "Analysts read the launches as a bid for attention before next week's Trump-Xi meeting, keeping the Korean peninsula on edge.",
+      "category": "Conflict",
+      "region": "Asia-Pacific",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow"
+          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "Rates are going up, not down",
-      "summary": "The Fed has now hiked twice in 2026, to 4-4.25%, under Chair Kevin Warsh, who replaced Jerome Powell in May, and it signals more in 2027. Expect pricier loans even with the job market weakening."
+      "title": "The AI build-out is hitting money trouble",
+      "summary": "AI-linked chip stocks have fallen since summer as investors doubt the trillions going into data centers will pay off, and this week a major Anthropic data center paused for lack of financing. Expect AI news to move markets, power bills and local data center fights through 2027."
     },
     {
-      "title": "The far right now governs a German state",
-      "summary": "The AfD runs Saxony-Anhalt after winning 43.8% there, the first far-right state government in Germany since WWII. Watch whether the mainstream parties' refusal to work with it holds nationally."
+      "title": "Israel after Netanyahu",
+      "summary": "Benjamin Netanyahu, Israel's longest-serving prime minister, is now opposition leader, and Gadi Eisenkot runs a fragile minority government that depends on Arab parties abstaining. Its first promises are an October 7 inquiry and holding the line on Iran without new strikes."
     },
     {
-      "title": "Ebola in Congo is nearing record size",
-      "summary": "Confirmed cases passed 12,700 with 6,300 deaths since May, and the UN says it could exceed the 2013-16 West Africa epidemic. The Bundibugyo strain behind it has no approved vaccine."
+      "title": "AI regulation is heading to Congress",
+      "summary": "Pressure to rein in AI has grown after incidents this year, and Democrats take both chambers on January 3. Even AI leaders like Time's Person of the Year say they would accept industry-wide limits, so expect serious AI legislation fights in 2027."
     }
   ],
   "glossary": [
     {
-      "term": "STAR Market",
-      "meaning": "Shanghai Stock Exchange's tech-focused board, China's answer to the Nasdaq."
+      "term": "EPR2",
+      "meaning": "France's simplified next-generation large pressurised-water nuclear reactor design, roughly 1.6-1.7 gigawatts each."
     },
     {
-      "term": "Minority government",
-      "meaning": "A government that lacks a majority of seats and survives because some lawmakers abstain rather than vote against it."
+      "term": "Nscale",
+      "meaning": "A British AI cloud company building large data centers, including one in West Virginia for Anthropic."
     },
     {
-      "term": "AfD",
-      "meaning": "Alternative for Germany, a far-right, anti-immigration party now Germany's main opposition force."
+      "term": "G20",
+      "meaning": "The Group of 20 major economies, whose leaders' summit the US hosts next week in Doral, Florida."
     }
   ]
 }
