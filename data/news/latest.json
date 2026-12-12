@@ -1,207 +1,211 @@
 {
-  "date": "2026-12-11",
-  "generated": "2026-12-11T11:41:24+00:00",
-  "lede": "Gadi Eisenkot took power in Israel and ended the Netanyahu era as Wall Street fell 3% on sticky inflation and AI jitters, with a US shutdown deadline arriving tonight.",
+  "date": "2026-12-12",
+  "generated": "2026-12-12T11:41:48+00:00",
+  "lede": "Russia and Ukraine backed holiday ceasefires and a 3,404-prisoner swap after one of the war's bloodiest days, as Congress dodged a Christmas shutdown and a factory blast tore through a Serbian town.",
   "items": [
     {
       "rank": 1,
-      "title": "Eisenkot sworn in as Israel's prime minister, ending Netanyahu's rule",
-      "summary": "The Knesset approved Gadi Eisenkot's minority government 58-50 on Thursday, with 11 abstentions; Ra'am backed him and the Joint List's 11 lawmakers abstained, letting him govern without an absolute majority. Netanyahu, who held power for 19 years in total, moves to the opposition while still facing corruption charges. Eisenkot named Avigdor Lieberman defence minister and Yair Lapid foreign minister.",
-      "why": "Israel has its first non-Netanyahu government since 2022, and it has promised an October 7 inquiry within a week while saying it sees no imminent need to resume strikes on Iran.",
-      "category": "Politics",
-      "region": "Middle East",
+      "title": "Putin and Zelenskyy back holiday ceasefires and a 3,404-prisoner swap",
+      "summary": "After a call with Vladimir Putin, Donald Trump said Russia agreed to ceasefires over New Year (Dec 31 to Jan 2) and Orthodox Christmas (Jan 6 to 8), with a Dec 24 to 26 pause still under discussion. Volodymyr Zelenskyy said Ukraine supports the truce, and both sides are to swap 1,702 prisoners each, tentatively on Dec 15-16.",
+      "why": "It is the first agreed pause in months of US-brokered talks, though past truces collapsed quickly and Putin still says taking all of Donetsk is 'inevitable'.",
+      "category": "Conflict",
+      "region": "Europe",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
         },
         {
-          "name": "Haaretz",
-          "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000"
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Stocks drop about 3% as inflation sticks and an AI data center stalls",
-      "summary": "The Dow fell about 1,587 points (3.1%) on Thursday, with the S&P 500 down 2.9% and the Nasdaq down 3.0%. November consumer prices slipped 0.1% but annual inflation held at 3.7%, a day after the Fed raised rates. British cloud firm Nscale paused a large West Virginia data center for Anthropic while it seeks financing, and Nvidia, AMD and Intel fell 5-7%.",
-      "why": "It was one of the year's worst days for markets and fed worries that both higher rates and the AI spending boom are running into limits.",
-      "category": "Economy",
-      "region": "US",
-      "sources": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html"
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Shutdown deadline hits tonight as Senate plans vote on House stopgap",
-      "summary": "Federal funding runs out at the end of Friday. The House passed a stopgap 344-74 on Wednesday that funds most of the government to March 19 with no limits on the Iran war; Senate Democrats blocked a procedural vote that night, and Majority Leader John Thune said the Senate will vote on the House bill Friday.",
-      "why": "A lapse would furlough federal workers and pause many services heading into the holidays.",
+      "title": "Senate passes stopgap 82-14, averting a Christmas shutdown",
+      "summary": "Hours before Friday's midnight deadline, the Senate voted 82-14 for the House-passed bill that funds most of the government at current levels through March 19. It also carries full-year funding for veterans' affairs, military construction and Congress, plus money for Navy shipbuilding and military cyber and AI programs; it now goes to Trump to sign.",
+      "why": "Federal services and parks stay open through the holidays, but the next deadline lands after Democrats take control of both chambers on Jan 3.",
       "category": "Politics",
       "region": "US",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know"
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
         },
         {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+          "name": "Government Executive",
+          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Explosions at Serbian explosives plant injure hundreds and empty a town",
+      "summary": "A chain of blasts tore through the Prva Iskra explosives factory in Baric, about 30 km southwest of Belgrade, around 3:30 a.m. Saturday. Local authorities said at least 600 people were hurt and police warned some injuries could be fatal; the town of about 6,000 was evacuated and officials said almost every house was damaged.",
+      "why": "It is one of Europe's worst industrial accidents in years, at a plant that makes explosives amid record European demand for munitions.",
+      "category": "World",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+        },
+        {
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "US blockade has cost Iran more than $35 billion in oil sales, CENTCOM says",
-      "summary": "Adm. Brad Cooper said the US naval blockade has stopped Iranian seaborne oil exports since late summer and cut more than $35 billion in revenue, $10 billion more than his October estimate, leaving Iran facing a 2027 budget with no oil income. Iran shut its government for a day on Wednesday to save fuel as its currency hit a record low.",
-      "why": "The war that began in February is now mainly an economic siege, and its outcome may hinge on how long Iran's economy can hold.",
+      "title": "Russian strikes and a Kyiv car bomb kill dozens before the truce news",
+      "summary": "Russian attacks across Ukraine killed at least 32 people, including 25 in two strikes on buses in Zaporizhzhia, and Zelenskyy said 16 ballistic missiles hit Kyiv and Dnipro within an hour, damaging a Kyiv bridge and power plants. A car bomb in central Kyiv killed four people, including senior army officials, which Ukraine is treating as a terrorist attack.",
+      "why": "The violence shows how fragile the holiday ceasefire is and how hard Russia is still pressing Ukraine's power grid in winter.",
       "category": "Conflict",
-      "region": "Middle East",
+      "region": "Europe",
       "sources": [
         {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/naval-blockade-of-iran-cut-off-35b-in-oil-revenue-us-military-says-3016002"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+        },
+        {
+          "name": "U.S. News & World Report",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Time names Anthropic CEO Dario Amodei 2026 Person of the Year",
-      "summary": "Time picked Amodei, head of the company behind the Claude models, saying AI's fast-growing capabilities drove the year's biggest stories. The magazine noted rising pressure to rein in AI after test incidents this year, and Amodei has said he would back slowing the race if limits apply industry-wide.",
-      "why": "It marks AI's shift from tech story to the central political and economic issue, a year after Time honored the 'Architects of AI' as a group.",
-      "category": "Tech & AI",
+      "title": "Oil falls to four-month low as House votes to curb the Iran war",
+      "summary": "Brent crude fell 6% on Friday to $84.77 a barrel and US crude fell 5.75% to $77.20, both the lowest closes since August and down more than 7% on the week. Traders bet on de-escalation after the House voted 213-208 on Dec 10 to end US involvement in the Iran war without congressional approval, and after Israel's change of government.",
+      "why": "Cheaper crude should ease fuel prices and inflation, but the White House says the House resolution has no legal force.",
+      "category": "Economy",
       "region": "Global",
       "sources": [
         {
-          "name": "TIME",
-          "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+          "name": "Nation Thailand",
+          "url": "https://www.nationthailand.com/news/world/40074539"
         },
         {
-          "name": "BNN Bloomberg",
-          "url": "https://www.bnnbloomberg.ca/business/2026/12/10/time-magazine-names-its-person-of-the-year-for-2026/"
+          "name": "EnergyNow",
+          "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "US and China to extend trade truce before Trump-Xi meeting at G20",
-      "summary": "Trump said Thursday the US and China will extend their trade truce, under which both sides cut tariffs and hold off on new restrictions, past its January 10 expiry. He meets Xi Jinping next week at the G20 summit the US is hosting at Doral, Florida, their fourth meeting this year, and said China has promised to buy more soybeans.",
-      "why": "It removes a January tariff cliff for the world's two biggest economies at a moment when markets are already shaky.",
-      "category": "Economy",
+      "title": "Chip stocks rebound as Broadcom's AI sales more than triple",
+      "summary": "Broadcom rose 8.7% on Friday after reporting that its AI chip revenue more than tripled to about $22 billion last quarter and forecasting $38.7 billion in total revenue for the next one. The Nasdaq gained 1.1% and the S&P 500 0.3%, while the Dow slipped 0.3% as energy stocks fell with oil.",
+      "why": "It eased, for a day, the worry that the AI data center boom is running out of money.",
+      "category": "Tech & AI",
       "region": "Global",
       "sources": [
         {
-          "name": "Transport Topics",
-          "url": "https://www.ttnews.com/articles/trump-china-extend-truce"
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
         },
         {
-          "name": "The Korea Times",
-          "url": "https://www.koreatimes.co.kr/world/20261211/trump-says-us-china-will-extend-trade-truce-ahead-of-xi-meeting"
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Met Office: 2027 likely to be Earth's hottest year on record",
-      "summary": "The UK Met Office forecasts 2027 at about 1.70C above pre-industrial levels (range 1.58-1.82C), above the 1.55C record set in 2024, as a record El Nino peaks on top of human-caused warming. It expects 2026 to finish around 1.5C.",
-      "why": "A 1.7C year would push well past the Paris Agreement's 1.5C marker and likely bring more extreme heat, drought and storms in 2027.",
-      "category": "Climate",
+      "title": "Researcher exposes millions of passport and visa records in six countries",
+      "summary": "US security researcher Eaton Zveare told Black Hat Europe he broke into immigration systems in Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana, reaching passport scans, visa files and some biometrics, including those of Prince Harry, Tony Blair and Sam Altman. Nigeria confirmed a large 2025 breach of its migration database, and the UK and Sri Lanka opened investigations.",
+      "why": "Anyone who applied for a visa to these countries may have had identity documents exposed, and it is unclear whether others got in first.",
+      "category": "Tech & AI",
       "region": "Global",
       "sources": [
         {
-          "name": "Met Office",
-          "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Nvidia's Huang faces third grilling in Congress over chips reaching China",
-      "summary": "Nvidia CEO Jensen Huang testified Thursday in a classified House Intelligence Committee hearing, his third Capitol Hill appearance in about two weeks, over advanced chips diverted to China despite export controls. Lawmakers of both parties said afterward they were not satisfied; Huang had already conceded earlier this month that some chips reached China.",
-      "why": "The probe could tighten US chip export rules and is weighing on the company at the center of the AI boom.",
-      "category": "Tech & AI",
+      "title": "Gunman kills one at a Milwaukee Islamic center before being shot dead",
+      "summary": "A 19-year-old gunman killed a 21-year-old volunteer guard and wounded another person at the Islamic Dawah Center in Milwaukee before an armed person shot him; he died in hospital. Police called it a targeted attack on the Muslim community and found body armor with a swastika at the scene.",
+      "why": "It follows bomb threats against more than 100 US mosques and Islamic schools this week, and several cities have added patrols.",
+      "category": "Politics",
       "region": "US",
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
-        },
-        {
-          "name": "House Intelligence Committee",
-          "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "France's EDF approves six new nuclear reactors",
-      "summary": "EDF's board authorised the final investment decision for six EPR2 reactors at Penly, Gravelines and Bugey, estimated at 72.8 billion euros in 2020 money, with the first due at Penly in 2038. It depends on EU approval of a state loan covering 60% of the cost and a 40-year power price contract of about 100 euros per MWh; studies for eight more reactors also begin.",
-      "why": "It is Europe's largest new nuclear commitment in decades and a bet on nuclear for low-carbon power.",
-      "category": "Climate",
-      "region": "Europe",
+      "title": "Modi makes first Canada visit in a decade as the two push a trade deal",
+      "summary": "Indian Prime Minister Narendra Modi arrived in Toronto for a two-day visit and meets Mark Carney in Ottawa on Saturday, with both sides working to finalize a free trade agreement and lift trade to C$70 billion by 2030. Sikh protesters rallied outside, demanding accountability for the 2023 killing of activist Hardeep Singh Nijjar, which India denies.",
+      "why": "It caps a turnaround from a 2023 diplomatic rupture as Canada tries to reduce its reliance on the US.",
+      "category": "World",
+      "region": "Americas",
       "sources": [
         {
-          "name": "EDF via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/en/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors.html"
-        },
-        {
-          "name": "World Nuclear News",
-          "url": "https://world-nuclear-news.org/articles/edf-estimates-epr2-programme-costs-at-eur728-billion"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "North Korea fires ballistic missiles for a second straight day",
-      "summary": "South Korea detected multiple short-range ballistic missiles launched from the Pyongyang area into the sea on Thursday, a day after another salvo, and held an emergency security meeting. The same day, South Korea's parliament voted 169-4 to impeach Chief Justice Jo Hee-de, a first in the country's history.",
-      "why": "Analysts read the launches as a bid for attention before next week's Trump-Xi meeting, keeping the Korean peninsula on edge.",
+      "title": "Somali military aircraft crash kills 13 amid fighting for Baidoa",
+      "summary": "A Somali army aircraft returning to Mogadishu from Baidoa crashed in the south, killing all 13 on board; the cause was not given. Government forces are fighting troops loyal to former South West state leader Abdiaziz Laftagareen for Baidoa, where military and medical sources say up to 100 people have died since Sunday.",
+      "why": "A new internal war threatens a city sheltering hundreds of thousands of displaced people as aid cuts and drought deepen Somalia's crisis.",
       "category": "Conflict",
-      "region": "Asia-Pacific",
+      "region": "Africa",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+          "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "The AI build-out is hitting money trouble",
-      "summary": "AI-linked chip stocks have fallen since summer as investors doubt the trillions going into data centers will pay off, and this week a major Anthropic data center paused for lack of financing. Expect AI news to move markets, power bills and local data center fights through 2027."
+      "title": "G20 leaders meet at Trump's Miami resort next week",
+      "summary": "The US hosts the G20 summit at Trump National Doral on Dec 14-15, with South Africa shut out and a Trump-Xi meeting expected to extend the US-China trade truce. Zelenskyy plans to use it to press Russia on ending the war."
     },
     {
-      "title": "Israel after Netanyahu",
-      "summary": "Benjamin Netanyahu, Israel's longest-serving prime minister, is now opposition leader, and Gadi Eisenkot runs a fragile minority government that depends on Arab parties abstaining. Its first promises are an October 7 inquiry and holding the line on Iran without new strikes."
+      "title": "Congress flips on Jan 3, and the Iran war is the first test",
+      "summary": "Democrats take both chambers in three weeks, and the House has already voted to cut off US involvement in the Iran war without approval. Expect funding (due March 19), war powers and AI rules to dominate early 2027."
     },
     {
-      "title": "AI regulation is heading to Congress",
-      "summary": "Pressure to rein in AI has grown after incidents this year, and Democrats take both chambers on January 3. Even AI leaders like Time's Person of the Year say they would accept industry-wide limits, so expect serious AI legislation fights in 2027."
+      "title": "Fuel is getting cheaper",
+      "summary": "Oil has fallen for two straight weeks to its lowest since August as markets bet the Iran war is winding down. Pump prices usually follow crude with a lag of a few weeks, so road-trip fuel costs should ease if the trend holds."
     }
   ],
   "glossary": [
     {
-      "term": "EPR2",
-      "meaning": "France's simplified next-generation large pressurised-water nuclear reactor design, roughly 1.6-1.7 gigawatts each."
+      "term": "Continuing resolution (CR)",
+      "meaning": "A stopgap law that keeps agencies funded at existing levels when Congress has not passed full-year budgets."
     },
     {
-      "term": "Nscale",
-      "meaning": "A British AI cloud company building large data centers, including one in West Virginia for Anthropic."
+      "term": "War powers resolution",
+      "meaning": "A congressional vote, under the 1973 War Powers Act, directing the president to end US forces' involvement in hostilities Congress has not authorized."
     },
     {
-      "term": "G20",
-      "meaning": "The Group of 20 major economies, whose leaders' summit the US hosts next week in Doral, Florida."
+      "term": "Orthodox Christmas",
+      "meaning": "Christmas on Jan 7 under the Julian calendar, observed by the Russian Orthodox Church; Ukraine's main church moved to Dec 25 in 2023."
+    },
+    {
+      "term": "Black Hat",
+      "meaning": "A major cybersecurity conference where researchers present newly found vulnerabilities."
     }
   ]
 }
