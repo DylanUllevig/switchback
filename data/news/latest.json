@@ -1,211 +1,215 @@
 {
-  "date": "2026-12-12",
-  "generated": "2026-12-12T11:41:48+00:00",
-  "lede": "Russia and Ukraine backed holiday ceasefires and a 3,404-prisoner swap after one of the war's bloodiest days, as Congress dodged a Christmas shutdown and a factory blast tore through a Serbian town.",
+  "date": "2026-12-13",
+  "generated": "2026-12-13T11:42:43+00:00",
+  "lede": "World leaders converge on Miami for a G20 at Trump's Doral resort as mines and fuel shortages squeeze Iran, while Republicans close out the midterms by winning both Louisiana runoffs in a House Democrats will control 260-175.",
   "items": [
     {
       "rank": 1,
-      "title": "Putin and Zelenskyy back holiday ceasefires and a 3,404-prisoner swap",
-      "summary": "After a call with Vladimir Putin, Donald Trump said Russia agreed to ceasefires over New Year (Dec 31 to Jan 2) and Orthodox Christmas (Jan 6 to 8), with a Dec 24 to 26 pause still under discussion. Volodymyr Zelenskyy said Ukraine supports the truce, and both sides are to swap 1,702 prisoners each, tentatively on Dec 15-16.",
-      "why": "It is the first agreed pause in months of US-brokered talks, though past truces collapsed quickly and Putin still says taking all of Donetsk is 'inevitable'.",
-      "category": "Conflict",
-      "region": "Europe",
+      "title": "G20 opens Monday at Trump's Doral resort, with Xi due for dinner",
+      "summary": "The G20 leaders' summit runs Dec 14-15 at Trump National Doral Miami, and leaders began landing in South Florida on Saturday under heavy Secret Service security and road closures. South Africa is excluded, and Trump will host Xi Jinping for a small bilateral dinner on Tuesday. Trump says the US will extend the US-China trade truce, which expires Jan 10; Beijing has confirmed Xi will attend but has not commented on the truce.",
+      "why": "A Trump-Xi deal or rupture sets tariffs and prices for 2027, and the summit is the biggest gathering of world leaders on US soil in years.",
+      "category": "Politics",
+      "region": "Global",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
         },
         {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/"
+          "name": "WSVN 7News",
+          "url": "https://wsvn.com/news/politics/world-leaders-begin-arriving-in-south-florida-ahead-of-g20-summit/"
         },
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291"
+          "name": "Yeni Safak",
+          "url": "https://en.yenisafak.com/world/trump-to-host-xi-for-g20-dinner-as-us-eyes-trade-truce-extension-3726638"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Senate passes stopgap 82-14, averting a Christmas shutdown",
-      "summary": "Hours before Friday's midnight deadline, the Senate voted 82-14 for the House-passed bill that funds most of the government at current levels through March 19. It also carries full-year funding for veterans' affairs, military construction and Congress, plus money for Navy shipbuilding and military cyber and AI programs; it now goes to Trump to sign.",
-      "why": "Federal services and parks stay open through the holidays, but the next deadline lands after Democrats take control of both chambers on Jan 3.",
-      "category": "Politics",
-      "region": "US",
+      "title": "More tankers hit in Hormuz as fuel shortages shut Iran down again",
+      "summary": "Iran's Revolutionary Guards said a supertanker carrying over 2 million barrels hit a mine and was abandoned on Friday night, and UK maritime authorities said a projectile struck an outbound tanker near Oman, with its crew safe; Hormuz traffic was about 80% below prewar levels in the week to Dec 9. Inside Iran, the government ordered its second nationwide shutdown in under a week and moved universities online to save gas, and the Health Ministry reports 98 carbon-monoxide deaths since late September as people burn makeshift heat.",
+      "why": "The US blockade and the mined strait are starving Iran of fuel while keeping a fifth of the world's prewar oil route close to shut.",
+      "category": "Conflict",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/liveblog/202612126297"
         },
         {
-          "name": "Government Executive",
-          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
         },
         {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/13/live-latest-iran-war-economy/"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Explosions at Serbian explosives plant injure hundreds and empty a town",
-      "summary": "A chain of blasts tore through the Prva Iskra explosives factory in Baric, about 30 km southwest of Belgrade, around 3:30 a.m. Saturday. Local authorities said at least 600 people were hurt and police warned some injuries could be fatal; the town of about 6,000 was evacuated and officials said almost every house was damaged.",
-      "why": "It is one of Europe's worst industrial accidents in years, at a plant that makes explosives amid record European demand for munitions.",
-      "category": "World",
-      "region": "Europe",
+      "title": "Republicans win the last two House races of the midterms",
+      "summary": "Republicans Gabe Firment and Blake Miguez won Saturday's runoffs in Louisiana's 5th and 6th districts, defeating Democrats Pat Moore and Chauna Banks. They were the final congressional contests of 2026, and the result sets the incoming House at 260 Democrats to 175 Republicans, with a net gain of one seat for Republicans in Louisiana.",
+      "why": "The House now has its final shape before Democrats take control on Jan 3 with one of the largest majorities in decades.",
+      "category": "Politics",
+      "region": "US",
       "sources": [
         {
           "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+          "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
         },
         {
-          "name": "RFE/RL",
-          "url": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html"
+          "name": "Roll Call",
+          "url": "http://www.rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Russian strikes and a Kyiv car bomb kill dozens before the truce news",
-      "summary": "Russian attacks across Ukraine killed at least 32 people, including 25 in two strikes on buses in Zaporizhzhia, and Zelenskyy said 16 ballistic missiles hit Kyiv and Dnipro within an hour, damaging a Kyiv bridge and power plants. A car bomb in central Kyiv killed four people, including senior army officials, which Ukraine is treating as a terrorist attack.",
-      "why": "The violence shows how fragile the holiday ceasefire is and how hard Russia is still pressing Ukraine's power grid in winter.",
+      "title": "Zelenskyy backs a nine-day holiday truce and invites Trump to Ukraine",
+      "summary": "After a 50-minute call with Trump, Rubio, Witkoff and Kushner, Zelenskyy said Ukraine supports pauses over New Year (Dec 31-Jan 2) and Orthodox Christmas (Jan 6-8) that Moscow has accepted, while a Dec 24-26 window is still under discussion. He invited Trump to visit Ukraine. A source told the Kyiv Independent that Brigadier General Serhii Sirchenko was among four killed in Thursday's Kyiv car bombing.",
+      "why": "It is the first truce both sides have endorsed in months, but Russia has broken earlier ones and the fighting has not slowed yet.",
       "category": "Conflict",
       "region": "Europe",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
         },
         {
-          "name": "U.S. News & World Report",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-11/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Oil falls to four-month low as House votes to curb the Iran war",
-      "summary": "Brent crude fell 6% on Friday to $84.77 a barrel and US crude fell 5.75% to $77.20, both the lowest closes since August and down more than 7% on the week. Traders bet on de-escalation after the House voted 213-208 on Dec 10 to end US involvement in the Iran war without congressional approval, and after Israel's change of government.",
-      "why": "Cheaper crude should ease fuel prices and inflation, but the White House says the House resolution has no legal force.",
-      "category": "Economy",
-      "region": "Global",
+      "title": "EU scraps its budget summit as Spain changes government",
+      "summary": "European Council President António Costa cancelled this week's talks on the EU's next seven-year budget after caretaker Spanish Prime Minister Pedro Sánchez, who lost his snap election, said he could not commit Spain before Alberto Núñez Feijóo takes over. Talks are pushed to the second half of January, despite Macron's threat to quit if there was no deal by Dec 31 and Italy calling the proposed cuts unacceptable.",
+      "why": "The budget decides EU spending on farms, defence and Ukraine from 2028, and the delay deepens a fight between member states.",
+      "category": "Politics",
+      "region": "Europe",
       "sources": [
         {
-          "name": "Nation Thailand",
-          "url": "https://www.nationthailand.com/news/world/40074539"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/off-the-record-the-bloody-december-summit-that-never-was"
         },
         {
-          "name": "EnergyNow",
-          "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Chip stocks rebound as Broadcom's AI sales more than triple",
-      "summary": "Broadcom rose 8.7% on Friday after reporting that its AI chip revenue more than tripled to about $22 billion last quarter and forecasting $38.7 billion in total revenue for the next one. The Nasdaq gained 1.1% and the S&P 500 0.3%, while the Dow slipped 0.3% as energy stocks fell with oil.",
-      "why": "It eased, for a day, the worry that the AI data center boom is running out of money.",
-      "category": "Tech & AI",
-      "region": "Global",
+      "title": "Trump holds back Saudi nuclear deal until Riyadh recognizes Israel",
+      "summary": "A senior US official told The Wall Street Journal the final exchange of notes for the 30-year US-Saudi civil nuclear agreement, signed in July, will not happen until Saudi Arabia joins the Abraham Accords. A Senate attempt to block the deal failed on Tuesday. Riyadh still says it will not normalize ties without a path to a Palestinian state.",
+      "why": "It ties nuclear technology in the Gulf to the first diplomatic test for Israel's new Eisenkot government.",
+      "category": "Politics",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "The Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+          "name": "Israel Hayom",
+          "url": "https://israelhayom.com/2026/12/11/trump-holds-up-saudi-nuclear-deal-until-kingdom-normalizes-ties-with-israel"
         },
         {
-          "name": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Researcher exposes millions of passport and visa records in six countries",
-      "summary": "US security researcher Eaton Zveare told Black Hat Europe he broke into immigration systems in Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana, reaching passport scans, visa files and some biometrics, including those of Prince Harry, Tony Blair and Sam Altman. Nigeria confirmed a large 2025 breach of its migration database, and the UK and Sri Lanka opened investigations.",
-      "why": "Anyone who applied for a visa to these countries may have had identity documents exposed, and it is unclear whether others got in first.",
+      "title": "OpenAI releases GPT-6.3 Astra, built to work on one task for hours",
+      "summary": "OpenAI began rolling out GPT-6.3 Astra to paid ChatGPT and Codex users and its API, at unchanged prices of $8 per million input tokens and $40 per million output. It handles audio and video directly, and a new persistent mode lets it work on a single request for hours. OpenAI's system card rates its cybersecurity capability as Critical, its highest tier.",
+      "why": "Long-running agents that work without supervision are the next big step in AI, and the security rating shows the risks rising with them.",
       "category": "Tech & AI",
       "region": "Global",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure"
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Gunman kills one at a Milwaukee Islamic center before being shot dead",
-      "summary": "A 19-year-old gunman killed a 21-year-old volunteer guard and wounded another person at the Islamic Dawah Center in Milwaukee before an armed person shot him; he died in hospital. Police called it a targeted attack on the Muslim community and found body armor with a swastika at the scene.",
-      "why": "It follows bomb threats against more than 100 US mosques and Islamic schools this week, and several cities have added patrols.",
-      "category": "Politics",
-      "region": "US",
+      "title": "Anthropic raises its AI risk rating and delays its next big model",
+      "summary": "Anthropic updated its August risk report on Dec 10, raising misalignment risk from 'very low' to 'low' and automated AI research risk from 'low' to 'uncertain', citing its much more capable internal 'Model 7'. It postponed pretraining of its next frontier model to January or later, and added a 14-day wait before new frontier models are used for capabilities research.",
+      "why": "It is a rare case of a leading AI lab publicly slowing its own frontier work over safety concerns.",
+      "category": "Tech & AI",
+      "region": "Global",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Modi makes first Canada visit in a decade as the two push a trade deal",
-      "summary": "Indian Prime Minister Narendra Modi arrived in Toronto for a two-day visit and meets Mark Carney in Ottawa on Saturday, with both sides working to finalize a free trade agreement and lift trade to C$70 billion by 2030. Sikh protesters rallied outside, demanding accountability for the 2023 killing of activist Hardeep Singh Nijjar, which India denies.",
-      "why": "It caps a turnaround from a 2023 diplomatic rupture as Canada tries to reduce its reliance on the US.",
-      "category": "World",
-      "region": "Americas",
+      "title": "Congo's Ebola outbreak passes 13,000 cases",
+      "summary": "Congo's Health Ministry reports 13,037 confirmed Ebola cases and 6,495 deaths in seven months, spread across 8 of 26 provinces. There is no approved vaccine or treatment for the Bundibugyo strain, and WHO chief Tedros has asked the UN Security Council for a six-month truce in the east so health teams can reach patients.",
+      "why": "It is by far the largest outbreak of this Ebola strain ever recorded, and fighting is the main obstacle to containing it.",
+      "category": "Health",
+      "region": "Africa",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability"
+          "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas"
+        },
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168970"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Somali military aircraft crash kills 13 amid fighting for Baidoa",
-      "summary": "A Somali army aircraft returning to Mogadishu from Baidoa crashed in the south, killing all 13 on board; the cause was not given. Government forces are fighting troops loyal to former South West state leader Abdiaziz Laftagareen for Baidoa, where military and medical sources say up to 100 people have died since Sunday.",
-      "why": "A new internal war threatens a city sheltering hundreds of thousands of displaced people as aid cuts and drought deepen Somalia's crisis.",
-      "category": "Conflict",
-      "region": "Africa",
+      "title": "Heavy rain and storms head for flooded Florida and the Southeast",
+      "summary": "Forecasters expect 2-4 inches of rain in east-central Florida from Sunday to Tuesday, locally up to 7, plus 3-5 inches from southeast Georgia to North Carolina and possible tornadoes and 50-70 mph gusts Sunday and Monday. The St. Johns River is already in major flood at Sanford, DeLand and Cocoa after breaking a 73-year record, with some flooding expected to last into January.",
+      "why": "Roads and campgrounds along Florida's east coast and the Carolinas may be closed or flooded early this week.",
+      "category": "Climate",
+      "region": "US",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+          "name": "The Watchers (citing NWS)",
+          "url": "https://watchers.news/2026/12/12/us-weather-forecast-severe-storms-flooding-winter-weather"
+        },
+        {
+          "name": "AccuWeather",
+          "url": "https://www.accuweather.com/en/severe-weather/st-johns-river-smashes-73-year-record-in-florida-with-flooding-that-could-last-into-2027/1961124"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "G20 leaders meet at Trump's Miami resort next week",
-      "summary": "The US hosts the G20 summit at Trump National Doral on Dec 14-15, with South Africa shut out and a Trump-Xi meeting expected to extend the US-China trade truce. Zelenskyy plans to use it to press Russia on ending the war."
+      "title": "India and the EU sign their trade deal on Wednesday",
+      "summary": "The EU approved signing the India-EU free trade agreement on Dec 9, and Modi is due to sign it in Brussels on Dec 16. It cuts or removes tariffs on over 90% of goods in a relationship worth about €180 billion a year, and should cut costs for European exporters by about €4 billion a year."
     },
     {
-      "title": "Congress flips on Jan 3, and the Iran war is the first test",
-      "summary": "Democrats take both chambers in three weeks, and the House has already voted to cut off US involvement in the Iran war without approval. Expect funding (due March 19), war powers and AI rules to dominate early 2027."
+      "title": "Spain is moving to a conservative government",
+      "summary": "Pedro Sánchez lost the snap election he called, and the People's Party's Alberto Núñez Feijóo is set to replace him ending more than eight years of Socialist-led government. The handover is already reshaping Spain's positions in Brussels, starting with the delayed EU budget talks."
     },
     {
-      "title": "Fuel is getting cheaper",
-      "summary": "Oil has fallen for two straight weeks to its lowest since August as markets bet the Iran war is winding down. Pump prices usually follow crude with a lag of a few weeks, so road-trip fuel costs should ease if the trend holds."
+      "title": "The US-China trade truce runs out Jan 10",
+      "summary": "The current US-China tariff truce expires in four weeks, and both sides are signalling an extension at this week's G20. If it lapses, tariffs on many Chinese-made goods could jump again, which would show up in prices of electronics and parts."
     }
   ],
   "glossary": [
     {
-      "term": "Continuing resolution (CR)",
-      "meaning": "A stopgap law that keeps agencies funded at existing levels when Congress has not passed full-year budgets."
+      "term": "Abraham Accords",
+      "meaning": "US-brokered agreements, begun in 2020, under which Arab states such as the UAE and Bahrain normalized relations with Israel."
     },
     {
-      "term": "War powers resolution",
-      "meaning": "A congressional vote, under the 1973 War Powers Act, directing the president to end US forces' involvement in hostilities Congress has not authorized."
+      "term": "Bundibugyo virus",
+      "meaning": "One of the Ebola virus species, first identified in Uganda in 2007, for which there is no approved vaccine or treatment."
     },
     {
-      "term": "Orthodox Christmas",
-      "meaning": "Christmas on Jan 7 under the Julian calendar, observed by the Russian Orthodox Church; Ukraine's main church moved to Dec 25 in 2023."
-    },
-    {
-      "term": "Black Hat",
-      "meaning": "A major cybersecurity conference where researchers present newly found vulnerabilities."
+      "term": "Multiannual Financial Framework (MFF)",
+      "meaning": "The EU's seven-year budget, which needs unanimous agreement from all member governments."
     }
   ]
 }

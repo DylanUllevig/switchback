@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-13",
+  "generated": "2026-12-13T11:42:43+00:00",
+  "lede": "World leaders converge on Miami for a G20 at Trump's Doral resort as mines and fuel shortages squeeze Iran, while Republicans close out the midterms by winning both Louisiana runoffs in a House Democrats will control 260-175.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "G20 opens Monday at Trump's Doral resort, with Xi due for dinner",
+      "summary": "The G20 leaders' summit runs Dec 14-15 at Trump National Doral Miami, and leaders began landing in South Florida on Saturday under heavy Secret Service security and road closures. South Africa is excluded, and Trump will host Xi Jinping for a small bilateral dinner on Tuesday. Trump says the US will extend the US-China trade truce, which expires Jan 10; Beijing has confirmed Xi will attend but has not commented on the truce.",
+      "why": "A Trump-Xi deal or rupture sets tariffs and prices for 2027, and the summit is the biggest gathering of world leaders on US soil in years.",
+      "category": "Politics",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+        },
+        {
+          "name": "WSVN 7News",
+          "url": "https://wsvn.com/news/politics/world-leaders-begin-arriving-in-south-florida-ahead-of-g20-summit/"
+        },
+        {
+          "name": "Yeni Safak",
+          "url": "https://en.yenisafak.com/world/trump-to-host-xi-for-g20-dinner-as-us-eyes-trade-truce-extension-3726638"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "More tankers hit in Hormuz as fuel shortages shut Iran down again",
+      "summary": "Iran's Revolutionary Guards said a supertanker carrying over 2 million barrels hit a mine and was abandoned on Friday night, and UK maritime authorities said a projectile struck an outbound tanker near Oman, with its crew safe; Hormuz traffic was about 80% below prewar levels in the week to Dec 9. Inside Iran, the government ordered its second nationwide shutdown in under a week and moved universities online to save gas, and the Health Ministry reports 98 carbon-monoxide deaths since late September as people burn makeshift heat.",
+      "why": "The US blockade and the mined strait are starving Iran of fuel while keeping a fifth of the world's prewar oil route close to shut.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/liveblog/202612126297"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/13/live-latest-iran-war-economy/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Republicans win the last two House races of the midterms",
+      "summary": "Republicans Gabe Firment and Blake Miguez won Saturday's runoffs in Louisiana's 5th and 6th districts, defeating Democrats Pat Moore and Chauna Banks. They were the final congressional contests of 2026, and the result sets the incoming House at 260 Democrats to 175 Republicans, with a net gain of one seat for Republicans in Louisiana.",
+      "why": "The House now has its final shape before Democrats take control on Jan 3 with one of the largest majorities in decades.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
+        },
+        {
+          "name": "Roll Call",
+          "url": "http://www.rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Zelenskyy backs a nine-day holiday truce and invites Trump to Ukraine",
+      "summary": "After a 50-minute call with Trump, Rubio, Witkoff and Kushner, Zelenskyy said Ukraine supports pauses over New Year (Dec 31-Jan 2) and Orthodox Christmas (Jan 6-8) that Moscow has accepted, while a Dec 24-26 window is still under discussion. He invited Trump to visit Ukraine. A source told the Kyiv Independent that Brigadier General Serhii Sirchenko was among four killed in Thursday's Kyiv car bombing.",
+      "why": "It is the first truce both sides have endorsed in months, but Russia has broken earlier ones and the fighting has not slowed yet.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "EU scraps its budget summit as Spain changes government",
+      "summary": "European Council President António Costa cancelled this week's talks on the EU's next seven-year budget after caretaker Spanish Prime Minister Pedro Sánchez, who lost his snap election, said he could not commit Spain before Alberto Núñez Feijóo takes over. Talks are pushed to the second half of January, despite Macron's threat to quit if there was no deal by Dec 31 and Italy calling the proposed cuts unacceptable.",
+      "why": "The budget decides EU spending on farms, defence and Ukraine from 2028, and the delay deepens a fight between member states.",
+      "category": "Politics",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/off-the-record-the-bloody-december-summit-that-never-was"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Trump holds back Saudi nuclear deal until Riyadh recognizes Israel",
+      "summary": "A senior US official told The Wall Street Journal the final exchange of notes for the 30-year US-Saudi civil nuclear agreement, signed in July, will not happen until Saudi Arabia joins the Abraham Accords. A Senate attempt to block the deal failed on Tuesday. Riyadh still says it will not normalize ties without a path to a Palestinian state.",
+      "why": "It ties nuclear technology in the Gulf to the first diplomatic test for Israel's new Eisenkot government.",
+      "category": "Politics",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Israel Hayom",
+          "url": "https://israelhayom.com/2026/12/11/trump-holds-up-saudi-nuclear-deal-until-kingdom-normalizes-ties-with-israel"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "OpenAI releases GPT-6.3 Astra, built to work on one task for hours",
+      "summary": "OpenAI began rolling out GPT-6.3 Astra to paid ChatGPT and Codex users and its API, at unchanged prices of $8 per million input tokens and $40 per million output. It handles audio and video directly, and a new persistent mode lets it work on a single request for hours. OpenAI's system card rates its cybersecurity capability as Critical, its highest tier.",
+      "why": "Long-running agents that work without supervision are the next big step in AI, and the security rating shows the risks rising with them.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic raises its AI risk rating and delays its next big model",
+      "summary": "Anthropic updated its August risk report on Dec 10, raising misalignment risk from 'very low' to 'low' and automated AI research risk from 'low' to 'uncertain', citing its much more capable internal 'Model 7'. It postponed pretraining of its next frontier model to January or later, and added a 14-day wait before new frontier models are used for capabilities research.",
+      "why": "It is a rare case of a leading AI lab publicly slowing its own frontier work over safety concerns.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Congo's Ebola outbreak passes 13,000 cases",
+      "summary": "Congo's Health Ministry reports 13,037 confirmed Ebola cases and 6,495 deaths in seven months, spread across 8 of 26 provinces. There is no approved vaccine or treatment for the Bundibugyo strain, and WHO chief Tedros has asked the UN Security Council for a six-month truce in the east so health teams can reach patients.",
+      "why": "It is by far the largest outbreak of this Ebola strain ever recorded, and fighting is the main obstacle to containing it.",
+      "category": "Health",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas"
+        },
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168970"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Heavy rain and storms head for flooded Florida and the Southeast",
+      "summary": "Forecasters expect 2-4 inches of rain in east-central Florida from Sunday to Tuesday, locally up to 7, plus 3-5 inches from southeast Georgia to North Carolina and possible tornadoes and 50-70 mph gusts Sunday and Monday. The St. Johns River is already in major flood at Sanford, DeLand and Cocoa after breaking a 73-year record, with some flooding expected to last into January.",
+      "why": "Roads and campgrounds along Florida's east coast and the Carolinas may be closed or flooded early this week.",
+      "category": "Climate",
+      "region": "US",
+      "sources": [
+        {
+          "name": "The Watchers (citing NWS)",
+          "url": "https://watchers.news/2026/12/12/us-weather-forecast-severe-storms-flooding-winter-weather"
+        },
+        {
+          "name": "AccuWeather",
+          "url": "https://www.accuweather.com/en/severe-weather/st-johns-river-smashes-73-year-record-in-florida-with-flooding-that-could-last-into-2027/1961124"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "India and the EU sign their trade deal on Wednesday",
+      "summary": "The EU approved signing the India-EU free trade agreement on Dec 9, and Modi is due to sign it in Brussels on Dec 16. It cuts or removes tariffs on over 90% of goods in a relationship worth about €180 billion a year, and should cut costs for European exporters by about €4 billion a year."
+    },
+    {
+      "title": "Spain is moving to a conservative government",
+      "summary": "Pedro Sánchez lost the snap election he called, and the People's Party's Alberto Núñez Feijóo is set to replace him ending more than eight years of Socialist-led government. The handover is already reshaping Spain's positions in Brussels, starting with the delayed EU budget talks."
+    },
+    {
+      "title": "The US-China trade truce runs out Jan 10",
+      "summary": "The current US-China tariff truce expires in four weeks, and both sides are signalling an extension at this week's G20. If it lapses, tariffs on many Chinese-made goods could jump again, which would show up in prices of electronics and parts."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Abraham Accords",
+      "meaning": "US-brokered agreements, begun in 2020, under which Arab states such as the UAE and Bahrain normalized relations with Israel."
+    },
+    {
+      "term": "Bundibugyo virus",
+      "meaning": "One of the Ebola virus species, first identified in Uganda in 2007, for which there is no approved vaccine or treatment."
+    },
+    {
+      "term": "Multiannual Financial Framework (MFF)",
+      "meaning": "The EU's seven-year budget, which needs unanimous agreement from all member governments."
+    }
+  ]
+}
