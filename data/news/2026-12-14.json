@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-14",
+  "generated": "2026-12-14T11:41:43+00:00",
+  "lede": "An earthquake kills at least 62 in western China as world leaders open the G20 at Trump's Doral resort, Israel's new government orders the October 7 inquiry Netanyahu refused, and Iran's tanker-mine claims are flatly denied by the US.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "G20 summit opens at Trump's Doral resort as Xi lands in Miami",
+      "summary": "Leaders from 34 delegations gathered at Trump National Doral for the G20 summit, which Trump opened with a promise to \"focus on peace as opposed to war.\" Xi Jinping arrived Sunday with Wang Yi and He Lifeng and stays until Wednesday; he and Trump are due to dine Tuesday, their fourth meeting this year. The White House says a trade deal is close.",
+      "why": "A Trump-Xi agreement, or a failure, sets the tariff picture for 2027 before the US-China truce expires Jan 10.",
+      "category": "Politics",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "CBS Miami",
+          "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Earthquake in China's Gansu province kills at least 62",
+      "summary": "A magnitude 5.8 quake struck Huining County in Gansu at 5:13 a.m. local time Monday at a depth of 10 km. Xinhua reports 62 dead (60 in Gansu, 2 in neighboring Ningxia) and 124 injured, 12 seriously. China raised its national earthquake response to Level II and sent more than 1,000 rescuers into freezing conditions.",
+      "why": "It is a heavy toll for a moderate quake, in a poor, mountainous region that was also hit by a deadly quake in late 2023.",
+      "category": "World",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261214/33524bd88dd44a5f938473a300b5b401/c.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Israel's new government orders a state inquiry into October 7",
+      "summary": "At its first cabinet meeting, Prime Minister Gadi Eisenkot's government unanimously approved a state commission of inquiry into the failures behind the Oct. 7, 2023 Hamas attack, going back to 2014 and including his own time as army chief. The Netanyahu government had refused one for more than three years. Eisenkot also pledged that within 18 months Hamas \"will be disarmed, or it will be destroyed.\"",
+      "why": "It is the clearest break yet from the Netanyahu era and could end careers across Israel's military and political leadership.",
+      "category": "Politics",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry"
+        },
+        {
+          "name": "JFeed",
+          "url": "https://www.jfeed.com/news-israel/eisenkot-first-cabinet-meeting-hamas-inquiry"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Iran says five tankers hit mines in Hormuz; the US calls it false",
+      "summary": "Iran's Revolutionary Guard said five oil tankers hit naval mines and caught fire in the Strait of Hormuz on Sunday. US Central Command said no ship has ever hit a mine in the recognized traffic lanes, which US forces cleared earlier this year. Separately, the Houthis claimed drone attacks on Riyadh, Jeddah port and a Saudi oil pipeline; Saudi air defenses reported intercepting a drone near Riyadh.",
+      "why": "Each claimed attack in Hormuz moves oil prices and shipping insurance, and the fighting is spreading to Saudi energy sites.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Explosives factory blast in Serbia kills 14 and injures more than 1,700",
+      "summary": "A series of explosions early Saturday destroyed parts of the state-owned Prva Iskra explosives plant in Baric, about 18 miles southwest of Belgrade. Officials say at least 14 people died, including a firefighter and a police officer, and 1,727 were injured, 121 of them children. About 6,000 residents were evacuated, Serbia declared three days of mourning, and the cause, including possible sabotage, is still unknown.",
+      "why": "The scale of the injuries is extraordinary for an industrial accident, and a sabotage finding would turn it into a security crisis for Serbia.",
+      "category": "World",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+        },
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/13/death-toll-rises-serbia-explosives-factory-blast/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Belgium's government collapses over the budget",
+      "summary": "King Philippe accepted Prime Minister Bart De Wever's resignation on Saturday after his five-party coalition failed to agree a 2027 budget. Belgium's deficit is above 5% of GDP, and the coalition split over healthcare cuts and a VAT rise opposed by the left-wing Vooruit party. The outgoing government stays on in a caretaker role.",
+      "why": "Another EU founding member is now without a working government, on top of Spain's handover, as the bloc fights over its own budget.",
+      "category": "Politics",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Sanchez and Feijoo meet to start Spain's handover of power",
+      "summary": "Outgoing Prime Minister Pedro Sanchez meets Popular Party leader Alberto Nunez Feijoo at Moncloa Palace on Monday to begin transferring power after the Nov. 29 election. The PP won 132 of 350 seats, so Feijoo needs the far-right Vox (52 seats), and the two parties are negotiating a deal.",
+      "why": "A PP-Vox coalition would put the far right in Spain's national government for the first time since the end of Franco's rule.",
+      "category": "Politics",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "The Local Spain",
+          "url": "https://www.thelocal.es/20261209/spains-sanchez-to-discuss-power-handover-to-right-wing-bloc-next-monday"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-midday"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Instagram, WhatsApp and Facebook go down worldwide for hours",
+      "summary": "Meta's apps began failing around 4 a.m. GMT Monday (10 p.m. Sunday Central), with outage reports spiking worldwide before services were gradually restored. Meta has not given a cause.",
+      "why": "Billions of people and many businesses rely on these apps for messaging and sales, so even a few hours offline is felt globally.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/world/meta-services-gradually-restored-following-global-outages-on-monday-3016397"
+        },
+        {
+          "name": "LBC",
+          "url": "https://www.lbc.co.uk/article/instagram-whatsapp-facebook-meta-down-5HjdpNJ_2/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Rallies in 100-plus US cities for chef killed on the New York subway",
+      "summary": "More than 100 events were held Saturday for Jacky Liang, a 42-year-old Chinese immigrant chef beaten on a New York subway platform by youths on Nov. 25 who died Dec. 4. A 17-year-old is indicted for murder and a 13-year-old faces family court charges. China has demanded severe punishment, and New York has expanded police and National Guard patrols in the subway.",
+      "why": "The case has become a national rallying point on anti-Asian violence and a diplomatic issue with Beijing.",
+      "category": "Culture",
+      "region": "US",
+      "sources": [
+        {
+          "name": "ABC News (AP)",
+          "url": "https://abcnews.com/US/wireStory/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-138873663"
+        },
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/13/subway-beating-death-brings-reckoning-over-anti-asian-violence-mamdani-says/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "West African bloc seeks a new deal with the breakaway Sahel juntas",
+      "summary": "At their 70th summit in Abuja on Sunday, ECOWAS leaders said they want a new cooperation framework with Mali, Burkina Faso and Niger, the military-run states that quit the bloc in January 2025. No return to the bloc was announced. Birame Diop took over the ECOWAS Commission with plans for the Eco single currency and a regional counter-terror brigade.",
+      "why": "The Sahel is one of the world's worst hotspots for jihadist violence, and the split has weakened West Africa's ability to respond.",
+      "category": "Politics",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/west-african-bloc-seeks-new-deal-sahel-abuja-summit/"
+        },
+        {
+          "name": "Africanews",
+          "url": "https://www.africanews.com/"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "Israel is out of the Netanyahu era",
+      "summary": "Gadi Eisenkot was sworn in as prime minister on Dec 10 after a narrow Knesset vote, ending Benjamin Netanyahu's long rule. He is resetting ties with Trump, who has invited him to the White House, and has opened the October 7 inquiry Netanyahu blocked."
+    },
+    {
+      "title": "The US-China trade truce runs out Jan 10",
+      "summary": "The current tariff truce expires in under four weeks, and Trump and Xi meet at the G20 this week. If it lapses, tariffs on many Chinese-made goods could jump again, which would show up in prices of electronics and parts."
+    },
+    {
+      "title": "The US may miss its defense bill for the first time since 1961",
+      "summary": "On Dec 10 the House blocked the $1.15 trillion defense bill 224-197 as Democrats and 14 Republicans demanded limits on the Iran war. If no version passes by year's end, a 64-year streak ends."
+    },
+    {
+      "title": "India and the EU sign their trade deal on Wednesday",
+      "summary": "Modi is due to sign the India-EU free trade agreement in Brussels on Dec 16. It cuts or removes tariffs on over 90% of goods traded between them."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "AES (Alliance of Sahel States)",
+      "meaning": "A confederation of Mali, Burkina Faso and Niger, all run by military governments, formed after they left ECOWAS."
+    },
+    {
+      "term": "CENTCOM",
+      "meaning": "US Central Command, the military headquarters responsible for US forces in the Middle East, including the Iran war."
+    },
+    {
+      "term": "State commission of inquiry",
+      "meaning": "Israel's most powerful type of investigation, led by a panel chosen by the Supreme Court president, with power to subpoena and recommend dismissals."
+    }
+  ]
+}

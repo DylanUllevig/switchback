@@ -1,215 +1,219 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-13T11:42:43+00:00",
-  "lede": "World leaders converge on Miami for a G20 at Trump's Doral resort as mines and fuel shortages squeeze Iran, while Republicans close out the midterms by winning both Louisiana runoffs in a House Democrats will control 260-175.",
+  "date": "2026-12-14",
+  "generated": "2026-12-14T11:41:43+00:00",
+  "lede": "An earthquake kills at least 62 in western China as world leaders open the G20 at Trump's Doral resort, Israel's new government orders the October 7 inquiry Netanyahu refused, and Iran's tanker-mine claims are flatly denied by the US.",
   "items": [
     {
       "rank": 1,
-      "title": "G20 opens Monday at Trump's Doral resort, with Xi due for dinner",
-      "summary": "The G20 leaders' summit runs Dec 14-15 at Trump National Doral Miami, and leaders began landing in South Florida on Saturday under heavy Secret Service security and road closures. South Africa is excluded, and Trump will host Xi Jinping for a small bilateral dinner on Tuesday. Trump says the US will extend the US-China trade truce, which expires Jan 10; Beijing has confirmed Xi will attend but has not commented on the truce.",
-      "why": "A Trump-Xi deal or rupture sets tariffs and prices for 2027, and the summit is the biggest gathering of world leaders on US soil in years.",
+      "title": "G20 summit opens at Trump's Doral resort as Xi lands in Miami",
+      "summary": "Leaders from 34 delegations gathered at Trump National Doral for the G20 summit, which Trump opened with a promise to \"focus on peace as opposed to war.\" Xi Jinping arrived Sunday with Wang Yi and He Lifeng and stays until Wednesday; he and Trump are due to dine Tuesday, their fourth meeting this year. The White House says a trade deal is close.",
+      "why": "A Trump-Xi agreement, or a failure, sets the tariff picture for 2027 before the US-China truce expires Jan 10.",
       "category": "Politics",
       "region": "Global",
       "sources": [
         {
+          "name": "CBS Miami",
+          "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
+        },
+        {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
-        },
-        {
-          "name": "WSVN 7News",
-          "url": "https://wsvn.com/news/politics/world-leaders-begin-arriving-in-south-florida-ahead-of-g20-summit/"
-        },
-        {
-          "name": "Yeni Safak",
-          "url": "https://en.yenisafak.com/world/trump-to-host-xi-for-g20-dinner-as-us-eyes-trade-truce-extension-3726638"
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "More tankers hit in Hormuz as fuel shortages shut Iran down again",
-      "summary": "Iran's Revolutionary Guards said a supertanker carrying over 2 million barrels hit a mine and was abandoned on Friday night, and UK maritime authorities said a projectile struck an outbound tanker near Oman, with its crew safe; Hormuz traffic was about 80% below prewar levels in the week to Dec 9. Inside Iran, the government ordered its second nationwide shutdown in under a week and moved universities online to save gas, and the Health Ministry reports 98 carbon-monoxide deaths since late September as people burn makeshift heat.",
-      "why": "The US blockade and the mined strait are starving Iran of fuel while keeping a fifth of the world's prewar oil route close to shut.",
-      "category": "Conflict",
-      "region": "Middle East",
+      "title": "Earthquake in China's Gansu province kills at least 62",
+      "summary": "A magnitude 5.8 quake struck Huining County in Gansu at 5:13 a.m. local time Monday at a depth of 10 km. Xinhua reports 62 dead (60 in Gansu, 2 in neighboring Ningxia) and 124 injured, 12 seriously. China raised its national earthquake response to Level II and sent more than 1,000 rescuers into freezing conditions.",
+      "why": "It is a heavy toll for a moderate quake, in a poor, mountainous region that was also hit by a deadly quake in late 2023.",
+      "category": "World",
+      "region": "Asia-Pacific",
       "sources": [
         {
-          "name": "Iran International",
-          "url": "https://www.iranintl.com/en/liveblog/202612126297"
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261214/33524bd88dd44a5f938473a300b5b401/c.html"
         },
         {
-          "name": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
-        },
-        {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/13/live-latest-iran-war-economy/"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Republicans win the last two House races of the midterms",
-      "summary": "Republicans Gabe Firment and Blake Miguez won Saturday's runoffs in Louisiana's 5th and 6th districts, defeating Democrats Pat Moore and Chauna Banks. They were the final congressional contests of 2026, and the result sets the incoming House at 260 Democrats to 175 Republicans, with a net gain of one seat for Republicans in Louisiana.",
-      "why": "The House now has its final shape before Democrats take control on Jan 3 with one of the largest majorities in decades.",
+      "title": "Israel's new government orders a state inquiry into October 7",
+      "summary": "At its first cabinet meeting, Prime Minister Gadi Eisenkot's government unanimously approved a state commission of inquiry into the failures behind the Oct. 7, 2023 Hamas attack, going back to 2014 and including his own time as army chief. The Netanyahu government had refused one for more than three years. Eisenkot also pledged that within 18 months Hamas \"will be disarmed, or it will be destroyed.\"",
+      "why": "It is the clearest break yet from the Netanyahu era and could end careers across Israel's military and political leadership.",
       "category": "Politics",
-      "region": "US",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/"
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry"
         },
         {
-          "name": "Roll Call",
-          "url": "http://www.rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
+          "name": "JFeed",
+          "url": "https://www.jfeed.com/news-israel/eisenkot-first-cabinet-meeting-hamas-inquiry"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Zelenskyy backs a nine-day holiday truce and invites Trump to Ukraine",
-      "summary": "After a 50-minute call with Trump, Rubio, Witkoff and Kushner, Zelenskyy said Ukraine supports pauses over New Year (Dec 31-Jan 2) and Orthodox Christmas (Jan 6-8) that Moscow has accepted, while a Dec 24-26 window is still under discussion. He invited Trump to visit Ukraine. A source told the Kyiv Independent that Brigadier General Serhii Sirchenko was among four killed in Thursday's Kyiv car bombing.",
-      "why": "It is the first truce both sides have endorsed in months, but Russia has broken earlier ones and the fighting has not slowed yet.",
+      "title": "Iran says five tankers hit mines in Hormuz; the US calls it false",
+      "summary": "Iran's Revolutionary Guard said five oil tankers hit naval mines and caught fire in the Strait of Hormuz on Sunday. US Central Command said no ship has ever hit a mine in the recognized traffic lanes, which US forces cleared earlier this year. Separately, the Houthis claimed drone attacks on Riyadh, Jeddah port and a Saudi oil pipeline; Saudi air defenses reported intercepting a drone near Riyadh.",
+      "why": "Each claimed attack in Hormuz moves oil prices and shipping insurance, and the fighting is spreading to Saudi energy sites.",
       "category": "Conflict",
-      "region": "Europe",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
         },
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-war-latest-general-officers-killed-in-kyiv-car-bombing-attack-source-says-graphic-content/"
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "EU scraps its budget summit as Spain changes government",
-      "summary": "European Council President António Costa cancelled this week's talks on the EU's next seven-year budget after caretaker Spanish Prime Minister Pedro Sánchez, who lost his snap election, said he could not commit Spain before Alberto Núñez Feijóo takes over. Talks are pushed to the second half of January, despite Macron's threat to quit if there was no deal by Dec 31 and Italy calling the proposed cuts unacceptable.",
-      "why": "The budget decides EU spending on farms, defence and Ukraine from 2028, and the delay deepens a fight between member states.",
-      "category": "Politics",
+      "title": "Explosives factory blast in Serbia kills 14 and injures more than 1,700",
+      "summary": "A series of explosions early Saturday destroyed parts of the state-owned Prva Iskra explosives plant in Baric, about 18 miles southwest of Belgrade. Officials say at least 14 people died, including a firefighter and a police officer, and 1,727 were injured, 121 of them children. About 6,000 residents were evacuated, Serbia declared three days of mourning, and the cause, including possible sabotage, is still unknown.",
+      "why": "The scale of the injuries is extraordinary for an industrial accident, and a sabotage finding would turn it into a security crisis for Serbia.",
+      "category": "World",
       "region": "Europe",
       "sources": [
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/12/off-the-record-the-bloody-december-summit-that-never-was"
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
         },
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay"
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/13/death-toll-rises-serbia-explosives-factory-blast/"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Trump holds back Saudi nuclear deal until Riyadh recognizes Israel",
-      "summary": "A senior US official told The Wall Street Journal the final exchange of notes for the 30-year US-Saudi civil nuclear agreement, signed in July, will not happen until Saudi Arabia joins the Abraham Accords. A Senate attempt to block the deal failed on Tuesday. Riyadh still says it will not normalize ties without a path to a Palestinian state.",
-      "why": "It ties nuclear technology in the Gulf to the first diplomatic test for Israel's new Eisenkot government.",
+      "title": "Belgium's government collapses over the budget",
+      "summary": "King Philippe accepted Prime Minister Bart De Wever's resignation on Saturday after his five-party coalition failed to agree a 2027 budget. Belgium's deficit is above 5% of GDP, and the coalition split over healthcare cuts and a VAT rise opposed by the left-wing Vooruit party. The outgoing government stays on in a caretaker role.",
+      "why": "Another EU founding member is now without a working government, on top of Spain's handover, as the bloc fights over its own budget.",
       "category": "Politics",
-      "region": "Middle East",
+      "region": "Europe",
       "sources": [
         {
-          "name": "Israel Hayom",
-          "url": "https://israelhayom.com/2026/12/11/trump-holds-up-saudi-nuclear-deal-until-kingdom-normalizes-ties-with-israel"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
         },
         {
-          "name": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "OpenAI releases GPT-6.3 Astra, built to work on one task for hours",
-      "summary": "OpenAI began rolling out GPT-6.3 Astra to paid ChatGPT and Codex users and its API, at unchanged prices of $8 per million input tokens and $40 per million output. It handles audio and video directly, and a new persistent mode lets it work on a single request for hours. OpenAI's system card rates its cybersecurity capability as Critical, its highest tier.",
-      "why": "Long-running agents that work without supervision are the next big step in AI, and the security rating shows the risks rising with them.",
-      "category": "Tech & AI",
-      "region": "Global",
+      "title": "Sanchez and Feijoo meet to start Spain's handover of power",
+      "summary": "Outgoing Prime Minister Pedro Sanchez meets Popular Party leader Alberto Nunez Feijoo at Moncloa Palace on Monday to begin transferring power after the Nov. 29 election. The PP won 132 of 350 seats, so Feijoo needs the far-right Vox (52 seats), and the two parties are negotiating a deal.",
+      "why": "A PP-Vox coalition would put the far right in Spain's national government for the first time since the end of Franco's rule.",
+      "category": "Politics",
+      "region": "Europe",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          "name": "The Local Spain",
+          "url": "https://www.thelocal.es/20261209/spains-sanchez-to-discuss-power-handover-to-right-wing-bloc-next-monday"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-midday"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Anthropic raises its AI risk rating and delays its next big model",
-      "summary": "Anthropic updated its August risk report on Dec 10, raising misalignment risk from 'very low' to 'low' and automated AI research risk from 'low' to 'uncertain', citing its much more capable internal 'Model 7'. It postponed pretraining of its next frontier model to January or later, and added a 14-day wait before new frontier models are used for capabilities research.",
-      "why": "It is a rare case of a leading AI lab publicly slowing its own frontier work over safety concerns.",
+      "title": "Instagram, WhatsApp and Facebook go down worldwide for hours",
+      "summary": "Meta's apps began failing around 4 a.m. GMT Monday (10 p.m. Sunday Central), with outage reports spiking worldwide before services were gradually restored. Meta has not given a cause.",
+      "why": "Billions of people and many businesses rely on these apps for messaging and sales, so even a few hours offline is felt globally.",
       "category": "Tech & AI",
       "region": "Global",
       "sources": [
         {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/risk-report-updates"
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/world/meta-services-gradually-restored-following-global-outages-on-monday-3016397"
+        },
+        {
+          "name": "LBC",
+          "url": "https://www.lbc.co.uk/article/instagram-whatsapp-facebook-meta-down-5HjdpNJ_2/"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Congo's Ebola outbreak passes 13,000 cases",
-      "summary": "Congo's Health Ministry reports 13,037 confirmed Ebola cases and 6,495 deaths in seven months, spread across 8 of 26 provinces. There is no approved vaccine or treatment for the Bundibugyo strain, and WHO chief Tedros has asked the UN Security Council for a six-month truce in the east so health teams can reach patients.",
-      "why": "It is by far the largest outbreak of this Ebola strain ever recorded, and fighting is the main obstacle to containing it.",
-      "category": "Health",
-      "region": "Africa",
+      "title": "Rallies in 100-plus US cities for chef killed on the New York subway",
+      "summary": "More than 100 events were held Saturday for Jacky Liang, a 42-year-old Chinese immigrant chef beaten on a New York subway platform by youths on Nov. 25 who died Dec. 4. A 17-year-old is indicted for murder and a 13-year-old faces family court charges. China has demanded severe punishment, and New York has expanded police and National Guard patrols in the subway.",
+      "why": "The case has become a national rallying point on anti-Asian violence and a diplomatic issue with Beijing.",
+      "category": "Culture",
+      "region": "US",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas"
+          "name": "ABC News (AP)",
+          "url": "https://abcnews.com/US/wireStory/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-138873663"
         },
         {
-          "name": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168970"
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/13/subway-beating-death-brings-reckoning-over-anti-asian-violence-mamdani-says/"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Heavy rain and storms head for flooded Florida and the Southeast",
-      "summary": "Forecasters expect 2-4 inches of rain in east-central Florida from Sunday to Tuesday, locally up to 7, plus 3-5 inches from southeast Georgia to North Carolina and possible tornadoes and 50-70 mph gusts Sunday and Monday. The St. Johns River is already in major flood at Sanford, DeLand and Cocoa after breaking a 73-year record, with some flooding expected to last into January.",
-      "why": "Roads and campgrounds along Florida's east coast and the Carolinas may be closed or flooded early this week.",
-      "category": "Climate",
-      "region": "US",
+      "title": "West African bloc seeks a new deal with the breakaway Sahel juntas",
+      "summary": "At their 70th summit in Abuja on Sunday, ECOWAS leaders said they want a new cooperation framework with Mali, Burkina Faso and Niger, the military-run states that quit the bloc in January 2025. No return to the bloc was announced. Birame Diop took over the ECOWAS Commission with plans for the Eco single currency and a regional counter-terror brigade.",
+      "why": "The Sahel is one of the world's worst hotspots for jihadist violence, and the split has weakened West Africa's ability to respond.",
+      "category": "Politics",
+      "region": "Africa",
       "sources": [
         {
-          "name": "The Watchers (citing NWS)",
-          "url": "https://watchers.news/2026/12/12/us-weather-forecast-severe-storms-flooding-winter-weather"
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/west-african-bloc-seeks-new-deal-sahel-abuja-summit/"
         },
         {
-          "name": "AccuWeather",
-          "url": "https://www.accuweather.com/en/severe-weather/st-johns-river-smashes-73-year-record-in-florida-with-flooding-that-could-last-into-2027/1961124"
+          "name": "Africanews",
+          "url": "https://www.africanews.com/"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "India and the EU sign their trade deal on Wednesday",
-      "summary": "The EU approved signing the India-EU free trade agreement on Dec 9, and Modi is due to sign it in Brussels on Dec 16. It cuts or removes tariffs on over 90% of goods in a relationship worth about €180 billion a year, and should cut costs for European exporters by about €4 billion a year."
-    },
-    {
-      "title": "Spain is moving to a conservative government",
-      "summary": "Pedro Sánchez lost the snap election he called, and the People's Party's Alberto Núñez Feijóo is set to replace him ending more than eight years of Socialist-led government. The handover is already reshaping Spain's positions in Brussels, starting with the delayed EU budget talks."
+      "title": "Israel is out of the Netanyahu era",
+      "summary": "Gadi Eisenkot was sworn in as prime minister on Dec 10 after a narrow Knesset vote, ending Benjamin Netanyahu's long rule. He is resetting ties with Trump, who has invited him to the White House, and has opened the October 7 inquiry Netanyahu blocked."
     },
     {
       "title": "The US-China trade truce runs out Jan 10",
-      "summary": "The current US-China tariff truce expires in four weeks, and both sides are signalling an extension at this week's G20. If it lapses, tariffs on many Chinese-made goods could jump again, which would show up in prices of electronics and parts."
+      "summary": "The current tariff truce expires in under four weeks, and Trump and Xi meet at the G20 this week. If it lapses, tariffs on many Chinese-made goods could jump again, which would show up in prices of electronics and parts."
+    },
+    {
+      "title": "The US may miss its defense bill for the first time since 1961",
+      "summary": "On Dec 10 the House blocked the $1.15 trillion defense bill 224-197 as Democrats and 14 Republicans demanded limits on the Iran war. If no version passes by year's end, a 64-year streak ends."
+    },
+    {
+      "title": "India and the EU sign their trade deal on Wednesday",
+      "summary": "Modi is due to sign the India-EU free trade agreement in Brussels on Dec 16. It cuts or removes tariffs on over 90% of goods traded between them."
     }
   ],
   "glossary": [
     {
-      "term": "Abraham Accords",
-      "meaning": "US-brokered agreements, begun in 2020, under which Arab states such as the UAE and Bahrain normalized relations with Israel."
+      "term": "AES (Alliance of Sahel States)",
+      "meaning": "A confederation of Mali, Burkina Faso and Niger, all run by military governments, formed after they left ECOWAS."
     },
     {
-      "term": "Bundibugyo virus",
-      "meaning": "One of the Ebola virus species, first identified in Uganda in 2007, for which there is no approved vaccine or treatment."
+      "term": "CENTCOM",
+      "meaning": "US Central Command, the military headquarters responsible for US forces in the Middle East, including the Iran war."
     },
     {
-      "term": "Multiannual Financial Framework (MFF)",
-      "meaning": "The EU's seven-year budget, which needs unanimous agreement from all member governments."
+      "term": "State commission of inquiry",
+      "meaning": "Israel's most powerful type of investigation, led by a panel chosen by the Supreme Court president, with power to subpoena and recommend dismissals."
     }
   ]
 }
