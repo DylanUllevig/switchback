@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-15T11:42:18+00:00",
+  "lede": "Putin tells the Miami G20 by video that Russia is open to peace as European leaders confront him, while an LNG tanker burns in the Strait of Hormuz and Nvidia halts its China-compliant AI chip shipments.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Putin addresses the G20 by video and Europe's leaders push back",
+      "summary": "On the summit's first day at Trump National Doral, Vladimir Putin told leaders by video link that Moscow is open to a peaceful settlement but that Ukraine must first 'confirm its legitimacy.' German Chancellor Friedrich Merz asked Foreign Minister Sergey Lavrov directly how many more Russian soldiers Moscow would sacrifice, and Ursula von der Leyen asked why Putin would not end the war 'today.' Trump afterward said Zelenskyy shares blame; Xi Jinping used his remarks to warn against protectionism, and the summit closes today with a Trump-Xi dinner.",
+      "why": "It put Putin and Europe's leaders in the same virtual room and showed how far apart Washington and Europe remain on how to end the war.",
+      "category": "Politics",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "NPR (via WVXU)",
+          "url": "https://www.wvxu.org/news-from-npr/2026-12-15/putin-tells-the-g20-in-a-video-address-that-russia-is-open-to-peace-with-ukraine"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "LNG tanker set on fire by a projectile in the Strait of Hormuz",
+      "summary": "An outbound liquefied natural gas tanker was hit by an unidentified projectile about 11 nautical miles west of Khasab, Oman, starting an engine-room fire, the UK's maritime security agency UKMTO said; all crew were reported safe. A second tanker was hit with no significant damage. Iran's Revolutionary Guards navy said two tankers caught fire after striking naval mines.",
+      "why": "Each new strike in Hormuz keeps oil and gas prices high and feeds the inflation that central banks are now raising rates to fight.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Reuters (via Cyprus Mail)",
+          "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+        },
+        {
+          "name": "Arab News Pakistan",
+          "url": "https://www.arabnews.pk/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3010007"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Nvidia halts shipments to China of chips built to meet US rules",
+      "summary": "Nvidia has suspended deliveries to Chinese customers of AI chips designed to comply with US export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled December trial shipments of the RTX Pro 5500, Reuters reported. Chinese buyers had reportedly ordered more than 3 million RTX Pro 5500 cards worth over $35 billion. Nvidia, which made $11.05 billion from China and Hong Kong last quarter, did not comment.",
+      "why": "It reverses Nvidia's strategy of selling downgraded chips to China and comes as the company faces bipartisan scrutiny over alleged chip diversion.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-china-shipments-ai-055304261.html"
+        },
+        {
+          "name": "TechSpot",
+          "url": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "US signs trade deals with India and Vietnam at the G20",
+      "summary": "Trump and Vietnamese President To Lam signed a trade agreement under which Vietnam will buy $2.6 billion in US farm goods and dozens of Boeing jets; the US tariff rate Vietnam accepted was not stated. Separately, US Trade Representative Jamieson Greer and India's Piyush Goyal signed an interim trade agreement with Trump and Narendra Modi present. Trump put the India deal at over $500 billion, a figure not independently confirmed.",
+      "why": "The deals lock in tariff terms with two of the biggest manufacturing alternatives to China, while talks with Canada and Mexico remain unfinished.",
+      "category": "Economy",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Reuters (via WTVB)",
+          "url": "https://wtvbam.com/2026/12/14/trump-vietnamese-president-lam-sign-trade-agreement/"
+        },
+        {
+          "name": "The Statesman",
+          "url": "https://www.thestatesman.com/india/india-us-sign-interim-bilateral-trade-agreement-miami-on-g20-sidelines-1503674468.html"
+        },
+        {
+          "name": "TRT World",
+          "url": "https://www.trtworld.com/article/edef652ef001"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "North Korea vows to speed up its nuclear buildup",
+      "summary": "A senior Workers' Party official said a US-South Korea Nuclear Consultative Group meeting at the Pentagon gave 'further impetus' to North Korea's nuclear program and that 'decisive steps' will be proposed at a party plenary meeting in late December. Kim Jong Un met nuclear experts and set year-by-year goals. IAEA chief Rafael Grossi told CBS the North is nearing 100 weapons.",
+      "why": "Pyongyang is signaling its arsenal is permanent and that it will not return to talks on Trump's terms.",
+      "category": "Conflict",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
+      "summary": "President Abelardo de la Espriella announced in a televised speech that Colombia is severing relations with Cuba and Nicaragua and gave their diplomats 24 hours to leave, citing political persecution and other human rights abuses. It fulfills a pledge he made before taking office. Neither government had responded by early Tuesday.",
+      "why": "It marks a sharp rightward turn in Colombian foreign policy and aligns Bogota more closely with Washington's pressure on Havana.",
+      "category": "Politics",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Raoni Metuktire, the Kayapo chief who took the Amazon fight global, dies at 94",
+      "summary": "Raoni Metuktire died Monday in Mato Grosso, Brazil, Brazil's Ministry of Indigenous Peoples confirmed. He had been in palliative care for gastrointestinal cancer since September. For five decades he campaigned against deforestation and for Indigenous land rights, becoming one of the best-known faces of the Amazon worldwide.",
+      "why": "He was the most recognizable symbol of Indigenous resistance in the Amazon for half a century.",
+      "category": "Culture",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "UPI (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/brazilian-indigenous-leader-raoni-metuktire-194643143.html"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Boeing hits a 20-month low after a 777X engine fix fails",
+      "summary": "GE Aerospace said its proposed fix for a durability problem with the GE9X engine's mid-seal did not pass testing and it is pursuing a different approach. Boeing shares fell more than 5% early Monday. The 777-9 is due to enter service in 2027, already nearly seven years late.",
+      "why": "Another delay would hit airlines like Emirates and Lufthansa that are waiting on the jet, and Boeing's cash recovery.",
+      "category": "Economy",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Stocks slide ahead of a week of global rate hikes",
+      "summary": "The S&P 500 fell 1.17% and the Nasdaq 1.19% on Monday, led by chip stocks. The European Central Bank and Bank of England are expected to raise rates Thursday and the Bank of Japan on Friday, after the Fed hiked last week. The ECB move would be its third hike this year, taking its rate to 2.75%, with eurozone inflation at 3.7%.",
+      "why": "Borrowing costs are rising almost everywhere at once, driven by the energy shock from the Iran war.",
+      "category": "Economy",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "The Standard (Hong Kong)",
+          "url": "https://www.thestandard.com.hk/news/article/351388/Morning-Recap-December-15-2026"
+        },
+        {
+          "name": "AFP (via Yahoo Finance UK)",
+          "url": "https://uk.finance.yahoo.com/news/ecb-set-close-tumultuous-third-025725740.html"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "House tries again to pass the defense bill and spy-powers renewal",
+      "summary": "After a combined rule failed last week, the House Rules Committee approved separate rules for the annual defense bill (NDAA) and the FISA Section 702 surveillance renewal, with votes possible as soon as Tuesday. The FISA extension was shortened to September 30, 2027. Many Democrats may oppose the NDAA over the lack of limits on Iran war funding, and Trump has threatened a veto if such limits are added.",
+      "why": "Congress has passed a defense bill every year since 1961, and the window closes before Democrats take the House on January 3.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "Every major central bank is raising rates in the same month",
+      "summary": "The Fed hiked last week, and the ECB, Bank of England and Bank of Japan are all expected to follow this week, with Japan's rate set to reach a 31-year high. Christine Lagarde hands the ECB to Pablo Hernandez de Cos in February, so expect loans and mortgages to stay expensive into 2027."
+    },
+    {
+      "title": "The US-China trade truce runs out Jan 10",
+      "summary": "Trump and Xi meet for dinner tonight in Miami, their fourth meeting this year, and Trump has said the truce will likely be extended. Nvidia's China halt shows chips remain the sharpest friction point."
+    },
+    {
+      "title": "Hormuz is still a war zone for shipping",
+      "summary": "Tankers keep being struck near the Strait of Hormuz, and Iran says it has laid mines. Fuel and gas prices will stay sensitive to every new incident until there is a ceasefire with Iran."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "UKMTO",
+      "meaning": "UK Maritime Trade Operations, a Royal Navy center that tracks and reports attacks on ships in the Middle East."
+    },
+    {
+      "term": "FISA Section 702",
+      "meaning": "A US law that lets intelligence agencies collect communications of foreigners abroad without a warrant; it must be renewed by Congress periodically."
+    },
+    {
+      "term": "Nuclear Consultative Group",
+      "meaning": "A US-South Korea body set up in 2023 to coordinate how US nuclear weapons would deter or respond to North Korea."
+    },
+    {
+      "term": "GE9X",
+      "meaning": "The GE Aerospace engine built for Boeing's 777X, the largest commercial jet engine ever built."
+    }
+  ]
+}
