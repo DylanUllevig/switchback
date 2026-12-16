@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-16T11:41:23+00:00",
+  "lede": "Iran says it has ordered its forces to break the US blockade of Hormuz as more tankers are hit, Russia pounds Kyiv in the middle of the war's biggest prisoner swap, and Trump and Xi close the G20 with a chip pledge but no trade-truce extension.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Iran orders moves to break the US blockade as more tankers are hit in Hormuz",
+      "summary": "Iran's security chief Mohsen Rezaei said the armed forces have received orders to 'break' the US naval blockade on a set timeline, and an Iranian military official warned of pre-emptive strikes on US ships. UK maritime authorities reported two more tankers hit in the Strait of Hormuz, one a Qatar-linked gas carrier, plus a drone strike on a tanker near Iraq's Basra port. The US says Iran's oil exports have been cut to zero.",
+      "why": "A direct Iran-US naval clash would turn a shipping war into a wider war and hit energy prices worldwide.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Russia strikes Kyiv as the war's biggest prisoner swap gets under way",
+      "summary": "Overnight Russian missile strikes killed at least seven people in Kyiv and several more in the Dnipropetrovsk, Zaporizhzhia and Kirovohrad regions, injuring at least 20, as the two sides exchanged prisoners in Belarus. More than 3,000 prisoners are due to be swapped over two days, starting with 500 each on Tuesday, under a deal struck in Abu Dhabi and overseen by US envoys Steve Witkoff and Jared Kushner.",
+      "why": "The swap is the most concrete result of US-brokered talks so far, but the strikes show the war itself is not slowing.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Trump and Xi close the G20 with a chip pledge but no truce extension",
+      "summary": "Trump hosted Xi Jinping for a roughly 2.5-hour dinner at Doral after the G20 ended. China's readout says Trump offered to export more chips to China, both sides agreed to cooperate on semiconductors, and Trump said US Taiwan policy is unchanged and the US does not support Taiwan independence; the White House had not confirmed the details. No extension of the US-China tariff truce, which expires January 10, was announced.",
+      "why": "The truce keeps tariffs of up to 145% suspended, so its fate decides prices on a large share of US imports in the new year.",
+      "category": "Politics",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "People's Daily (Xinhua readout)",
+          "url": "http://en.people.cn/n3/2026/1216/c90000-20530118.html"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Oil falls to a four-month low despite the Hormuz attacks",
+      "summary": "Brent crude settled at $83.17 a barrel on Tuesday and US crude at $76.08, both about 2% lower and the weakest since early August, as worries about slowing growth and a 2027 supply surplus outweighed shipping risks. Prices recovered about 1% early Wednesday after a surprise drop in US stockpiles.",
+      "why": "Markets are betting the oil shock has peaked, which eases pressure on fuel prices even as central banks keep raising rates.",
+      "category": "Economy",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "The Nation (Reuters)",
+          "url": "https://www.nationthailand.com/news/world/40074689"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Report details secret US push for Cuba to hand over key industries",
+      "summary": "A year-long USA Today investigation reports that secret US-Cuba talks sought to have Havana give up control of major state-owned industries in exchange for sanctions relief, and have been stalled for months. The New York Times separately reported that the administration is urging Cuba's leaders to accept exile or face military action, while Cuba struggles with fuel shortages and a failing power grid.",
+      "why": "It shows how far Washington is prepared to go on Cuba, and military action 90 miles from Florida is now openly discussed.",
+      "category": "Politics",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "The National Desk",
+          "url": "https://thenationaldesk.com/news/americas-news-now/us-pressed-cuba-to-give-up-control-of-key-industries-for-sanctions-relief-report"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "House fails again to start debate on the defense bill",
+      "summary": "The rule to bring the $1.15 trillion defense authorization bill to the floor failed 212-216, with four Republicans joining all Democrats, the second such defeat in two weeks. Leaders pulled a separate vote on renewing the FISA Section 702 surveillance powers, which they had already cut back to run only to September 2027.",
+      "why": "Congress has passed the defense bill 65 years in a row; if it slips to January, a Democratic Congress will rewrite it.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Roll Call",
+          "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Allstate says its weeks-long outage was caused by AI-driven cyberattacks",
+      "summary": "In a filing with US regulators, Allstate said that suspicious activity it detected from November 18 was 'artificial intelligence-driven cyberattacks', which forced it to take applications offline and disrupted customer service and new sales. The insurer says it does not expect a material financial impact and that customers will not lose coverage or pay late fees.",
+      "why": "It is one of the first times a major US company has formally blamed AI-driven hacking for a large outage.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "SEC filing (Allstate 8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Uganda arrests ex-army chief and opposition leader Mugisha Muntu",
+      "summary": "Soldiers arrested Mugisha Muntu, a former military chief who helped bring President Museveni to power in 1986 and now leads an opposition party, over alleged 'subversive activities'. Army chief Muhoozi Kainerugaba, the president's son, said he ordered the arrest, and the military says Muntu will face a court martial.",
+      "why": "Rights groups see a widening crackdown on critics as Muhoozi positions himself to succeed his father.",
+      "category": "Politics",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.pk/world/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion-3010077"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Judge throws out the latest case against James Comey",
+      "summary": "Federal judge Trevor McFadden, a Trump appointee, dismissed charges that former FBI director James Comey leaked classified information in 2016, ruling that prosecutors filed too late. The ruling does not bar a future grand-jury indictment, and the Justice Department says it will press on.",
+      "why": "It is another setback for the administration's prosecutions of its critics.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://axios.com/2026/12/14/james-comey-charges-tossed-judge"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Australia has warmed 1.59 C since 1910, national climate report finds",
+      "summary": "The State of the Climate 2026 report from CSIRO and the Bureau of Meteorology says 10 of Australia's 11 warmest years have come since 2013 and surrounding seas have warmed about 1.08 C since 1900. It also finds more extreme fire-weather days, longer fire seasons and global sea levels more than 23 cm higher than in 1900.",
+      "why": "Australia's two-yearly report is one of the clearest national measures of how fast warming is changing fire and flood risk.",
+      "category": "Climate",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "CSIRO",
+          "url": "https://www.csiro.au/en/news/All/News/2026/December/State-of-the-Climate-2026"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "The US-China trade truce runs out January 10",
+      "summary": "The pause keeps 2025 tariffs on Chinese goods suspended while China keeps rare earth exports flowing and buys US farm goods. Trump says it will be extended, but nothing has been signed and US officials expect only short renewals."
+    },
+    {
+      "title": "A Democratic Congress takes over in January",
+      "summary": "Republicans are racing to pass the defense bill and surveillance renewal before the new Congress is sworn in. Anything left unfinished will be reshaped by Democrats who will control both chambers."
+    },
+    {
+      "title": "Three more central banks decide this week",
+      "summary": "After the Fed raised rates on December 9, the ECB, Bank of England and Bank of Japan are expected to raise theirs too, with the Bank of Japan tipped to reach 1.5%. Higher borrowing costs are spreading worldwide as the Iran war keeps energy prices elevated."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "NDAA",
+      "meaning": "The National Defense Authorization Act, the yearly law setting US military policy and spending levels, passed every year since 1961."
+    },
+    {
+      "term": "Muhoozi Kainerugaba",
+      "meaning": "Uganda's army chief and the son of President Yoweri Museveni, widely seen as positioning himself to succeed his father."
+    },
+    {
+      "term": "8-K",
+      "meaning": "A form US-listed companies must file with the SEC to disclose major events, such as a serious cyber incident, within days."
+    }
+  ]
+}

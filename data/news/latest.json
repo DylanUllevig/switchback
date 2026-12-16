@@ -1,211 +1,191 @@
 {
-  "date": "2026-12-15",
-  "generated": "2026-12-15T11:42:18+00:00",
-  "lede": "Putin tells the Miami G20 by video that Russia is open to peace as European leaders confront him, while an LNG tanker burns in the Strait of Hormuz and Nvidia halts its China-compliant AI chip shipments.",
+  "date": "2026-12-16",
+  "generated": "2026-12-16T11:41:23+00:00",
+  "lede": "Iran says it has ordered its forces to break the US blockade of Hormuz as more tankers are hit, Russia pounds Kyiv in the middle of the war's biggest prisoner swap, and Trump and Xi close the G20 with a chip pledge but no trade-truce extension.",
   "items": [
     {
       "rank": 1,
-      "title": "Putin addresses the G20 by video and Europe's leaders push back",
-      "summary": "On the summit's first day at Trump National Doral, Vladimir Putin told leaders by video link that Moscow is open to a peaceful settlement but that Ukraine must first 'confirm its legitimacy.' German Chancellor Friedrich Merz asked Foreign Minister Sergey Lavrov directly how many more Russian soldiers Moscow would sacrifice, and Ursula von der Leyen asked why Putin would not end the war 'today.' Trump afterward said Zelenskyy shares blame; Xi Jinping used his remarks to warn against protectionism, and the summit closes today with a Trump-Xi dinner.",
-      "why": "It put Putin and Europe's leaders in the same virtual room and showed how far apart Washington and Europe remain on how to end the war.",
-      "category": "Politics",
-      "region": "Global",
+      "title": "Iran orders moves to break the US blockade as more tankers are hit in Hormuz",
+      "summary": "Iran's security chief Mohsen Rezaei said the armed forces have received orders to 'break' the US naval blockade on a set timeline, and an Iranian military official warned of pre-emptive strikes on US ships. UK maritime authorities reported two more tankers hit in the Strait of Hormuz, one a Qatar-linked gas carrier, plus a drone strike on a tanker near Iraq's Basra port. The US says Iran's oil exports have been cut to zero.",
+      "why": "A direct Iran-US naval clash would turn a shipping war into a wider war and hit energy prices worldwide.",
+      "category": "Conflict",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "NPR (via WVXU)",
-          "url": "https://www.wvxu.org/news-from-npr/2026-12-15/putin-tells-the-g20-in-a-video-address-that-russia-is-open-to-peace-with-ukraine"
-        },
-        {
           "name": "Al Jazeera",
-          "url": "https://aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
         },
         {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "LNG tanker set on fire by a projectile in the Strait of Hormuz",
-      "summary": "An outbound liquefied natural gas tanker was hit by an unidentified projectile about 11 nautical miles west of Khasab, Oman, starting an engine-room fire, the UK's maritime security agency UKMTO said; all crew were reported safe. A second tanker was hit with no significant damage. Iran's Revolutionary Guards navy said two tankers caught fire after striking naval mines.",
-      "why": "Each new strike in Hormuz keeps oil and gas prices high and feeds the inflation that central banks are now raising rates to fight.",
+      "title": "Russia strikes Kyiv as the war's biggest prisoner swap gets under way",
+      "summary": "Overnight Russian missile strikes killed at least seven people in Kyiv and several more in the Dnipropetrovsk, Zaporizhzhia and Kirovohrad regions, injuring at least 20, as the two sides exchanged prisoners in Belarus. More than 3,000 prisoners are due to be swapped over two days, starting with 500 each on Tuesday, under a deal struck in Abu Dhabi and overseen by US envoys Steve Witkoff and Jared Kushner.",
+      "why": "The swap is the most concrete result of US-brokered talks so far, but the strikes show the war itself is not slowing.",
       "category": "Conflict",
-      "region": "Middle East",
+      "region": "Europe",
       "sources": [
         {
-          "name": "Reuters (via Cyprus Mail)",
-          "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
-        },
-        {
-          "name": "Arab News Pakistan",
-          "url": "https://www.arabnews.pk/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3010007"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Nvidia halts shipments to China of chips built to meet US rules",
-      "summary": "Nvidia has suspended deliveries to Chinese customers of AI chips designed to comply with US export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled December trial shipments of the RTX Pro 5500, Reuters reported. Chinese buyers had reportedly ordered more than 3 million RTX Pro 5500 cards worth over $35 billion. Nvidia, which made $11.05 billion from China and Hong Kong last quarter, did not comment.",
-      "why": "It reverses Nvidia's strategy of selling downgraded chips to China and comes as the company faces bipartisan scrutiny over alleged chip diversion.",
-      "category": "Tech & AI",
+      "title": "Trump and Xi close the G20 with a chip pledge but no truce extension",
+      "summary": "Trump hosted Xi Jinping for a roughly 2.5-hour dinner at Doral after the G20 ended. China's readout says Trump offered to export more chips to China, both sides agreed to cooperate on semiconductors, and Trump said US Taiwan policy is unchanged and the US does not support Taiwan independence; the White House had not confirmed the details. No extension of the US-China tariff truce, which expires January 10, was announced.",
+      "why": "The truce keeps tariffs of up to 145% suspended, so its fate decides prices on a large share of US imports in the new year.",
+      "category": "Politics",
       "region": "Global",
       "sources": [
         {
-          "name": "Reuters (via Yahoo Finance)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-china-shipments-ai-055304261.html"
+          "name": "People's Daily (Xinhua readout)",
+          "url": "http://en.people.cn/n3/2026/1216/c90000-20530118.html"
         },
         {
-          "name": "TechSpot",
-          "url": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html"
+          "name": "Fox News",
+          "url": "https://foxnews.com/live-news/trump-g20-india-miami-china-december-15"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "US signs trade deals with India and Vietnam at the G20",
-      "summary": "Trump and Vietnamese President To Lam signed a trade agreement under which Vietnam will buy $2.6 billion in US farm goods and dozens of Boeing jets; the US tariff rate Vietnam accepted was not stated. Separately, US Trade Representative Jamieson Greer and India's Piyush Goyal signed an interim trade agreement with Trump and Narendra Modi present. Trump put the India deal at over $500 billion, a figure not independently confirmed.",
-      "why": "The deals lock in tariff terms with two of the biggest manufacturing alternatives to China, while talks with Canada and Mexico remain unfinished.",
+      "title": "Oil falls to a four-month low despite the Hormuz attacks",
+      "summary": "Brent crude settled at $83.17 a barrel on Tuesday and US crude at $76.08, both about 2% lower and the weakest since early August, as worries about slowing growth and a 2027 supply surplus outweighed shipping risks. Prices recovered about 1% early Wednesday after a surprise drop in US stockpiles.",
+      "why": "Markets are betting the oil shock has peaked, which eases pressure on fuel prices even as central banks keep raising rates.",
       "category": "Economy",
       "region": "Global",
       "sources": [
         {
-          "name": "Reuters (via WTVB)",
-          "url": "https://wtvbam.com/2026/12/14/trump-vietnamese-president-lam-sign-trade-agreement/"
+          "name": "The Nation (Reuters)",
+          "url": "https://www.nationthailand.com/news/world/40074689"
         },
         {
-          "name": "The Statesman",
-          "url": "https://www.thestatesman.com/india/india-us-sign-interim-bilateral-trade-agreement-miami-on-g20-sidelines-1503674468.html"
-        },
-        {
-          "name": "TRT World",
-          "url": "https://www.trtworld.com/article/edef652ef001"
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "North Korea vows to speed up its nuclear buildup",
-      "summary": "A senior Workers' Party official said a US-South Korea Nuclear Consultative Group meeting at the Pentagon gave 'further impetus' to North Korea's nuclear program and that 'decisive steps' will be proposed at a party plenary meeting in late December. Kim Jong Un met nuclear experts and set year-by-year goals. IAEA chief Rafael Grossi told CBS the North is nearing 100 weapons.",
-      "why": "Pyongyang is signaling its arsenal is permanent and that it will not return to talks on Trump's terms.",
-      "category": "Conflict",
-      "region": "Asia-Pacific",
+      "title": "Report details secret US push for Cuba to hand over key industries",
+      "summary": "A year-long USA Today investigation reports that secret US-Cuba talks sought to have Havana give up control of major state-owned industries in exchange for sanctions relief, and have been stalled for months. The New York Times separately reported that the administration is urging Cuba's leaders to accept exile or face military action, while Cuba struggles with fuel shortages and a failing power grid.",
+      "why": "It shows how far Washington is prepared to go on Cuba, and military action 90 miles from Florida is now openly discussed.",
+      "category": "Politics",
+      "region": "Americas",
       "sources": [
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/"
+          "name": "The National Desk",
+          "url": "https://thenationaldesk.com/news/americas-news-now/us-pressed-cuba-to-give-up-control-of-key-industries-for-sanctions-relief-report"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
-      "summary": "President Abelardo de la Espriella announced in a televised speech that Colombia is severing relations with Cuba and Nicaragua and gave their diplomats 24 hours to leave, citing political persecution and other human rights abuses. It fulfills a pledge he made before taking office. Neither government had responded by early Tuesday.",
-      "why": "It marks a sharp rightward turn in Colombian foreign policy and aligns Bogota more closely with Washington's pressure on Havana.",
-      "category": "Politics",
-      "region": "Americas",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Raoni Metuktire, the Kayapo chief who took the Amazon fight global, dies at 94",
-      "summary": "Raoni Metuktire died Monday in Mato Grosso, Brazil, Brazil's Ministry of Indigenous Peoples confirmed. He had been in palliative care for gastrointestinal cancer since September. For five decades he campaigned against deforestation and for Indigenous land rights, becoming one of the best-known faces of the Amazon worldwide.",
-      "why": "He was the most recognizable symbol of Indigenous resistance in the Amazon for half a century.",
-      "category": "Culture",
-      "region": "Americas",
-      "sources": [
-        {
-          "name": "UPI (via Yahoo News)",
-          "url": "https://www.yahoo.com/news/world/articles/brazilian-indigenous-leader-raoni-metuktire-194643143.html"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Boeing hits a 20-month low after a 777X engine fix fails",
-      "summary": "GE Aerospace said its proposed fix for a durability problem with the GE9X engine's mid-seal did not pass testing and it is pursuing a different approach. Boeing shares fell more than 5% early Monday. The 777-9 is due to enter service in 2027, already nearly seven years late.",
-      "why": "Another delay would hit airlines like Emirates and Lufthansa that are waiting on the jet, and Boeing's cash recovery.",
-      "category": "Economy",
-      "region": "Global",
-      "sources": [
-        {
-          "name": "Reuters (via Investing.com)",
-          "url": "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572"
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Stocks slide ahead of a week of global rate hikes",
-      "summary": "The S&P 500 fell 1.17% and the Nasdaq 1.19% on Monday, led by chip stocks. The European Central Bank and Bank of England are expected to raise rates Thursday and the Bank of Japan on Friday, after the Fed hiked last week. The ECB move would be its third hike this year, taking its rate to 2.75%, with eurozone inflation at 3.7%.",
-      "why": "Borrowing costs are rising almost everywhere at once, driven by the energy shock from the Iran war.",
-      "category": "Economy",
-      "region": "Global",
-      "sources": [
-        {
-          "name": "The Standard (Hong Kong)",
-          "url": "https://www.thestandard.com.hk/news/article/351388/Morning-Recap-December-15-2026"
-        },
-        {
-          "name": "AFP (via Yahoo Finance UK)",
-          "url": "https://uk.finance.yahoo.com/news/ecb-set-close-tumultuous-third-025725740.html"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "House tries again to pass the defense bill and spy-powers renewal",
-      "summary": "After a combined rule failed last week, the House Rules Committee approved separate rules for the annual defense bill (NDAA) and the FISA Section 702 surveillance renewal, with votes possible as soon as Tuesday. The FISA extension was shortened to September 30, 2027. Many Democrats may oppose the NDAA over the lack of limits on Iran war funding, and Trump has threatened a veto if such limits are added.",
-      "why": "Congress has passed a defense bill every year since 1961, and the window closes before Democrats take the House on January 3.",
+      "title": "House fails again to start debate on the defense bill",
+      "summary": "The rule to bring the $1.15 trillion defense authorization bill to the floor failed 212-216, with four Republicans joining all Democrats, the second such defeat in two weeks. Leaders pulled a separate vote on renewing the FISA Section 702 surveillance powers, which they had already cut back to run only to September 2027.",
+      "why": "Congress has passed the defense bill 65 years in a row; if it slips to January, a Democratic Congress will rewrite it.",
       "category": "Politics",
       "region": "US",
       "sources": [
         {
           "name": "Roll Call",
-          "url": "https://rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa"
+          "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Allstate says its weeks-long outage was caused by AI-driven cyberattacks",
+      "summary": "In a filing with US regulators, Allstate said that suspicious activity it detected from November 18 was 'artificial intelligence-driven cyberattacks', which forced it to take applications offline and disrupted customer service and new sales. The insurer says it does not expect a material financial impact and that customers will not lose coverage or pay late fees.",
+      "why": "It is one of the first times a major US company has formally blamed AI-driven hacking for a large outage.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "SEC filing (Allstate 8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Uganda arrests ex-army chief and opposition leader Mugisha Muntu",
+      "summary": "Soldiers arrested Mugisha Muntu, a former military chief who helped bring President Museveni to power in 1986 and now leads an opposition party, over alleged 'subversive activities'. Army chief Muhoozi Kainerugaba, the president's son, said he ordered the arrest, and the military says Muntu will face a court martial.",
+      "why": "Rights groups see a widening crackdown on critics as Muhoozi positions himself to succeed his father.",
+      "category": "Politics",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.pk/world/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion-3010077"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Judge throws out the latest case against James Comey",
+      "summary": "Federal judge Trevor McFadden, a Trump appointee, dismissed charges that former FBI director James Comey leaked classified information in 2016, ruling that prosecutors filed too late. The ruling does not bar a future grand-jury indictment, and the Justice Department says it will press on.",
+      "why": "It is another setback for the administration's prosecutions of its critics.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://axios.com/2026/12/14/james-comey-charges-tossed-judge"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Australia has warmed 1.59 C since 1910, national climate report finds",
+      "summary": "The State of the Climate 2026 report from CSIRO and the Bureau of Meteorology says 10 of Australia's 11 warmest years have come since 2013 and surrounding seas have warmed about 1.08 C since 1900. It also finds more extreme fire-weather days, longer fire seasons and global sea levels more than 23 cm higher than in 1900.",
+      "why": "Australia's two-yearly report is one of the clearest national measures of how fast warming is changing fire and flood risk.",
+      "category": "Climate",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "CSIRO",
+          "url": "https://www.csiro.au/en/news/All/News/2026/December/State-of-the-Climate-2026"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "Every major central bank is raising rates in the same month",
-      "summary": "The Fed hiked last week, and the ECB, Bank of England and Bank of Japan are all expected to follow this week, with Japan's rate set to reach a 31-year high. Christine Lagarde hands the ECB to Pablo Hernandez de Cos in February, so expect loans and mortgages to stay expensive into 2027."
+      "title": "The US-China trade truce runs out January 10",
+      "summary": "The pause keeps 2025 tariffs on Chinese goods suspended while China keeps rare earth exports flowing and buys US farm goods. Trump says it will be extended, but nothing has been signed and US officials expect only short renewals."
     },
     {
-      "title": "The US-China trade truce runs out Jan 10",
-      "summary": "Trump and Xi meet for dinner tonight in Miami, their fourth meeting this year, and Trump has said the truce will likely be extended. Nvidia's China halt shows chips remain the sharpest friction point."
+      "title": "A Democratic Congress takes over in January",
+      "summary": "Republicans are racing to pass the defense bill and surveillance renewal before the new Congress is sworn in. Anything left unfinished will be reshaped by Democrats who will control both chambers."
     },
     {
-      "title": "Hormuz is still a war zone for shipping",
-      "summary": "Tankers keep being struck near the Strait of Hormuz, and Iran says it has laid mines. Fuel and gas prices will stay sensitive to every new incident until there is a ceasefire with Iran."
+      "title": "Three more central banks decide this week",
+      "summary": "After the Fed raised rates on December 9, the ECB, Bank of England and Bank of Japan are expected to raise theirs too, with the Bank of Japan tipped to reach 1.5%. Higher borrowing costs are spreading worldwide as the Iran war keeps energy prices elevated."
     }
   ],
   "glossary": [
     {
-      "term": "UKMTO",
-      "meaning": "UK Maritime Trade Operations, a Royal Navy center that tracks and reports attacks on ships in the Middle East."
+      "term": "NDAA",
+      "meaning": "The National Defense Authorization Act, the yearly law setting US military policy and spending levels, passed every year since 1961."
     },
     {
-      "term": "FISA Section 702",
-      "meaning": "A US law that lets intelligence agencies collect communications of foreigners abroad without a warrant; it must be renewed by Congress periodically."
+      "term": "Muhoozi Kainerugaba",
+      "meaning": "Uganda's army chief and the son of President Yoweri Museveni, widely seen as positioning himself to succeed his father."
     },
     {
-      "term": "Nuclear Consultative Group",
-      "meaning": "A US-South Korea body set up in 2023 to coordinate how US nuclear weapons would deter or respond to North Korea."
-    },
-    {
-      "term": "GE9X",
-      "meaning": "The GE Aerospace engine built for Boeing's 777X, the largest commercial jet engine ever built."
+      "term": "8-K",
+      "meaning": "A form US-listed companies must file with the SEC to disclose major events, such as a serious cyber incident, within days."
     }
   ]
 }
