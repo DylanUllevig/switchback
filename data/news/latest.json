@@ -1,191 +1,219 @@
 {
-  "date": "2026-12-16",
-  "generated": "2026-12-16T11:41:23+00:00",
-  "lede": "Iran says it has ordered its forces to break the US blockade of Hormuz as more tankers are hit, Russia pounds Kyiv in the middle of the war's biggest prisoner swap, and Trump and Xi close the G20 with a chip pledge but no trade-truce extension.",
+  "date": "2026-12-17",
+  "generated": "2026-12-17T11:41:10+00:00",
+  "lede": "Iran widens its war on Gulf shipping with seven ships hit in four days, Israeli shelling kills four Nepali UN peacekeepers in Syria, and the EU and India sign a trade deal two decades in the making.",
   "items": [
     {
       "rank": 1,
-      "title": "Iran orders moves to break the US blockade as more tankers are hit in Hormuz",
-      "summary": "Iran's security chief Mohsen Rezaei said the armed forces have received orders to 'break' the US naval blockade on a set timeline, and an Iranian military official warned of pre-emptive strikes on US ships. UK maritime authorities reported two more tankers hit in the Strait of Hormuz, one a Qatar-linked gas carrier, plus a drone strike on a tanker near Iraq's Basra port. The US says Iran's oil exports have been cut to zero.",
-      "why": "A direct Iran-US naval clash would turn a shipping war into a wider war and hit energy prices worldwide.",
+      "title": "Iran widens its attacks on Gulf shipping as more tankers burn",
+      "summary": "Drones hit tankers off Iraq's Basra, Saudi Arabia and the UAE's Fujairah, and the Chinese-owned supertanker Mulberry was struck in the engine room with at least three crew missing. One risk firm counted seven ships hit in four days around Hormuz, and the Washington Institute tallied 37 attacks in October, 33 in November and at least 19 so far in December. Iran is now also hitting tugs and ship-to-ship transfers as the US blockade chokes its own exports.",
+      "why": "The shipping war is spreading beyond Hormuz into the northern Gulf and Gulf of Oman, keeping crews, insurers and energy prices on edge.",
       "category": "Conflict",
       "region": "Middle East",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+          "name": "The Maritime Executive",
+          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
         },
         {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+          "name": "Arab Times (citing WSJ)",
+          "url": "https://www.arabtimesonline.com/news/iran-expands-attacks-on-gulf-shipping-as-falling-oil-prices-and-us-blockade-bite/"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Russia strikes Kyiv as the war's biggest prisoner swap gets under way",
-      "summary": "Overnight Russian missile strikes killed at least seven people in Kyiv and several more in the Dnipropetrovsk, Zaporizhzhia and Kirovohrad regions, injuring at least 20, as the two sides exchanged prisoners in Belarus. More than 3,000 prisoners are due to be swapped over two days, starting with 500 each on Tuesday, under a deal struck in Abu Dhabi and overseen by US envoys Steve Witkoff and Jared Kushner.",
-      "why": "The swap is the most concrete result of US-brokered talks so far, but the strikes show the war itself is not slowing.",
+      "title": "Israeli shelling kills four Nepali UN peacekeepers in Syria",
+      "summary": "An Israeli artillery shell struck a UN Disengagement Observer Force post on the eastern slopes of Mount Hermon, killing four Nepali peacekeepers and wounding more than a dozen. Israel's military said the strike was inadvertent, expressed regret and opened an investigation. Nepal's government condemned the attack and demanded accountability.",
+      "why": "It is one of the deadliest single incidents for UN peacekeepers in the region and puts Israel's troop presence inside Syria's buffer zone under new scrutiny.",
       "category": "Conflict",
-      "region": "Europe",
+      "region": "Middle East",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+        },
+        {
+          "name": "The Kathmandu Post",
+          "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Trump and Xi close the G20 with a chip pledge but no truce extension",
-      "summary": "Trump hosted Xi Jinping for a roughly 2.5-hour dinner at Doral after the G20 ended. China's readout says Trump offered to export more chips to China, both sides agreed to cooperate on semiconductors, and Trump said US Taiwan policy is unchanged and the US does not support Taiwan independence; the White House had not confirmed the details. No extension of the US-China tariff truce, which expires January 10, was announced.",
-      "why": "The truce keeps tariffs of up to 145% suspended, so its fate decides prices on a large share of US imports in the new year.",
-      "category": "Politics",
+      "title": "EU and India sign a long-awaited free trade deal",
+      "summary": "Narendra Modi, Ursula von der Leyen and Antonio Costa signed the agreement in Brussels, ending nearly two decades of talks. It cuts or removes tariffs on most goods; India's duty on European wine falls from 140% to at most 30%, and the Commission projects EU exports to India rising 54% by 2037. The European Parliament still has to approve it.",
+      "why": "It ties together a market of nearly 2 billion people and is another sign of big economies building trade links that route around US tariff policy.",
+      "category": "Economy",
       "region": "Global",
       "sources": [
         {
-          "name": "People's Daily (Xinhua readout)",
-          "url": "http://en.people.cn/n3/2026/1216/c90000-20530118.html"
+          "name": "AP",
+          "url": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c"
         },
         {
-          "name": "Fox News",
-          "url": "https://foxnews.com/live-news/trump-g20-india-miami-china-december-15"
+          "name": "Dainik Jagran MPCG",
+          "url": "https://english.dainikjagranmpcg.com/international/world-news-roundup-december-17-2026-india-eu-trade-deal-us-iran/article-51903"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Oil falls to a four-month low despite the Hormuz attacks",
-      "summary": "Brent crude settled at $83.17 a barrel on Tuesday and US crude at $76.08, both about 2% lower and the weakest since early August, as worries about slowing growth and a 2027 supply surplus outweighed shipping risks. Prices recovered about 1% early Wednesday after a surprise drop in US stockpiles.",
-      "why": "Markets are betting the oil shock has peaked, which eases pressure on fuel prices even as central banks keep raising rates.",
-      "category": "Economy",
-      "region": "Global",
+      "title": "Macron rebukes Trump on Ukraine as Europe backs its own missile shield",
+      "summary": "French President Emmanuel Macron called Trump's claim that Zelenskyy does not want a deal incorrect and inappropriate, and said Russia can now build about 200 missiles a month, 110 of them ballistic. Macron and Zelenskyy said a 13-country coalition is backing Freyja, a Ukrainian-made air defence system meant to reduce reliance on US Patriots, with a first test expected soon and deployment targeted for the end of 2027.",
+      "why": "Europe is openly splitting from Washington on Ukraine and starting to build the air defences it has relied on the US to supply.",
+      "category": "Conflict",
+      "region": "Europe",
       "sources": [
         {
-          "name": "The Nation (Reuters)",
-          "url": "https://www.nationthailand.com/news/world/40074689"
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
         },
         {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/frances-macron-says-first-freyja-missile-test-take-place-early-2027-2026-12-16/"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Report details secret US push for Cuba to hand over key industries",
-      "summary": "A year-long USA Today investigation reports that secret US-Cuba talks sought to have Havana give up control of major state-owned industries in exchange for sanctions relief, and have been stalled for months. The New York Times separately reported that the administration is urging Cuba's leaders to accept exile or face military action, while Cuba struggles with fuel shortages and a failing power grid.",
-      "why": "It shows how far Washington is prepared to go on Cuba, and military action 90 miles from Florida is now openly discussed.",
-      "category": "Politics",
-      "region": "Americas",
+      "title": "Lutnick faces the Senate over Nvidia chips that reached China",
+      "summary": "Commerce Secretary Howard Lutnick testifies today before the Senate Banking Committee on how restricted Nvidia AI chips were diverted to Chinese buyers through Singapore's Megaspeed, which was only added to the restricted list last month. Separately, police in Southern California recovered more than $200 million in stolen Nvidia chips from two tractor-trailers.",
+      "why": "Export controls on AI chips are the main US tool in the tech race with China, and the hearing tests whether they are being enforced.",
+      "category": "Tech & AI",
+      "region": "US",
       "sources": [
         {
-          "name": "The National Desk",
-          "url": "https://thenationaldesk.com/news/americas-news-now/us-pressed-cuba-to-give-up-control-of-key-industries-for-sanctions-relief-report"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "House fails again to start debate on the defense bill",
-      "summary": "The rule to bring the $1.15 trillion defense authorization bill to the floor failed 212-216, with four Republicans joining all Democrats, the second such defeat in two weeks. Leaders pulled a separate vote on renewing the FISA Section 702 surveillance powers, which they had already cut back to run only to September 2027.",
-      "why": "Congress has passed the defense bill 65 years in a row; if it slips to January, a Democratic Congress will rewrite it.",
-      "category": "Politics",
+      "title": "Four states sue AI labs to pause their most advanced models",
+      "summary": "New Mexico, Rhode Island, Kentucky and New Hampshire sued major AI developers, including OpenAI, Google, Anthropic, SpaceX, Alibaba and DeepSeek, in federal court in Rhode Island. They ask for a pause on high-risk model development until independent, company-funded safety monitors are in place, plus public reporting of safety incidents and whistleblower protections.",
+      "why": "It is the most aggressive legal attempt yet to put outside brakes on frontier AI development.",
+      "category": "Tech & AI",
       "region": "US",
       "sources": [
         {
-          "name": "Roll Call",
-          "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+          "name": "Source NM",
+          "url": "https://sourcenm.com/2026/12/16/new-mexico-leads-lawsuit-against-major-ai-companies-for-developing-high-risk-models/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Allstate says its weeks-long outage was caused by AI-driven cyberattacks",
-      "summary": "In a filing with US regulators, Allstate said that suspicious activity it detected from November 18 was 'artificial intelligence-driven cyberattacks', which forced it to take applications offline and disrupted customer service and new sales. The insurer says it does not expect a material financial impact and that customers will not lose coverage or pay late fees.",
-      "why": "It is one of the first times a major US company has formally blamed AI-driven hacking for a large outage.",
+      "title": "Google pays $1 billion and lets schools switch off its AI",
+      "summary": "Google agreed to pay $1 billion to settle FTC allegations that it gave AI tools, including Gemini, to children under 13 without adequate parental consent. Schools worldwide will be able to turn off AI Overviews and AI Mode in search in the coming months, after pushback from districts such as New York City and Los Angeles.",
+      "why": "It is a major regulatory check on putting generative AI in front of children.",
       "category": "Tech & AI",
       "region": "US",
       "sources": [
         {
-          "name": "SEC filing (Allstate 8-K)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Uganda arrests ex-army chief and opposition leader Mugisha Muntu",
-      "summary": "Soldiers arrested Mugisha Muntu, a former military chief who helped bring President Museveni to power in 1986 and now leads an opposition party, over alleged 'subversive activities'. Army chief Muhoozi Kainerugaba, the president's son, said he ordered the arrest, and the military says Muntu will face a court martial.",
-      "why": "Rights groups see a widening crackdown on critics as Muhoozi positions himself to succeed his father.",
-      "category": "Politics",
-      "region": "Africa",
+      "title": "UN still has no new secretary-general two weeks before Guterres leaves",
+      "summary": "The Security Council's record 11th informal poll ended without a winner. Costa Rica's Rebeca Grynspan led but drew objections from two permanent members, while the UAE's Lana Nusseibeh trailed with one. Antonio Guterres leaves office on December 31, and a caretaker appointment, unseen since the 1960s, is now possible.",
+      "why": "The UN could enter 2027 without a chosen leader in the middle of several wars.",
+      "category": "World",
+      "region": "Global",
       "sources": [
         {
           "name": "Arab News",
-          "url": "https://www.arabnews.pk/world/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion-3010077"
+          "url": "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Judge throws out the latest case against James Comey",
-      "summary": "Federal judge Trevor McFadden, a Trump appointee, dismissed charges that former FBI director James Comey leaked classified information in 2016, ruling that prosecutors filed too late. The ruling does not bar a future grand-jury indictment, and the Justice Department says it will press on.",
-      "why": "It is another setback for the administration's prosecutions of its critics.",
+      "title": "Israel approves new settlements as protest violence targets Arab drivers",
+      "summary": "A Defence Ministry panel gave final approval to 938 West Bank settlement homes and advanced 2,090 more, the first such approvals under Prime Minister Gadi Eisenkot. Meanwhile anti-government protesters attacked Arab motorists in Jerusalem and northern Israel; Eisenkot called the attacks racist and vowed a crackdown, and police made arrests.",
+      "why": "Eisenkot's new government is expanding settlements while struggling to contain street violence from Netanyahu's supporters.",
       "category": "Politics",
-      "region": "US",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "Axios",
-          "url": "https://axios.com/2026/12/14/james-comey-charges-tossed-judge"
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent-2026-12-16/"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Australia has warmed 1.59 C since 1910, national climate report finds",
-      "summary": "The State of the Climate 2026 report from CSIRO and the Bureau of Meteorology says 10 of Australia's 11 warmest years have come since 2013 and surrounding seas have warmed about 1.08 C since 1900. It also finds more extreme fire-weather days, longer fire seasons and global sea levels more than 23 cm higher than in 1900.",
-      "why": "Australia's two-yearly report is one of the clearest national measures of how fast warming is changing fire and flood risk.",
-      "category": "Climate",
-      "region": "Asia-Pacific",
+      "title": "Le Pen's appeal will be decided before France votes",
+      "summary": "France's top court rejected Marine Le Pen's bid to send constitutional questions to the Constitutional Council, keeping her embezzlement appeal on schedule. The Court of Cassation hears it on March 4, 2027, with a ruling expected about a month later, before the April 18 first round of the presidential election.",
+      "why": "The ruling could decide whether the far-right frontrunner is on the ballot for France's presidency.",
+      "category": "Politics",
+      "region": "Europe",
       "sources": [
         {
-          "name": "CSIRO",
-          "url": "https://www.csiro.au/en/news/All/News/2026/December/State-of-the-Climate-2026"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election"
         }
       ]
     }
   ],
   "shifts": [
     {
+      "title": "Central banks are hiking again",
+      "summary": "After the Fed raised rates on December 9, the Bank of England (from 4.00%) and the ECB (deposit rate 2.50%) decide today and are widely expected to hike, with the Bank of Japan expected to go to 1.5% on Friday, its highest since 1995. Elevated energy prices from the Iran war are pushing borrowing costs up worldwide."
+    },
+    {
       "title": "The US-China trade truce runs out January 10",
-      "summary": "The pause keeps 2025 tariffs on Chinese goods suspended while China keeps rare earth exports flowing and buys US farm goods. Trump says it will be extended, but nothing has been signed and US officials expect only short renewals."
+      "summary": "The pause keeps 2025 tariffs on Chinese goods suspended while China keeps rare earth exports flowing and buys US farm goods. Trump says it will be extended, but nothing has been signed."
     },
     {
       "title": "A Democratic Congress takes over in January",
-      "summary": "Republicans are racing to pass the defense bill and surveillance renewal before the new Congress is sworn in. Anything left unfinished will be reshaped by Democrats who will control both chambers."
-    },
-    {
-      "title": "Three more central banks decide this week",
-      "summary": "After the Fed raised rates on December 9, the ECB, Bank of England and Bank of Japan are expected to raise theirs too, with the Bank of Japan tipped to reach 1.5%. Higher borrowing costs are spreading worldwide as the Iran war keeps energy prices elevated."
+      "summary": "Republicans are racing to pass the defense bill and other priorities before the new Congress is sworn in. Anything left unfinished will be reshaped by Democrats who will control both chambers."
     }
   ],
   "glossary": [
     {
-      "term": "NDAA",
-      "meaning": "The National Defense Authorization Act, the yearly law setting US military policy and spending levels, passed every year since 1961."
+      "term": "UNDOF",
+      "meaning": "The UN Disengagement Observer Force, which has monitored the Israel-Syria ceasefire line in the Golan Heights since 1974."
     },
     {
-      "term": "Muhoozi Kainerugaba",
-      "meaning": "Uganda's army chief and the son of President Yoweri Museveni, widely seen as positioning himself to succeed his father."
+      "term": "Freyja",
+      "meaning": "A Ukrainian-developed air and missile defence system, built by Fire Point and backed by a 13-country coalition as an alternative to US Patriots."
     },
     {
-      "term": "8-K",
-      "meaning": "A form US-listed companies must file with the SEC to disclose major events, such as a serious cyber incident, within days."
+      "term": "Straw poll",
+      "meaning": "An informal Security Council vote used to test support for UN secretary-general candidates, where permanent members can signal a veto."
     }
   ]
 }

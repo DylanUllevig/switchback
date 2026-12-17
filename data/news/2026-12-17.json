@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-17",
+  "generated": "2026-12-17T11:41:10+00:00",
+  "lede": "Iran widens its war on Gulf shipping with seven ships hit in four days, Israeli shelling kills four Nepali UN peacekeepers in Syria, and the EU and India sign a trade deal two decades in the making.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Iran widens its attacks on Gulf shipping as more tankers burn",
+      "summary": "Drones hit tankers off Iraq's Basra, Saudi Arabia and the UAE's Fujairah, and the Chinese-owned supertanker Mulberry was struck in the engine room with at least three crew missing. One risk firm counted seven ships hit in four days around Hormuz, and the Washington Institute tallied 37 attacks in October, 33 in November and at least 19 so far in December. Iran is now also hitting tugs and ship-to-ship transfers as the US blockade chokes its own exports.",
+      "why": "The shipping war is spreading beyond Hormuz into the northern Gulf and Gulf of Oman, keeping crews, insurers and energy prices on edge.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "The Maritime Executive",
+          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+        },
+        {
+          "name": "Arab Times (citing WSJ)",
+          "url": "https://www.arabtimesonline.com/news/iran-expands-attacks-on-gulf-shipping-as-falling-oil-prices-and-us-blockade-bite/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Israeli shelling kills four Nepali UN peacekeepers in Syria",
+      "summary": "An Israeli artillery shell struck a UN Disengagement Observer Force post on the eastern slopes of Mount Hermon, killing four Nepali peacekeepers and wounding more than a dozen. Israel's military said the strike was inadvertent, expressed regret and opened an investigation. Nepal's government condemned the attack and demanded accountability.",
+      "why": "It is one of the deadliest single incidents for UN peacekeepers in the region and puts Israel's troop presence inside Syria's buffer zone under new scrutiny.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+        },
+        {
+          "name": "The Kathmandu Post",
+          "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "EU and India sign a long-awaited free trade deal",
+      "summary": "Narendra Modi, Ursula von der Leyen and Antonio Costa signed the agreement in Brussels, ending nearly two decades of talks. It cuts or removes tariffs on most goods; India's duty on European wine falls from 140% to at most 30%, and the Commission projects EU exports to India rising 54% by 2037. The European Parliament still has to approve it.",
+      "why": "It ties together a market of nearly 2 billion people and is another sign of big economies building trade links that route around US tariff policy.",
+      "category": "Economy",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c"
+        },
+        {
+          "name": "Dainik Jagran MPCG",
+          "url": "https://english.dainikjagranmpcg.com/international/world-news-roundup-december-17-2026-india-eu-trade-deal-us-iran/article-51903"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Macron rebukes Trump on Ukraine as Europe backs its own missile shield",
+      "summary": "French President Emmanuel Macron called Trump's claim that Zelenskyy does not want a deal incorrect and inappropriate, and said Russia can now build about 200 missiles a month, 110 of them ballistic. Macron and Zelenskyy said a 13-country coalition is backing Freyja, a Ukrainian-made air defence system meant to reduce reliance on US Patriots, with a first test expected soon and deployment targeted for the end of 2027.",
+      "why": "Europe is openly splitting from Washington on Ukraine and starting to build the air defences it has relied on the US to supply.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/frances-macron-says-first-freyja-missile-test-take-place-early-2027-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Lutnick faces the Senate over Nvidia chips that reached China",
+      "summary": "Commerce Secretary Howard Lutnick testifies today before the Senate Banking Committee on how restricted Nvidia AI chips were diverted to Chinese buyers through Singapore's Megaspeed, which was only added to the restricted list last month. Separately, police in Southern California recovered more than $200 million in stolen Nvidia chips from two tractor-trailers.",
+      "why": "Export controls on AI chips are the main US tool in the tech race with China, and the hearing tests whether they are being enforced.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Four states sue AI labs to pause their most advanced models",
+      "summary": "New Mexico, Rhode Island, Kentucky and New Hampshire sued major AI developers, including OpenAI, Google, Anthropic, SpaceX, Alibaba and DeepSeek, in federal court in Rhode Island. They ask for a pause on high-risk model development until independent, company-funded safety monitors are in place, plus public reporting of safety incidents and whistleblower protections.",
+      "why": "It is the most aggressive legal attempt yet to put outside brakes on frontier AI development.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Source NM",
+          "url": "https://sourcenm.com/2026/12/16/new-mexico-leads-lawsuit-against-major-ai-companies-for-developing-high-risk-models/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Google pays $1 billion and lets schools switch off its AI",
+      "summary": "Google agreed to pay $1 billion to settle FTC allegations that it gave AI tools, including Gemini, to children under 13 without adequate parental consent. Schools worldwide will be able to turn off AI Overviews and AI Mode in search in the coming months, after pushback from districts such as New York City and Los Angeles.",
+      "why": "It is a major regulatory check on putting generative AI in front of children.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "UN still has no new secretary-general two weeks before Guterres leaves",
+      "summary": "The Security Council's record 11th informal poll ended without a winner. Costa Rica's Rebeca Grynspan led but drew objections from two permanent members, while the UAE's Lana Nusseibeh trailed with one. Antonio Guterres leaves office on December 31, and a caretaker appointment, unseen since the 1960s, is now possible.",
+      "why": "The UN could enter 2027 without a chosen leader in the middle of several wars.",
+      "category": "World",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Israel approves new settlements as protest violence targets Arab drivers",
+      "summary": "A Defence Ministry panel gave final approval to 938 West Bank settlement homes and advanced 2,090 more, the first such approvals under Prime Minister Gadi Eisenkot. Meanwhile anti-government protesters attacked Arab motorists in Jerusalem and northern Israel; Eisenkot called the attacks racist and vowed a crackdown, and police made arrests.",
+      "why": "Eisenkot's new government is expanding settlements while struggling to contain street violence from Netanyahu's supporters.",
+      "category": "Politics",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Le Pen's appeal will be decided before France votes",
+      "summary": "France's top court rejected Marine Le Pen's bid to send constitutional questions to the Constitutional Council, keeping her embezzlement appeal on schedule. The Court of Cassation hears it on March 4, 2027, with a ruling expected about a month later, before the April 18 first round of the presidential election.",
+      "why": "The ruling could decide whether the far-right frontrunner is on the ballot for France's presidency.",
+      "category": "Politics",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "Central banks are hiking again",
+      "summary": "After the Fed raised rates on December 9, the Bank of England (from 4.00%) and the ECB (deposit rate 2.50%) decide today and are widely expected to hike, with the Bank of Japan expected to go to 1.5% on Friday, its highest since 1995. Elevated energy prices from the Iran war are pushing borrowing costs up worldwide."
+    },
+    {
+      "title": "The US-China trade truce runs out January 10",
+      "summary": "The pause keeps 2025 tariffs on Chinese goods suspended while China keeps rare earth exports flowing and buys US farm goods. Trump says it will be extended, but nothing has been signed."
+    },
+    {
+      "title": "A Democratic Congress takes over in January",
+      "summary": "Republicans are racing to pass the defense bill and other priorities before the new Congress is sworn in. Anything left unfinished will be reshaped by Democrats who will control both chambers."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "UNDOF",
+      "meaning": "The UN Disengagement Observer Force, which has monitored the Israel-Syria ceasefire line in the Golan Heights since 1974."
+    },
+    {
+      "term": "Freyja",
+      "meaning": "A Ukrainian-developed air and missile defence system, built by Fire Point and backed by a 13-country coalition as an alternative to US Patriots."
+    },
+    {
+      "term": "Straw poll",
+      "meaning": "An informal Security Council vote used to test support for UN secretary-general candidates, where permanent members can signal a veto."
+    }
+  ]
+}
