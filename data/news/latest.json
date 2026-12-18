@@ -1,219 +1,203 @@
 {
-  "date": "2026-12-17",
-  "generated": "2026-12-17T11:41:10+00:00",
-  "lede": "Iran widens its war on Gulf shipping with seven ships hit in four days, Israeli shelling kills four Nepali UN peacekeepers in Syria, and the EU and India sign a trade deal two decades in the making.",
+  "date": "2026-12-18",
+  "generated": "2026-12-18T11:41:31+00:00",
+  "lede": "Iran hits a record eight tankers in one day, Japan and Europe raise interest rates again, and the EU hands TikTok a record EUR 1.91 billion fine for addictive design.",
   "items": [
     {
       "rank": 1,
-      "title": "Iran widens its attacks on Gulf shipping as more tankers burn",
-      "summary": "Drones hit tankers off Iraq's Basra, Saudi Arabia and the UAE's Fujairah, and the Chinese-owned supertanker Mulberry was struck in the engine room with at least three crew missing. One risk firm counted seven ships hit in four days around Hormuz, and the Washington Institute tallied 37 attacks in October, 33 in November and at least 19 so far in December. Iran is now also hitting tugs and ship-to-ship transfers as the US blockade chokes its own exports.",
-      "why": "The shipping war is spreading beyond Hormuz into the northern Gulf and Gulf of Oman, keeping crews, insurers and energy prices on edge.",
+      "title": "Iran hits a record eight oil tankers in a single day",
+      "summary": "Maritime security sources told Reuters that Iran struck at least eight tankers in 24 hours, six of them carrying crude, the most in one day since the US-Israel war on Iran began. Drones hit two tankers off Iraq's Basra and three off the UAE's Fujairah, the supertanker Mulberry was struck off Saudi Arabia with three sailors missing, and the tanker Lilac sank in the Gulf of Aden with seven people missing. Tehran calls the strikes retaliation for the US blockade of its oil.",
+      "why": "The shipping war now reaches from Iraq to the Red Sea approaches, keeping oil supply, insurance and crew safety under strain.",
       "category": "Conflict",
       "region": "Middle East",
       "sources": [
         {
-          "name": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
         },
         {
-          "name": "Arab Times (citing WSJ)",
-          "url": "https://www.arabtimesonline.com/news/iran-expands-attacks-on-gulf-shipping-as-falling-oil-prices-and-us-blockade-bite/"
+          "name": "Al Jazeera live",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Israeli shelling kills four Nepali UN peacekeepers in Syria",
-      "summary": "An Israeli artillery shell struck a UN Disengagement Observer Force post on the eastern slopes of Mount Hermon, killing four Nepali peacekeepers and wounding more than a dozen. Israel's military said the strike was inadvertent, expressed regret and opened an investigation. Nepal's government condemned the attack and demanded accountability.",
-      "why": "It is one of the deadliest single incidents for UN peacekeepers in the region and puts Israel's troop presence inside Syria's buffer zone under new scrutiny.",
-      "category": "Conflict",
-      "region": "Middle East",
+      "title": "Bank of Japan raises rates to a 31-year high",
+      "summary": "The Bank of Japan lifted its policy rate from 1.25% to 1.5% on December 18, its third hike of 2026 and the highest level since 1995, in a 7-2 vote. Core inflation reached 2.6% in November, and the bank said it will keep raising rates if the economy and prices track its outlook. The next decision is January 22.",
+      "why": "Japan ending decades of near-zero rates affects global borrowing costs, the yen and money that flows out of Japan into world markets.",
+      "category": "Economy",
+      "region": "Asia-Pacific",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+          "name": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/12/18/bank-of-japan-lifts-rate-to-15-percent-third-hike-in-a-year"
         },
         {
-          "name": "The Kathmandu Post",
-          "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria"
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "EU and India sign a long-awaited free trade deal",
-      "summary": "Narendra Modi, Ursula von der Leyen and Antonio Costa signed the agreement in Brussels, ending nearly two decades of talks. It cuts or removes tariffs on most goods; India's duty on European wine falls from 140% to at most 30%, and the Commission projects EU exports to India rising 54% by 2037. The European Parliament still has to approve it.",
-      "why": "It ties together a market of nearly 2 billion people and is another sign of big economies building trade links that route around US tariff policy.",
+      "title": "European Central Bank hikes for the third time this year",
+      "summary": "The ECB raised its deposit rate a quarter point to 2.75% after eurozone inflation hit 3.7% in November, driven by the energy shock from the Iran war. Analysts expect this to be the last hike of the cycle as growth slows and oil prices ease. It is one of Christine Lagarde's last meetings before Pablo Hernandez de Cos takes over.",
+      "why": "Coming a week after a Fed hike, it confirms that the world's big central banks are tightening again rather than cutting.",
       "category": "Economy",
-      "region": "Global",
+      "region": "Europe",
       "sources": [
         {
-          "name": "AP",
-          "url": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c"
+          "name": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/"
         },
         {
-          "name": "Dainik Jagran MPCG",
-          "url": "https://english.dainikjagranmpcg.com/international/world-news-roundup-december-17-2026-india-eu-trade-deal-us-iran/article-51903"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Macron rebukes Trump on Ukraine as Europe backs its own missile shield",
-      "summary": "French President Emmanuel Macron called Trump's claim that Zelenskyy does not want a deal incorrect and inappropriate, and said Russia can now build about 200 missiles a month, 110 of them ballistic. Macron and Zelenskyy said a 13-country coalition is backing Freyja, a Ukrainian-made air defence system meant to reduce reliance on US Patriots, with a first test expected soon and deployment targeted for the end of 2027.",
-      "why": "Europe is openly splitting from Washington on Ukraine and starting to build the air defences it has relied on the US to supply.",
-      "category": "Conflict",
+      "title": "EU fines TikTok a record EUR 1.91 billion over addictive design",
+      "summary": "The European Commission fined TikTok EUR 1.91 billion under the Digital Services Act, finding the app neglected the harm its design does to users' physical and mental well-being, especially minors. The decision targets features such as infinite scroll, autoplay and highly personalised feeds, and orders TikTok to adapt its design and set effective usage limits.",
+      "why": "It is the biggest penalty yet under the EU's platform law and a template for regulating 'addictive design' that other apps will now face.",
+      "category": "Tech & AI",
       "region": "Europe",
       "sources": [
         {
-          "name": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris"
+          "name": "European Commission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/europe/frances-macron-says-first-freyja-missile-test-take-place-early-2027-2026-12-16/"
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Lutnick faces the Senate over Nvidia chips that reached China",
-      "summary": "Commerce Secretary Howard Lutnick testifies today before the Senate Banking Committee on how restricted Nvidia AI chips were diverted to Chinese buyers through Singapore's Megaspeed, which was only added to the restricted list last month. Separately, police in Southern California recovered more than $200 million in stolen Nvidia chips from two tractor-trailers.",
-      "why": "Export controls on AI chips are the main US tool in the tech race with China, and the hearing tests whether they are being enforced.",
-      "category": "Tech & AI",
-      "region": "US",
+      "title": "EU clears Ukraine and Moldova to open their final membership talks",
+      "summary": "All 27 EU governments agreed on December 17 to open the last two negotiating clusters, on green transition and agriculture, with Ukraine and Moldova after Hungary and Slovakia dropped their objections. Intergovernmental conferences to formally open them were set for December 18. The EU's 2027 budget and a EUR 45 billion loan for Ukraine remain unresolved.",
+      "why": "Every chapter of Ukraine's EU accession talks is now open, a political milestone even as the war continues.",
+      "category": "Politics",
+      "region": "Europe",
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+          "name": "bne IntelliNews",
+          "url": "https://www.intellinews.com/eu-clears-ukraine-moldova-to-open-final-accession-clusters-as-hungary-slovakia-relent/"
         },
         {
-          "name": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/"
+          "name": "UNITED24 Media",
+          "url": "https://united24media.com/world/eu-approves-opening-of-final-two-negotiating-clusters-in-ukraines-accession-process-25347"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Four states sue AI labs to pause their most advanced models",
-      "summary": "New Mexico, Rhode Island, Kentucky and New Hampshire sued major AI developers, including OpenAI, Google, Anthropic, SpaceX, Alibaba and DeepSeek, in federal court in Rhode Island. They ask for a pause on high-risk model development until independent, company-funded safety monitors are in place, plus public reporting of safety incidents and whistleblower protections.",
-      "why": "It is the most aggressive legal attempt yet to put outside brakes on frontier AI development.",
-      "category": "Tech & AI",
+      "title": "More people left the US than arrived, Census finds",
+      "summary": "Census Bureau estimates show net migration of minus 28,344 people from July 2025 to July 2026, down from 2.7 million in 2024, amid record deportations. US population grew just 0.15% to 342.3 million, the slowest on record, and 17 states plus DC lost population.",
+      "why": "A shrinking immigrant inflow and low birth rates point to tighter labor markets and slower growth in the years ahead.",
+      "category": "Politics",
       "region": "US",
       "sources": [
         {
-          "name": "Source NM",
-          "url": "https://sourcenm.com/2026/12/16/new-mexico-leads-lawsuit-against-major-ai-companies-for-developing-high-risk-models/"
-        },
-        {
-          "name": "The Record",
-          "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Google pays $1 billion and lets schools switch off its AI",
-      "summary": "Google agreed to pay $1 billion to settle FTC allegations that it gave AI tools, including Gemini, to children under 13 without adequate parental consent. Schools worldwide will be able to turn off AI Overviews and AI Mode in search in the coming months, after pushback from districts such as New York City and Los Angeles.",
-      "why": "It is a major regulatory check on putting generative AI in front of children.",
-      "category": "Tech & AI",
-      "region": "US",
+      "title": "Iraq moves to disband Kataib Hezbollah brigades",
+      "summary": "Prime Minister Ali al-Zaidi ordered three Iran-backed militia brigades linked to Kataib Hezbollah disbanded, and about 80 fighters began leaving bases in Anbar while large numbers left the Jurf al-Sakhar stronghold near Baghdad. The group rejects the order but told fighters to show restraint; the deadline to hand over weapons is Friday, and the army sent armoured reinforcements.",
+      "why": "Reining in Iran's most powerful Iraqi proxy would mark a major shift in Iraq's balance of power during the Iran war.",
+      "category": "Conflict",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "UN still has no new secretary-general two weeks before Guterres leaves",
-      "summary": "The Security Council's record 11th informal poll ended without a winner. Costa Rica's Rebeca Grynspan led but drew objections from two permanent members, while the UAE's Lana Nusseibeh trailed with one. Antonio Guterres leaves office on December 31, and a caretaker appointment, unseen since the 1960s, is now possible.",
-      "why": "The UN could enter 2027 without a chosen leader in the middle of several wars.",
-      "category": "World",
-      "region": "Global",
+      "title": "Newsweek sues OpenAI over AI training",
+      "summary": "Newsweek filed a proposed class action against OpenAI in Manhattan federal court, alleging the company scraped its site to train models without permission or payment and ignored paywalls and robots.txt. More than 160 copyright suits have now been filed against AI companies in the US, including earlier cases by the New York Times and other papers.",
+      "why": "As a class action, the case could widen the fight over who pays for the content that trains AI models across the whole publishing industry.",
+      "category": "Tech & AI",
+      "region": "US",
       "sources": [
         {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753"
-        },
-        {
           "name": "Al Jazeera",
-          "url": "https://aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief"
+          "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Israel approves new settlements as protest violence targets Arab drivers",
-      "summary": "A Defence Ministry panel gave final approval to 938 West Bank settlement homes and advanced 2,090 more, the first such approvals under Prime Minister Gadi Eisenkot. Meanwhile anti-government protesters attacked Arab motorists in Jerusalem and northern Israel; Eisenkot called the attacks racist and vowed a crackdown, and police made arrests.",
-      "why": "Eisenkot's new government is expanding settlements while struggling to contain street violence from Netanyahu's supporters.",
-      "category": "Politics",
-      "region": "Middle East",
+      "title": "Romania says it foiled Russian-linked sabotage plots",
+      "summary": "Romania's Defence Ministry said it has stopped several Russian-coordinated sabotage attempts since late November against targets including the Mihail Kogalniceanu airbase, which hosts NATO troops, drone and explosives makers, and energy sites. Recruiters allegedly hired foreigners with money problems through Telegram job ads paid in crypto. Separately, Canada's spy chief said Toronto-area shootings at synagogues and the US consulate bear 'the hallmarks of Iranian tradecraft.'",
+      "why": "State-backed sabotage using hired proxies is becoming a routine threat to NATO countries, not a rare event.",
+      "category": "World",
+      "region": "Europe",
       "sources": [
         {
-          "name": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
         },
         {
-          "name": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent-2026-12-16/"
+          "name": "Al Jazeera (Canada)",
+          "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Le Pen's appeal will be decided before France votes",
-      "summary": "France's top court rejected Marine Le Pen's bid to send constitutional questions to the Constitutional Council, keeping her embezzlement appeal on schedule. The Court of Cassation hears it on March 4, 2027, with a ruling expected about a month later, before the April 18 first round of the presidential election.",
-      "why": "The ruling could decide whether the far-right frontrunner is on the ballot for France's presidency.",
-      "category": "Politics",
-      "region": "Europe",
+      "title": "Climate loss and damage fund makes its first payouts",
+      "summary": "The Fund for Responding to Loss and Damage approved its first grants, $83.6 million, at a board meeting in Manila: $20 million each to Jamaica and Somalia, $19 million to Ivory Coast, $18.2 million to Vanuatu and $6.4 million to Armenia. Developing countries have requested $2.9 billion, so the package covers under 3% of demand.",
+      "why": "The fund promised at COP27 is finally paying out, but far below what climate-hit countries say they need.",
+      "category": "Climate",
+      "region": "Global",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election"
+          "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "Central banks are hiking again",
-      "summary": "After the Fed raised rates on December 9, the Bank of England (from 4.00%) and the ECB (deposit rate 2.50%) decide today and are widely expected to hike, with the Bank of Japan expected to go to 1.5% on Friday, its highest since 1995. Elevated energy prices from the Iran war are pushing borrowing costs up worldwide."
+      "title": "Rates are going up almost everywhere",
+      "summary": "In about ten days the Fed, the ECB and the Bank of Japan all raised rates as the Iran war's energy shock keeps inflation high. Expect pricier loans and credit cards into 2027, though analysts think the ECB may now pause."
     },
     {
-      "title": "The US-China trade truce runs out January 10",
-      "summary": "The pause keeps 2025 tariffs on Chinese goods suspended while China keeps rare earth exports flowing and buys US farm goods. Trump says it will be extended, but nothing has been signed."
+      "title": "The Gulf shipping war has spread far beyond Hormuz",
+      "summary": "Attacks now hit tankers off Iraq, Saudi Arabia, the UAE and even the Gulf of Aden, and record daily tallies keep getting broken. Fuel prices and shipping costs stay hostage to it while the US blockade of Iranian oil continues."
     },
     {
-      "title": "A Democratic Congress takes over in January",
-      "summary": "Republicans are racing to pass the defense bill and other priorities before the new Congress is sworn in. Anything left unfinished will be reshaped by Democrats who will control both chambers."
+      "title": "Russia's holiday ceasefire windows",
+      "summary": "Russia says it will halt strikes on Ukraine from late Dec 23 to Dec 25, Dec 30 to Jan 1, and Jan 5 to 7 (Kyiv time), though these differ from dates Trump announced. Past truces have been repeatedly violated, so treat them as fragile."
     }
   ],
   "glossary": [
     {
-      "term": "UNDOF",
-      "meaning": "The UN Disengagement Observer Force, which has monitored the Israel-Syria ceasefire line in the Golan Heights since 1974."
+      "term": "Kataib Hezbollah",
+      "meaning": "An Iran-backed Iraqi Shia militia, part of the state-funded Popular Mobilization Forces, designated a terrorist group by the US."
     },
     {
-      "term": "Freyja",
-      "meaning": "A Ukrainian-developed air and missile defence system, built by Fire Point and backed by a 13-country coalition as an alternative to US Patriots."
+      "term": "Digital Services Act (DSA)",
+      "meaning": "The EU law that obliges large online platforms to manage risks from their services, with fines up to 6% of global turnover."
     },
     {
-      "term": "Straw poll",
-      "meaning": "An informal Security Council vote used to test support for UN secretary-general candidates, where permanent members can signal a veto."
+      "term": "Accession clusters",
+      "meaning": "Groups of policy chapters that an EU candidate country negotiates; all must be opened and closed before it can join."
+    },
+    {
+      "term": "Loss and damage",
+      "meaning": "Climate-talks term for funding to help poorer countries recover from climate disasters they cannot avoid or adapt to."
     }
   ]
 }

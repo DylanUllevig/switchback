@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-18",
+  "generated": "2026-12-18T11:41:31+00:00",
+  "lede": "Iran hits a record eight tankers in one day, Japan and Europe raise interest rates again, and the EU hands TikTok a record EUR 1.91 billion fine for addictive design.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Iran hits a record eight oil tankers in a single day",
+      "summary": "Maritime security sources told Reuters that Iran struck at least eight tankers in 24 hours, six of them carrying crude, the most in one day since the US-Israel war on Iran began. Drones hit two tankers off Iraq's Basra and three off the UAE's Fujairah, the supertanker Mulberry was struck off Saudi Arabia with three sailors missing, and the tanker Lilac sank in the Gulf of Aden with seven people missing. Tehran calls the strikes retaliation for the US blockade of its oil.",
+      "why": "The shipping war now reaches from Iraq to the Red Sea approaches, keeping oil supply, insurance and crew safety under strain.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+        },
+        {
+          "name": "Al Jazeera live",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Bank of Japan raises rates to a 31-year high",
+      "summary": "The Bank of Japan lifted its policy rate from 1.25% to 1.5% on December 18, its third hike of 2026 and the highest level since 1995, in a 7-2 vote. Core inflation reached 2.6% in November, and the bank said it will keep raising rates if the economy and prices track its outlook. The next decision is January 22.",
+      "why": "Japan ending decades of near-zero rates affects global borrowing costs, the yen and money that flows out of Japan into world markets.",
+      "category": "Economy",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/12/18/bank-of-japan-lifts-rate-to-15-percent-third-hike-in-a-year"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "European Central Bank hikes for the third time this year",
+      "summary": "The ECB raised its deposit rate a quarter point to 2.75% after eurozone inflation hit 3.7% in November, driven by the energy shock from the Iran war. Analysts expect this to be the last hike of the cycle as growth slows and oil prices ease. It is one of Christine Lagarde's last meetings before Pablo Hernandez de Cos takes over.",
+      "why": "Coming a week after a Fed hike, it confirms that the world's big central banks are tightening again rather than cutting.",
+      "category": "Economy",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "AP via News4JAX",
+          "url": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "EU fines TikTok a record EUR 1.91 billion over addictive design",
+      "summary": "The European Commission fined TikTok EUR 1.91 billion under the Digital Services Act, finding the app neglected the harm its design does to users' physical and mental well-being, especially minors. The decision targets features such as infinite scroll, autoplay and highly personalised feeds, and orders TikTok to adapt its design and set effective usage limits.",
+      "why": "It is the biggest penalty yet under the EU's platform law and a template for regulating 'addictive design' that other apps will now face.",
+      "category": "Tech & AI",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "EU clears Ukraine and Moldova to open their final membership talks",
+      "summary": "All 27 EU governments agreed on December 17 to open the last two negotiating clusters, on green transition and agriculture, with Ukraine and Moldova after Hungary and Slovakia dropped their objections. Intergovernmental conferences to formally open them were set for December 18. The EU's 2027 budget and a EUR 45 billion loan for Ukraine remain unresolved.",
+      "why": "Every chapter of Ukraine's EU accession talks is now open, a political milestone even as the war continues.",
+      "category": "Politics",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "bne IntelliNews",
+          "url": "https://www.intellinews.com/eu-clears-ukraine-moldova-to-open-final-accession-clusters-as-hungary-slovakia-relent/"
+        },
+        {
+          "name": "UNITED24 Media",
+          "url": "https://united24media.com/world/eu-approves-opening-of-final-two-negotiating-clusters-in-ukraines-accession-process-25347"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "More people left the US than arrived, Census finds",
+      "summary": "Census Bureau estimates show net migration of minus 28,344 people from July 2025 to July 2026, down from 2.7 million in 2024, amid record deportations. US population grew just 0.15% to 342.3 million, the slowest on record, and 17 states plus DC lost population.",
+      "why": "A shrinking immigrant inflow and low birth rates point to tighter labor markets and slower growth in the years ahead.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Iraq moves to disband Kataib Hezbollah brigades",
+      "summary": "Prime Minister Ali al-Zaidi ordered three Iran-backed militia brigades linked to Kataib Hezbollah disbanded, and about 80 fighters began leaving bases in Anbar while large numbers left the Jurf al-Sakhar stronghold near Baghdad. The group rejects the order but told fighters to show restraint; the deadline to hand over weapons is Friday, and the army sent armoured reinforcements.",
+      "why": "Reining in Iran's most powerful Iraqi proxy would mark a major shift in Iraq's balance of power during the Iran war.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Newsweek sues OpenAI over AI training",
+      "summary": "Newsweek filed a proposed class action against OpenAI in Manhattan federal court, alleging the company scraped its site to train models without permission or payment and ignored paywalls and robots.txt. More than 160 copyright suits have now been filed against AI companies in the US, including earlier cases by the New York Times and other papers.",
+      "why": "As a class action, the case could widen the fight over who pays for the content that trains AI models across the whole publishing industry.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Romania says it foiled Russian-linked sabotage plots",
+      "summary": "Romania's Defence Ministry said it has stopped several Russian-coordinated sabotage attempts since late November against targets including the Mihail Kogalniceanu airbase, which hosts NATO troops, drone and explosives makers, and energy sites. Recruiters allegedly hired foreigners with money problems through Telegram job ads paid in crypto. Separately, Canada's spy chief said Toronto-area shootings at synagogues and the US consulate bear 'the hallmarks of Iranian tradecraft.'",
+      "why": "State-backed sabotage using hired proxies is becoming a routine threat to NATO countries, not a rare event.",
+      "category": "World",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"
+        },
+        {
+          "name": "Al Jazeera (Canada)",
+          "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Climate loss and damage fund makes its first payouts",
+      "summary": "The Fund for Responding to Loss and Damage approved its first grants, $83.6 million, at a board meeting in Manila: $20 million each to Jamaica and Somalia, $19 million to Ivory Coast, $18.2 million to Vanuatu and $6.4 million to Armenia. Developing countries have requested $2.9 billion, so the package covers under 3% of demand.",
+      "why": "The fund promised at COP27 is finally paying out, but far below what climate-hit countries say they need.",
+      "category": "Climate",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "Rates are going up almost everywhere",
+      "summary": "In about ten days the Fed, the ECB and the Bank of Japan all raised rates as the Iran war's energy shock keeps inflation high. Expect pricier loans and credit cards into 2027, though analysts think the ECB may now pause."
+    },
+    {
+      "title": "The Gulf shipping war has spread far beyond Hormuz",
+      "summary": "Attacks now hit tankers off Iraq, Saudi Arabia, the UAE and even the Gulf of Aden, and record daily tallies keep getting broken. Fuel prices and shipping costs stay hostage to it while the US blockade of Iranian oil continues."
+    },
+    {
+      "title": "Russia's holiday ceasefire windows",
+      "summary": "Russia says it will halt strikes on Ukraine from late Dec 23 to Dec 25, Dec 30 to Jan 1, and Jan 5 to 7 (Kyiv time), though these differ from dates Trump announced. Past truces have been repeatedly violated, so treat them as fragile."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Kataib Hezbollah",
+      "meaning": "An Iran-backed Iraqi Shia militia, part of the state-funded Popular Mobilization Forces, designated a terrorist group by the US."
+    },
+    {
+      "term": "Digital Services Act (DSA)",
+      "meaning": "The EU law that obliges large online platforms to manage risks from their services, with fines up to 6% of global turnover."
+    },
+    {
+      "term": "Accession clusters",
+      "meaning": "Groups of policy chapters that an EU candidate country negotiates; all must be opened and closed before it can join."
+    },
+    {
+      "term": "Loss and damage",
+      "meaning": "Climate-talks term for funding to help poorer countries recover from climate disasters they cannot avoid or adapt to."
+    }
+  ]
+}
