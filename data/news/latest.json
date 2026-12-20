@@ -1,211 +1,195 @@
 {
-  "date": "2026-12-19",
-  "generated": "2026-12-19T11:42:03+00:00",
-  "lede": "Iran says two more tankers hit its Hormuz mines, Trump puts US troops in South Korea on the table, and the UN prepares its first caretaker chief since 1961.",
+  "date": "2026-12-20",
+  "generated": "2026-12-20T11:41:18Z",
+  "lede": "Iran says four more tankers blew up around Hormuz before storms shut the strait, Israel's new government faces its biggest and most violent protest yet, and Cuba warns of \"hell on earth\" if the US attacks.",
   "items": [
     {
       "rank": 1,
-      "title": "Iran says two more tankers hit its mines in Hormuz as traffic stays 80% below normal",
-      "summary": "Iran's Revolutionary Guards navy said two oil tankers using 'unauthorized routes' struck naval mines early Saturday, one north of Oman's Ghanam Island and one in the eastern strait, and were left burning; the claim has not been independently confirmed. UKMTO's weekly report shows Hormuz traffic about 80% below pre-war levels, with 174 transits from Dec 9 to 16. The US announced new sanctions on Iran's oil and petrochemical trade, and Saudi Arabia said a Houthi projectile hit a power station in Jazan.",
-      "why": "The day after a record eight-tanker toll, Iran is signalling that only ships following its rules can pass, keeping oil and shipping markets on edge.",
+      "title": "Iran says four tankers blew up around Hormuz in a day, then shuts the strait for storms",
+      "summary": "Iran's Revolutionary Guards said two tankers hit mines on unauthorized routes early Saturday and two more exploded during ship-to-ship crude transfers east of the strait; none were named and the claims could not be independently verified. Iran then suspended all strait shipping from Saturday evening to Sunday morning over red-level storm warnings. Brent ended the week up about 5.5% at $90.02, and Secretary of State Rubio said the US is no closer to ending the war.",
+      "why": "Iran is now hitting the transfer hubs Gulf exporters use to work around the strait, which pushes oil back toward $90 and keeps shipping costs high.",
       "category": "Conflict",
       "region": "Middle East",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/"
         },
         {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Trump threatens to pull US troops from South Korea and plans to meet Kim Jong Un",
-      "summary": "Meeting President Lee Jae Myung at Mar-a-Lago on Friday, Trump said the US could withdraw its roughly 28,500 troops from South Korea unless Seoul reaches a deal on trade and military costs, citing a $90 billion US trade deficit. He also said he would meet North Korea's Kim Jong Un 'sometime next year', which would be their first meeting since 2019. Congress restricts troop cuts in Korea through the annual defense bill.",
-      "why": "It puts a 70-year alliance on the bargaining table at a moment when North Korea is still testing missiles.",
+      "title": "Israel's biggest protest yet against the new Eisenkot government turns violent",
+      "summary": "About 7,000 to 8,000 people rallied in Tel Aviv on Saturday after ousted prime minister Benjamin Netanyahu called nationwide protests against Prime Minister Gadi Eisenkot, whose government relies on outside support from Arab-led parties. Police said hundreds threw stones and fireworks; 29 officers were hurt, more than 20 people were arrested, and police used water cannon and stun grenades. Netanyahu, who addressed the crowd by livestream, has called another rally for next Saturday.",
+      "why": "Israel's first government since 2022 without Netanyahu faces street pressure from day one, and recent rallies have included attacks on Arab motorists.",
       "category": "Politics",
-      "region": "Asia-Pacific",
+      "region": "Middle East",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
         },
         {
-          "name": "The Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/"
+          "name": "Al-Monitor",
+          "url": "https://al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Zelensky asks to stretch the holiday truces past January 8 as Zaluzhnyi quits his UK post",
-      "summary": "Zelensky said Ukraine wants the short holiday ceasefires Russia has agreed to (Dec 24-25, Dec 31-Jan 1 and Jan 5-7) extended beyond January 8 so fighting does not restart, and has asked Washington to help; Moscow has so far rejected full ceasefires. Separately, Valerii Zaluzhnyi, the former army chief now ambassador to the UK, submitted his resignation on Dec 18. Polls show him as Zelensky's strongest potential rival.",
-      "why": "The truce windows are the first real pause in months, and Zaluzhnyi's exit from a diplomatic post fuels talk of a future election fight in Kyiv.",
+      "title": "Houthis hit Saudi power stations and tell Saudi Red Sea ports to evacuate",
+      "summary": "Yemen's Houthis said they struck three power stations in Saudi Arabia's Jazan region on Saturday and called for all Saudi ports on the Red Sea to be evacuated; Saudi Arabia said an earlier hit set a transformer on fire with no injuries. The Houthi-run Saba agency said Saudi strikes on Sanaa killed seven people and wounded 20, and the Saudi-led coalition said it acted against three vessels it accused of smuggling supplies into Ras Isa port.",
+      "why": "The Saudi-Houthi war that restarted in July is now threatening Red Sea ports, on top of the Gulf shipping crisis.",
       "category": "Conflict",
-      "region": "Europe",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Congress overrides Trump's veto of the second Epstein files law",
-      "summary": "The House voted 415-5 and the Senate 98-1 on Dec 17 to override Trump's veto of the second Epstein Files Transparency Act, making it law. The law lets victims and state attorneys general sue the Justice Department in federal court to force release of more Epstein and Maxwell files. Attorney General Todd Blanche said the department will fight parts of it in court.",
-      "why": "Near-unanimous votes show how far Congress will break with the president on this issue, and the fight now moves to the courts.",
+      "title": "Cuba's president warns of \"hell on earth\" if the US attacks",
+      "summary": "Miguel Diaz-Canel told Cuba's parliament on Saturday that Havana does not want war with the US but will defend itself, while saying he is willing to talk. US media report the chance of an invasion order has risen, and Trump said Friday that \"something very dramatic and positive\" will happen in Cuba within two years. Under a US oil blockade since Venezuela's Maduro was ousted in January, Cuba expects its economy to shrink 12% this year.",
+      "why": "After Venezuela, Cuba looks like the next target of US pressure, and a military move would be the biggest US action in the Caribbean in decades.",
       "category": "Politics",
-      "region": "US",
+      "region": "Americas",
       "sources": [
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "UN heads for its first caretaker chief since 1961",
-      "summary": "After 11 failed Security Council polls, none of the seven candidates to succeed Antonio Guterres has avoided a veto from a permanent member; Costa Rica's Rebeca Grynspan led most polls but faces US and Russian objections. Diplomats say Catherine Pollard, a Guyanese UN management official, has been proposed as caretaker for an initial two months from January 1. The council meets Monday to formalise the choice before the General Assembly decides.",
-      "why": "The world body will start 2027 without a full leader while wars in Iran, Ukraine, Sudan and Gaza need its diplomacy.",
-      "category": "World",
-      "region": "Global",
+      "title": "Ukraine hits the Crimean Bridge again as Russia fires 155 drones overnight",
+      "summary": "Crimea's Russian-installed head confirmed the Kerch bridge was hit again early Friday and traffic was halted for hours, following a November strike that partly collapsed a span. The Institute for the Study of War says Ukrainian strikes have badly degraded Russian supply routes to Crimea, while Russia launched three ballistic missiles and 155 drones at Ukraine overnight into Saturday.",
+      "why": "Cutting Crimea's links to Russia is Ukraine's main lever on the southern front while truce talks stall.",
+      "category": "Conflict",
+      "region": "Europe",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
         },
         {
-          "name": "The Irish Times",
-          "url": "https://www.irishtimes.com/world/us/2026/12/17/un-may-appoint-first-caretaker-secretary-general-in-65-years-as-security-council-remains-deadlocked/"
+          "name": "Kyiv Post (ISW)",
+          "url": "https://www.kyivpost.com/post/93465"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "UN votes to wind down its Lebanon peacekeepers through 2027",
-      "summary": "The Security Council adopted a French-drafted resolution for a phased, security-dependent withdrawal of UNIFIL during 2027 after its mandate ends Dec 31, with a decision on further UN support due by the end of March. Lebanon's prime minister Nawaf Salam welcomed it but said it fell short, and Hezbollah criticised it for ignoring Israel's presence in the south. Israel said disarming Hezbollah is now fully Lebanon's job.",
-      "why": "It ends a nearly 50-year buffer force on one of the region's most volatile borders.",
-      "category": "World",
-      "region": "Middle East",
-      "sources": [
-        {
-          "name": "RTE",
-          "url": "https://www.rte.ie/news/world/2026/1218/1603450-unifil-lebanon/"
-        },
-        {
-          "name": "Cyprus Mail",
-          "url": "https://cyprus-mail.com/2026/12/18/un-security-council-backs-phased-unifil-exit-from-lebanon"
-        },
-        {
-          "name": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1169034"
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Drones hit three ships off Romania's Black Sea coast",
-      "summary": "Drones struck three merchant ships near the Romanian port of Sulina, close to the Ukrainian border, on Friday; the Panama-flagged tanker Oris Sofi caught fire and its captain is missing while 13 crew were rescued. Romania logged seven aerial targets and scrambled two F-16s but did not say where the drones came from. A day earlier Bucharest said it had foiled Russian-coordinated sabotage plots.",
-      "why": "The Ukraine war's shipping attacks are now reaching vessels right off a NATO member's coast.",
-      "category": "Conflict",
-      "region": "Europe",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Philippine Senate removes Vice President Sara Duterte",
-      "summary": "Sitting as an impeachment court, the Senate convicted Sara Duterte on Dec 17 of amassing unexplained wealth, removing her and barring her from public office for life. She had been a frontrunner for the 2028 presidential race. On Friday she said she would comply and asked supporters not to protest, while calling the trial rigged.",
-      "why": "It knocks the Duterte dynasty's leading figure out of the 2028 race and reshapes Philippine politics.",
+      "title": "Seven killed as Hasina supporters clash with Bangladeshi security forces",
+      "summary": "At least seven people were killed and more than 60 injured on Saturday in Gopalganj and Madaripur as supporters of the banned Awami League blocked highways, according to Prothom Alo. Former prime minister Sheikh Hasina, sentenced to death in absentia last year, says she will return from exile in India by December 31; protests since November have killed nearly 20.",
+      "why": "Hasina's promised return threatens to destabilize the government elected in February.",
       "category": "Politics",
       "region": "Asia-Pacific",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
-        },
-        {
-          "name": "Gulf News",
-          "url": "https://gulfnews.com/world/asia/philippines/philippines-vice-president-sara-duterte-convicted-in-impeachment-trial-removed-from-office-1.500787167"
+          "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
         }
       ]
     },
     {
-      "rank": 9,
-      "title": "Anthropic closes above $2 trillion as tech stocks rebound",
-      "summary": "Anthropic shares jumped about 12% on Friday to a record $155.07, lifting its market value above $2 trillion at the close for the first time, a month after its Nov 19 IPO raised about $81 billion. The S&P 500 rose 1.46% and the Nasdaq 1.92% as investors bought tech after recent AI-valuation selloffs.",
-      "why": "AI developers are now among the world's most valuable listed companies, so their swings move ordinary retirement accounts.",
-      "category": "Tech & AI",
-      "region": "US",
-      "sources": [
-        {
-          "name": "Yahoo Finance (NY Post)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
-        },
-        {
-          "name": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/anthropic-set-to-soar-in-debut-will-ai-peers-follow-5039533"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Judge bars the US from holding immigrants at Guantanamo",
-      "summary": "US District Judge Sparkle Sooknanan ruled Friday that federal law does not let Homeland Security detain immigrants at sites abroad, setting aside the policy of holding deportees at Guantanamo Bay in a class action. Hundreds of migrants have been sent to the base since early 2025. DHS's general counsel called it judicial activism; an appeal was not yet announced.",
-      "why": "It closes, for now, one of the administration's most contested deportation tools.",
+      "rank": 7,
+      "title": "US moves nearly $7 billion in arms sales to Israel despite Democratic objections",
+      "summary": "The State Department notified Congress of 13 arms sales worth $7.775 billion, nearly $7 billion of it for Israel, with the rest for the UAE, El Salvador and Georgia. Democrats, including Senate Foreign Relations ranking member Jeanne Shaheen, accused the administration of bypassing Congress.",
+      "why": "It sets up an early fight with the Democratic Congress that takes over in January.",
       "category": "Politics",
       "region": "US",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Japan overhauls its security strategy and China warns about nuclear weapons",
+      "summary": "Japan's cabinet approved revisions to its three core security documents, including a plan to decide in fiscal 2027 whether to acquire nuclear-powered submarines and a defense budget of about 66.3 trillion yen ($410 billion) over five years. Beijing said it would watch Tokyo closely and that Japan's non-nuclear obligations cannot be sidestepped.",
+      "why": "It is Japan's biggest defense shift in years and adds strain to already tense China-Japan relations.",
+      "category": "World",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Google releases Gemini Helium, a faster model at the same price",
+      "summary": "Google launched Gemini Helium on Dec 18, about a month after Gemini Hydrogen, at the same $1.50/$7.50 per million input/output tokens with a 1 million token context. It scores 55 versus Hydrogen's 50 on the Artificial Analysis Intelligence Index and is now the default for the Gemini agent, with rollout to Pro and Ultra subscribers and developers.",
+      "why": "Frontier labs are now shipping major model upgrades roughly monthly, so tools change faster than most people can track.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Brazil cuts sentences for Jan. 8 rioters, opening a path for Bolsonaro",
+      "summary": "Supreme Court Justice Alexandre de Moraes has signed more than 100 decisions reducing penalties for people convicted over the January 2023 storming of government buildings, including 40 on Saturday, after the court upheld the new Dosimetry Law on Dec 16. Analysts say former president Jair Bolsonaro, serving 27 years for a coup plot under house arrest, could see his closed-regime time drop from seven years to about two and a quarter; his lawyers have applied.",
+      "why": "It could put Brazil's most polarizing politician back in play well before his original sentence would allow.",
+      "category": "Politics",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "Congress is increasingly defying Trump",
-      "summary": "This week lawmakers overrode his Epstein files veto by 415-5 and 98-1, and the House has now sunk the annual defense bill three times over limits on the Iran war. Democrats take control of Congress in January, so expect more clashes over war powers, troops abroad and spending."
+      "title": "Israel has a new prime minister",
+      "summary": "Gadi Eisenkot won a confidence vote on Dec 10 that ended Benjamin Netanyahu's time in office; Arab-led parties back him from outside the coalition. Netanyahu, now opposition leader, is leading weekly street protests calling the government illegitimate."
     },
     {
-      "title": "The AI giants are now public stocks",
-      "summary": "Anthropic listed on the Nasdaq on Nov 19 in an IPO that raised about $81 billion, following SpaceX's June listing, and it is now worth over $2 trillion. Index funds and 401(k)s increasingly hold these companies, so AI hype and AI selloffs hit ordinary savings directly."
+      "title": "The Iran war is splitting the American right",
+      "summary": "Vice President JD Vance was heckled with chants of \"End the war\" at Turning Point's AmericaFest on Saturday, and Republicans lost heavily in November's midterms. A Democratic Congress takes over in January."
     },
     {
-      "title": "Ukraine's holiday truce calendar",
-      "summary": "Russia has agreed to halt strikes Dec 24-25, Dec 31-Jan 1 and Jan 5-7, and Kyiv wants the pause extended past January 8. Moscow has not agreed to any extension, and past truces have been broken, so treat them as fragile."
+      "title": "Oil is climbing again",
+      "summary": "Brent is back around $90 after a 5.5% weekly gain, as attacks spread to the ship-to-ship transfer hubs used to route around Hormuz. The IEA says global supply fell 2.3 million barrels a day in November."
     }
   ],
   "glossary": [
     {
-      "term": "UNIFIL",
-      "meaning": "The UN Interim Force in Lebanon, a peacekeeping mission on the Israel-Lebanon border since 1978 that will now withdraw during 2027."
+      "term": "Ship-to-ship transfer",
+      "meaning": "Moving crude from one tanker to another at sea, used by Gulf exporters to get oil past the Hormuz bottleneck."
     },
     {
-      "term": "UKMTO",
-      "meaning": "UK Maritime Trade Operations, a Royal Navy centre that logs attacks and traffic for commercial shipping in the Gulf and Red Sea."
+      "term": "Awami League",
+      "meaning": "Sheikh Hasina's party, which ruled Bangladesh for 15 years and is now banned."
     },
     {
-      "term": "Veto override",
-      "meaning": "When both chambers of Congress pass a vetoed bill again by two-thirds majorities, it becomes law without the president's signature."
+      "term": "Dosimetry Law",
+      "meaning": "A Brazilian law, upheld Dec 16, that reduces penalties and speeds moves to lighter prison regimes for the Jan. 8, 2023 rioters."
     }
   ]
 }
