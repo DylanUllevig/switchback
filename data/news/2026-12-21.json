@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-21",
+  "generated": "2026-12-21T05:50:00-06:00",
+  "lede": "Two more ships burn in Hormuz, the Senate sinks the Pentagon bill for the first time in 65 years over the Iran war, and Ukraine says the Crimean Bridge is fully cut.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Two more ships set ablaze in Hormuz as Iran shuts offices to save gas",
+      "summary": "A tanker and a bulk carrier were hit by projectiles in the Strait of Hormuz on Sunday and caught fire; UKMTO reported no casualties and the tanker's fire was put out. That brings ships struck in the strait to 12 since December 1, while the US says its blockade has turned back 174 vessels. At home, Iran ordered government offices closed on December 22 to conserve energy as winter gas shortages bite.",
+      "why": "Both sides are squeezing harder with no talks in sight, so oil, shipping costs and Gulf travel stay exposed to every new strike.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-21-2026-1.500791051"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Senate sinks the defense bill for the first time in 65 years",
+      "summary": "The Senate voted 56-42 to advance the $1.15 trillion National Defense Authorization Act, four short of the 60 needed, after Democrats demanded limits on military operations against Iran. Troop pay raises of up to 6%, the Golden Dome missile shield and $750 million in Ukraine aid are now stalled. Before leaving until January 3, senators did extend the FISA Section 702 surveillance program to June 2027 by 73-25.",
+      "why": "Congress has never gone this long without passing the annual Pentagon bill, and the Iran war is now the fault line.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Ukraine says all traffic over the Crimean Bridge is now halted",
+      "summary": "Ukraine's General Staff said more than 20 strikes hit the bridge's railway section, damaging an arch, a pillar and tracks, and that all transport links to occupied Crimea were stopped; its road section was destroyed last month. Russia had not commented. Overnight Russia launched 311 drones and decoys at Ukraine, and strikes on Zaporizhzhia killed four and wounded 65.",
+      "why": "Cutting the bridge forces Russia to supply Crimea by sea and a longer land corridor, adding pressure on a stalling offensive.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Reuters via The Standard",
+          "url": "https://www.thestandard.com.hk/world/article/351921/New-Ukrainian-strikes-fully-halt-transport-across-Crimean-Bridge-Kyiv-says"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Senate unanimously passes tough AI chip export controls",
+      "summary": "After the defense bill failed, senators passed a standalone export-control package by unanimous consent, including the Chip Security Act (location checks on exported chips) and the AI OVERWATCH Act (a bigger say for Congress on chip sales to China). The push follows revelations that Nvidia chips were smuggled into China. The House returns Monday and is expected to take up chip bills.",
+      "why": "It would be the biggest tightening of US tech exports in years and directly hits Nvidia's sales to China.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/20/senate-unanimously-passes-chip-export-control-package-amid-nvidia-scandal-sending-it-to-the-house/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Microsoft speeds up its switch to quantum-proof encryption, citing AI",
+      "summary": "Microsoft now aims to protect its critical products with post-quantum encryption by the end of 2027, two years earlier than planned, and will use hybrid schemes in the meantime. Azure CTO Mark Russinovich said the worry is that AI finds a weakness in today's encryption before quantum computers can break it, though he stressed nothing has been broken. Microsoft also joined the Linux Foundation's Post-Quantum Cryptography Alliance.",
+      "why": "When the company behind Windows and Azure moves its deadline, banks, governments and everyone else's security upgrades get pulled forward too.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "UN set to name its first caretaker chief in decades",
+      "summary": "The Security Council is due to meet Monday to formalize an interim secretary-general after 11 straw polls failed to pick a successor to Antonio Guterres, whose term ends December 31. Guyanese UN official Catherine Pollard, 66, is reportedly the expected pick for an initial two-month term. The leading candidate, Rebeca Grynspan, won 10 of 15 votes but faced two vetoes.",
+      "why": "A caretaker can keep the UN running but launches no new diplomacy while wars in Iran, Ukraine, Sudan and Gaza continue.",
+      "category": "World",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "WHO chief begs for a truce as Congo's Ebola outbreak passes 6,600 deaths",
+      "summary": "Tedros Adhanom Ghebreyesus visited eastern DR Congo, his third trip since the outbreak began in May, calling for a pause in fighting so health teams can reach patients. The IRC counts more than 13,300 infections and 6,600 deaths, the country's deadliest Ebola outbreak on record. More than 130 attacks on health facilities have been recorded, including two arson attacks on an MSF treatment center in Beni this week.",
+      "why": "An outbreak this size inside an active war zone is the kind that can spread across borders.",
+      "category": "Health",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
+        },
+        {
+          "name": "Al Jazeera (video)",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "US clears the way to deport about 4,400 Somali refugees",
+      "summary": "Secretary of State Marco Rubio determined that Somali refugees without green cards pose foreign-policy and security risks, allowing Homeland Security to start removal proceedings. The White House put the number at more than 4,400 people. More than 150,000 Somalis have come to the US as refugees since 1991.",
+      "why": "It targets people admitted legally as refugees, which sets a precedent other groups could face.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "China says hackers planted card-stealing code on 178 major websites",
+      "summary": "China's Ministry of State Security said attackers abused a flaw in Optimizely, a third-party web optimization service, to inject malicious code into sites of 178 organizations including HSBC, IKEA, the BBC, CNN and Zoom. The sites' own servers were not breached; the code ran in visitors' browsers. It urged people to update devices and check bank statements.",
+      "why": "If you shopped or banked on a big brand's site recently, your card could be exposed without that company ever being hacked.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "The Standard",
+          "url": "https://www.thestandard.com.hk/china/article/351907/China-warns-of-malicious-code-on-178-global-sites-including-HSBC-IKEA"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Chile halts a giant Anglo American copper mine over Santiago's water",
+      "summary": "Chile's environmental regulator ordered the Los Bronces mine to stop operations for 10 days after discharges into the Mapocho river polluted water used by Santiago. A November 25 pump failure spilled about 5.6 million liters of acidic copper solution, and six of eight Aguas Cordillera treatment plants were halted. Manganese in the river reached 11 times the drinking-water limit, the regional governor said.",
+      "why": "Los Bronces is one of the world's big copper mines, and copper is already tight as AI data centers and EVs drive demand.",
+      "category": "Economy",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "Al Jazeera (video)",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill"
+        },
+        {
+          "name": "The Rio Times",
+          "url": "https://riotimesonline.com/chile-mine-discharge-halts-six-santiago-water-plants"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "A Democratic Congress arrives January 3",
+      "summary": "The current Congress has gone home leaving the defense bill, Ukraine aid and chip export rules unfinished. The new Congress, with Democrats in control, convenes January 3 and is expected to push harder on limits to the Iran war and on oversight of the administration."
+    },
+    {
+      "title": "Iran's war is now an energy crisis at home",
+      "summary": "With the US blockade cutting crude exports and winter demand surging, Iran has repeatedly shut offices and schools to save gas, including December 9 and December 22. Expect more rationing and closures through the winter."
+    },
+    {
+      "title": "2026 is running at record ocean heat",
+      "summary": "Sea surface temperatures have set a daily record every day since June 21, and November was the first month above 2°C over preindustrial levels. A strong El Niño is under way, and the UK Met Office expects 2027 to be the hottest year on record."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "NDAA",
+      "meaning": "The National Defense Authorization Act, the yearly law that sets Pentagon policy and spending levels; it had passed every year for 65 years."
+    },
+    {
+      "term": "FISA Section 702",
+      "meaning": "A US law letting intelligence agencies collect communications of foreigners abroad, which also sweeps in some Americans' messages."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "meaning": "Encryption designed to resist attacks by future quantum computers, now also being rushed in out of fear AI could find flaws in today's methods."
+    }
+  ]
+}
