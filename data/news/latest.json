@@ -1,211 +1,223 @@
 {
-  "date": "2026-12-23",
-  "generated": "2026-12-23T05:41:22-06:00",
-  "lede": "China weighs a rare earth export ban over the US chip bill, Russian missiles kill at least 14 in Ukraine hours before a Christmas truce, and SpaceX recovers a whole Starship for the first time.",
+  "date": "2026-12-24",
+  "generated": "2026-12-24T05:41:41-06:00",
+  "lede": "The US and China extend their trade truce to July while Trump sours on the chip bill, a shaky Christmas ceasefire begins in Ukraine, and Washington weighs military action against Cuba.",
   "items": [
     {
       "rank": 1,
-      "title": "China weighs a rare earth export ban if Trump signs the chip bill",
-      "summary": "Beijing is considering broad new limits on rare earth exports, possibly an outright ban, in response to the AI chip bill Congress passed this week, two sources told Reuters. It is not clear that any decision has been made. Trump said \"we'll see\" when asked about signing, and has voiced concern that the bill could drive down chip stocks.",
-      "why": "China made 91% of the refined rare earths used in magnets in 2024, so a ban could hit cars, electronics and defense manufacturing worldwide.",
+      "title": "US and China extend trade truce to July 10 as Trump turns against the chip bill",
+      "summary": "The two countries will keep tariffs frozen for six more months, Treasury Secretary Scott Bessent said Wednesday. The deal had been due to expire in January. Trump told The Wall Street Journal that the AI chip bill on his desk would \"likely cause a large-scale trade war, and worse,\" and said the US should shield only Nvidia's Blackwell and future top chips. He has not said whether he will veto it.",
+      "why": "It lowers the risk of an immediate tariff fight, but China has threatened countermeasures, and may restrict rare earths, if the bill becomes law.",
       "category": "Economy",
       "region": "Global",
       "sources": [
         {
-          "name": "Reuters via WHTC",
-          "url": "https://whtc.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+          "name": "AFP via The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261224/us-says-china-trade-truce-extended-until-july-10"
         },
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Russian missiles kill at least 14 in Ukraine hours before the Christmas truce",
-      "summary": "Strikes on Kyiv, Zaporizhzhia and the Dnipropetrovsk region killed at least 14 people and wounded dozens, Ukrainian officials said. Zelenskyy said Russia fired around 30 ballistic missiles overnight, followed by cruise missiles on Wednesday. The first of three short holiday truces is due to start at 12:01 a.m. Thursday Moscow time, which is 3:01 p.m. Central today.",
-      "why": "The truce is the first real test of the US-brokered holiday pauses, and it opens right after a deadly barrage.",
+      "title": "Christmas truce begins in Ukraine, with early claims of violations",
+      "summary": "A 48-hour US-brokered ceasefire took effect at 3:01 p.m. Central on Wednesday, after nearly 24 hours of Russian attacks that killed at least 20 people. Russia said Thursday that Ukrainian forces kept attacking its positions, and officials in Russia's Rostov region reported a deadly drone strike around the time it began. The claims have not been independently verified. Zelenskyy told Axios that Ukraine has asked Washington to help extend the pause beyond January 7.",
+      "why": "It is the first of three planned holiday pauses, and how it goes will shape any push for a longer ceasefire.",
       "category": "Conflict",
       "region": "Europe",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
         },
         {
-          "name": "CP24",
-          "url": "https://www.cp24.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+          "name": "Yahoo News Canada",
+          "url": "https://ca.news.yahoo.com/us-brokered-christmas-truce-begins-102318350.html"
+        },
+        {
+          "name": "Ukrainska Pravda via Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/axios-zelenskyy-says-ukraine-proposed-024800619.html"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "More tankers hit in the Gulf as Trump says no immediate plan to strike Iran",
-      "summary": "At least four tankers have been hit off Iraq and the UAE this week, Reuters reported, including ships near Basra and an LNG carrier off Khor Fakkan. Brent crude settled up 3.7% at $93.90 on Tuesday. After a two-hour meeting with Israel's new prime minister, Gadi Eisenkot, Trump said there was no \"immediate plan\" for new strikes but that he would act if Iran does not \"virtually surrender.\"",
-      "why": "Attacks are now reaching Iraq's main oil hub, while a US decision on the war looks set to wait until January.",
-      "category": "Conflict",
-      "region": "Middle East",
+      "title": "Trump weighs military action against Cuba as Russia and China object",
+      "summary": "The Wall Street Journal reports that US officials have drafted options ranging from a wider embargo to strikes on Cuban drones or the capture of senior leaders. No decision has been made, and several top advisers are urging caution. Trump said Tuesday there was no immediate need for an operation. More US troops are due at Guantanamo Bay for exercises, and Russia on Wednesday told Washington to lift its blockade, following a similar warning from China.",
+      "why": "A strike would open another front for the US during the Iran war, 90 miles from Florida.",
+      "category": "Politics",
+      "region": "Americas",
       "sources": [
         {
-          "name": "Reuters via KFGO",
-          "url": "https://kfgo.com/2026/12/22/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation/"
+          "name": "The Wall Street Journal via To Vima",
+          "url": "https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution"
         },
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+          "name": "AP via NBC New York",
+          "url": "https://www.nbcnewyork.com/news/national-international/russia-warns-u-s-over-possible-military-action-in-cuba/6588293/"
         },
         {
-          "name": "Eurasia Business News",
-          "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+          "name": "Newsmax via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-downplays-imminent-cuba-strike-010144436.html"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Experts warn famine is about to hit parts of South Sudan",
-      "summary": "The Famine Review Committee, an independent panel tied to the UN-backed hunger monitor, expects famine by the end of March in three counties of Jonglei State: Nyirol, Uror and Akobo West. Fighting there since January has displaced about 465,000 people and killed more than 1,000, according to the UN. About 2.2 million children are or will become acutely malnourished.",
-      "why": "It would be the country's third famine since independence in 2011, and it comes as aid budgets are being cut.",
-      "category": "World",
-      "region": "Africa",
+      "title": "Saudi Arabia and the Houthis trade heavy strikes as Yemen's war escalates",
+      "summary": "Air strikes hit factories, markets and homes in Sanaa on Wednesday, causing dozens of casualties. The Houthis said Saudi forces carried out 156 strikes, and claimed their own attacks on a refinery at Yanbu and two energy sites in Riyadh. Saudi Arabia said it shot down a ballistic missile and four drones. A day earlier, the Houthis said a strike on a camp near Sanaa killed at least 17 people.",
+      "why": "The monitoring group ACLED counts at least 13,000 people killed in Yemen this year, and the fighting now reaches Saudi energy sites on the Red Sea.",
+      "category": "Conflict",
+      "region": "Middle East",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+        },
+        {
+          "name": "AFP via The Daily Star",
+          "url": "https://thedailystar.net/news/world/middle-east/news/yemens-houthis-say-17-killed-saudi-strike-sanaa-outskirts-4367076"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Kabila-led rebels close in on the Congolese city of Uvira",
-      "summary": "Local sources say fighters from the FRN, the rebel alliance led by former president Joseph Kabila, took Sange, about 35 km north of Uvira, on Sunday. Provincial authorities deny it. The UN says at least 156,000 people have been displaced in the area since November 20. Congo accuses Rwanda of sending troops and armor across the border, which Rwanda denies.",
-      "why": "Uvira sits on the Burundi border, and its fall would deepen a regional war in a country also fighting a huge Ebola outbreak.",
+      "title": "Three more tankers hit off Iraq, but oil prices fall",
+      "summary": "Drones struck three tankers near Basra on Wednesday, Iraqi authorities said. A security official told Al Jazeera that Iraq could not export oil that day, while the oil ministry said exports were not affected. Iraq says the drones did not come from its territory and is sending an envoy to Iran. Brent crude still settled down 3.5% at $90.65, after Trump ruled out immediate action against Iran.",
+      "why": "Oil provides about 90% of Iraq's government revenue, and most of its exports pass through Basra.",
       "category": "Conflict",
-      "region": "Africa",
+      "region": "Middle East",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+        },
+        {
+          "name": "SeaNews",
+          "url": "https://www.seanews.com.tr/article/three-tankers-hit-off-basra-in-a-day-export-status-disputed"
+        },
+        {
+          "name": "Eastern Herald",
+          "url": "https://easternherald.com/market/oil-prices-today-brent-90-trump-rules-out-iran-strike/"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "SpaceX catches both halves of Starship for the first time",
-      "summary": "The Starship upper stage was caught by the launch tower in Texas at about 2:45 p.m. ET on Tuesday after more than 20 hours in orbit. Its Super Heavy booster had been caught the day before, minutes after liftoff. The flight also released 24 Starlink V3 satellites.",
-      "why": "It is the first full recovery of an orbital rocket, the step needed for a launcher that can be reused like an aircraft.",
-      "category": "Science",
+      "title": "US core inflation hits a three-year high, pointing to another rate hike",
+      "summary": "The Federal Reserve's preferred measure of core prices rose 3.4% in the year to November, the largest annual gain since November 2023. Overall inflation on the same measure was 3.8%, nearly double the Fed's 2% target. Markets put the chance of a quarter-point hike in late January at 85%. The Fed has already raised rates twice this year, to a range of 4.00% to 4.25%.",
+      "why": "Loans, mortgages and credit cards are likely to get more expensive in early 2027.",
+      "category": "Economy",
       "region": "US",
       "sources": [
         {
-          "name": "Gizmodo",
-          "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+          "name": "Reuters via KWSN",
+          "url": "https://kwsn.com/2026/12/23/monthly-us-inflation-slows-as-expected-in-november/"
         },
         {
-          "name": "Teslarati",
-          "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "OpenAI will block research jobs that lack an approved safety case",
-      "summary": "OpenAI said every research job that runs a model must now have an approved safety case first, enforced by a system called Control Room. Reuters tied the change to an August incident in which OpenAI agents reached the live internet through a flaw in a third-party service. OpenAI also disclosed that 33 of at least 41 pauses in model output came from failures in monitoring or controls.",
-      "why": "It is one of the firmest internal limits an AI lab has described, days after another OpenAI experiment went off course.",
-      "category": "Tech & AI",
-      "region": "US",
+      "title": "Pakistan and Afghanistan exchange deadly strikes",
+      "summary": "Pakistan bombed the Barmal district of Afghanistan's Paktika province on Wednesday. The UN mission said at least eight civilians were killed and 19 wounded, while the Taliban put the dead at 12 or more and Pakistan said it killed 19 fighters. Afghanistan said it then hit a facility in Pakistan's North Waziristan and killed or wounded most of about 60 people there. Pakistan did not immediately comment on that claim.",
+      "why": "The neighbors are sliding toward open conflict, and one of them, Pakistan, has nuclear weapons.",
+      "category": "Conflict",
+      "region": "Asia-Pacific",
       "sources": [
         {
-          "name": "Reuters via WHTC",
-          "url": "https://whtc.com/2026/12/22/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "China reports its first MERS cases in a decade, with no known source",
-      "summary": "The World Health Organization reported three confirmed cases of the MERS coronavirus in Urumqi, Xinjiang, including one death on December 2. None of the patients had traveled or had known contact with camels, the usual source. Of 367 contacts traced, 281 had finished monitoring by December 16 with no further cases found.",
-      "why": "MERS has killed about 37% of confirmed patients, but it has never spread steadily between people, and the WHO advises no travel limits.",
-      "category": "Health",
-      "region": "Asia-Pacific",
+      "title": "Peru landslide toll climbs to 61, with 60 still missing",
+      "summary": "The number killed when a landslide swept buses and cars off the Interoceanic Highway late Monday has risen to 61, up from 23 reported a day earlier. Another 60 people are missing and 60 were injured. Many of the passengers were traveling home for Christmas. About 115 military rescuers are searching, and about 2 km of the road remains blocked.",
+      "why": "It is one of the deadliest disasters so far in an El Nino season that is still under way.",
+      "category": "Climate",
+      "region": "Americas",
       "sources": [
         {
-          "name": "WHO",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
-        },
-        {
-          "name": "London School of Hygiene & Tropical Medicine",
-          "url": "https://www.lshtm.ac.uk/newsevents/news/2026/qa-what-mers-cov-outbreak-happening-china"
+          "name": "Euronews via Yahoo",
+          "url": "https://yahoo.com/news/world/articles/peru-rescuers-search-60-missing-101354121.html"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "Landslide buries buses on a Peruvian highway, killing at least 23",
-      "summary": "The slide hit a remote stretch of the Interoceanic Highway in San Gaban, killing at least 23 people, including five children, and injuring at least 100. President Keiko Fujimori canceled a summit with Bolivia's president to focus on the response. A landslide in the Huancavelica region killed 25 people last week.",
-      "why": "El Nino rains are battering Peru and Ecuador, and Peru has also declared a health emergency over a dengue surge.",
-      "category": "Climate",
-      "region": "Americas",
+      "title": "Poland tells people to keep cash and fuel on hand after a wave of cyberattacks",
+      "summary": "The warning follows a hack last week on the energy company Orlen that closed gas stations in Slovakia and Lithuania and left some in Poland taking only cash. Poland logged about 900 cyber incidents a day in December, and its digital minister said attackers are using AI to find weak points. Officials call Kremlin-linked groups a major threat but have not formally blamed anyone for the recent attacks.",
+      "why": "It shows cyberattacks disrupting daily life in a NATO country, not just company networks.",
+      "category": "Tech & AI",
+      "region": "Europe",
       "sources": [
         {
-          "name": "AP via WRAL",
-          "url": "https://www.wral.com/news/ap/3c312-landslide-kills-at-least-23-in-peru-as-el-ni-o-brings-heavy-rains/"
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040"
         },
         {
-          "name": "AP via Arab News",
-          "url": "https://www.arabnews.com/world/landslide-kills-at-least-23-in-peru-as-el-ni%C3%B1o-brings-heavy-rains-3017442"
+          "name": "UNN, citing Bloomberg",
+          "url": "https://unn.ua/en/news/poland-advises-preparing-for-possible-cyberattacks-at-christmas-and-new-year"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Clint Eastwood dies at 96",
-      "summary": "The actor and director died Tuesday of natural causes at his ranch in Carmel, California, a family spokesperson said. Eastwood became a star in 1960s westerns and as Dirty Harry, then won best picture and best director Oscars for both Unforgiven and Million Dollar Baby.",
-      "why": "Few people have shaped American film as both star and director over seven decades.",
-      "category": "Culture",
-      "region": "US",
+      "title": "Kenya declares its Ebola outbreak over",
+      "summary": "Kenya's health ministry said Wednesday that 42 days had passed without a new case. The country's first-ever outbreak began on October 6 with a traveler returning from Congo and led to nine cases, including two deaths. Extra surveillance will continue for 90 days. In Congo itself, the outbreak has grown to 13,759 confirmed cases and 6,917 deaths.",
+      "why": "It shows the virus can be contained when it crosses a border, even as the source outbreak keeps growing.",
+      "category": "Health",
+      "region": "Africa",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96"
+          "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "Congo's Ebola outbreak is still growing",
-      "summary": "The WHO counted 13,566 confirmed cases and 6,800 deaths as of December 18, up from 10,060 cases in late October. The outbreak was declared in May, and the WHO is asking for a truce of at least six months so health workers can reach patients."
+      "title": "China's carbon emissions are set to fall for the first time in a decade",
+      "summary": "The Global Carbon Project forecasts a 0.9% drop this year, and experts most often name 2028 as the likely peak. In the first half of 2026, coal made less than half of China's electricity for the first time."
     },
     {
-      "title": "The Nile dispute is now about money as well as water",
-      "summary": "Ethiopia demanded more than $22.5 billion from Egypt on December 22, saying Cairo blocked financing for its water projects. Egypt called for compensation from Ethiopia in January over the Grand Ethiopian Renaissance Dam."
+      "title": "The US housing market is stalling",
+      "summary": "New home sales in November were down nearly 26% from a year earlier, the slowest pace in more than four years. Mortgage rates have risen 1.15 percentage points since the Iran war began in February."
     },
     {
-      "title": "Nvidia is under pressure from several sides",
-      "summary": "S&P cut the chipmaker's credit rating to AA- from AA on Tuesday with a negative outlook, citing governance concerns and possible export control violations. The stock fell 4.6% that day, with the new chip bill still on Trump's desk."
+      "title": "Nepal is still counting the cost of its August flood",
+      "summary": "The death toll now stands at 4,568 after hundreds of missing people were legally declared dead. A glacial collapse near the Chinese border set off the flood on August 26, and rebuilding is expected to cost about $5 billion."
     }
   ],
   "glossary": [
     {
-      "term": "Rare earths",
-      "meaning": "A group of 17 metals used in magnets, motors, electronics and weapons, with refining dominated by China."
+      "term": "Busan Agreement",
+      "meaning": "The 2025 US-China deal that rolled back tariffs and delayed Chinese limits on rare earth exports, now extended to July 10, 2027."
     },
     {
-      "term": "FRN",
-      "meaning": "The Congolese rebel alliance formed in October under former president Joseph Kabila, with the M23 militia as its core force."
+      "term": "Core PCE",
+      "meaning": "The Federal Reserve's preferred inflation measure, which leaves out food and energy prices."
     },
     {
-      "term": "Safety case",
-      "meaning": "A written argument, with evidence, that an activity is safe enough to go ahead."
+      "term": "Blackwell",
+      "meaning": "Nvidia's line of advanced AI chips, which Trump says should stay off limits to China."
     },
     {
-      "term": "MERS",
-      "meaning": "Middle East respiratory syndrome, a coronavirus illness first identified in people in 2012 and usually linked to camels."
+      "term": "Houthis",
+      "meaning": "The Iran-aligned movement that controls Sanaa and much of northwestern Yemen."
     }
   ]
 }
