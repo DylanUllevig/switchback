@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T05:41:29-06:00",
+  "lede": "The US bombed the Port of Havana, Sudan declared Ethiopia an \"aggressor state\" before an emergency UN meeting, and Bangladesh turned Sheikh Hasina back at the border.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "US bombs Havana port in strike on Cuba's drone program",
+      "summary": "US F-35 jets hit four warehouses at the Port of Havana around 2 a.m. Eastern on Monday, dropping 32 guided bombs, according to US officials and President Trump. The US says the site stored attack drones. Cuban President Miguel Díaz-Canel said one person was injured, called the attack \"completely unjustified\" and denied having weapons meant to attack the US. Officials told CBS no further strikes are planned, but Trump threatened a much larger one if Cuba retaliates.",
+      "why": "It may be the first direct US attack on Cuban soil since the Bay of Pigs in 1961, and it was done without a vote in Congress and while the Iran war continues.",
+      "category": "Conflict",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+        },
+        {
+          "name": "Military Times (Reuters)",
+          "url": "https://www.militarytimes.com/pentagon/2026/12/28/trump-says-us-hit-military-targets-in-cuba/"
+        },
+        {
+          "name": "Horseed Media",
+          "url": "https://horseedmedia.net/en/us-strike-cuba-havana-port/429508/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Sudan declares Ethiopia an \"aggressor state\" ahead of UN meeting",
+      "summary": "Sudan's Security and Defence Council made the declaration Sunday and recalled its ambassador from Addis Ababa. It says a December 25 attack by the paramilitary Rapid Support Forces (RSF) near the border town of Gallabat was launched from Ethiopia. Ethiopia denies that and accuses Sudan's army of arming insurgents against it. The UN Security Council was due to take up the crisis Monday afternoon.",
+      "why": "It moves two of Africa's largest countries closer to open war, on top of a Sudanese civil war that has already caused mass hunger and displacement.",
+      "category": "Conflict",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "Sudan Tribune",
+          "url": "https://sudantribune.com/article/322797"
+        },
+        {
+          "name": "Security Council Report",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/briefing-on-tensions-along-the-sudan-ethiopia-border.php"
+        },
+        {
+          "name": "Horseed Media",
+          "url": "https://horseedmedia.net/en/sudan-ethiopia-aggressor-state-ambassador/429448/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Russian strikes kill at least 10 more in Ukraine as Kyiv fires its own missiles back",
+      "summary": "Local officials said Monday that Russian attacks over the past day killed at least 10 people and injured 66, and cut power in seven regions. Russia launched 197 drones overnight, 155 of them jet-powered, and Ukraine said it stopped 165. On Sunday, President Zelensky said Ukraine had hit a missile electronics plant in Russia's Bryansk region using only Ukrainian-made missiles for the first time. The regional governor confirmed a missile attack on the town but did not mention the plant.",
+      "why": "Homegrown missiles would make Ukraine less dependent on scarce Western ones, and the next holiday truce is due to start Wednesday.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/"
+        },
+        {
+          "name": "Reuters via GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013865/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says/story/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Trump won't sign the AI chip bill, but it is set to become law anyway",
+      "summary": "President Trump said he will not sign the Export Controls Modernization Act, calling it \"hostile and insulting\" to China, but he will not block it either. Without a signature or a veto, it is expected to become law automatically in early January. It requires some chips to carry a security mechanism that helps show whether they were diverted, and raises some fines from $300,000 to $1.2 million. AI-related shares fell in Asia on Monday, with South Korea's Kospi index down 2.1%.",
+      "why": "China has promised to retaliate, so the test now is whether Trump's refusal to sign is enough to protect the trade truce between the two countries.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+        },
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Bangladesh turns Sheikh Hasina back at the border as clashes kill seven",
+      "summary": "The ousted prime minister reached the line at the Petrapole-Benapole crossing from India on Monday but was not let in. At least seven people were killed and more than 60 injured in clashes involving her supporters and police, Reuters reported. Hasina said she would try again next month, though her son said that is unlikely until the government changes. Bangladesh says she can return only through extradition.",
+      "why": "Hasina faces a death sentence at home, and the standoff is straining ties between Bangladesh and India as well as stability inside Bangladesh.",
+      "category": "Politics",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Reuters via Internazionale",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/hundreds-rally-near-india-border-for-hasina-s-planned-return-to-bangladesh"
+        },
+        {
+          "name": "The Hans India",
+          "url": "https://www.thehansindia.com/news/international/sheikh-hasina-denied-entry-to-bangladesh-at-petrapole-border-says-she-will-try-again-next-month-1156822"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "At least 18 killed in Yemen market strike, with each side blaming the other",
+      "summary": "A strike hit a market in Taiz province. Houthi-run television said it was a Saudi air raid that killed 18 people and wounded 21, including children. Yemen's government said it was a Houthi missile. Saudi Arabia had not commented, and neither account has been independently verified. The Saudi-led coalition also said a Houthi attack hit an electrical transformer in Jeddah on Sunday.",
+      "why": "The UN chief says one million people are trapped in the besieged city of Taiz, and attacks on Saudi cities are pulling the kingdom deeper into the war.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/"
+        },
+        {
+          "name": "AFP via Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/houthis-say-18-killed-in-taiz-strike-yemen-govt-denies-blame"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Student-backed professor wins Serbia's presidency in a landslide",
+      "summary": "Radomir Saicic, a chemistry professor backed by the student movement, won about 84.75% of the vote with 98.5% of polling stations counted. Interior Minister Ivica Dacic was second with 8.5%. Turnout was only about 33%, compared with nearly 70% in October's parliamentary election, and the former ruling party did not field or endorse a candidate.",
+      "why": "The student movement now holds both parliament and the presidency, ending the Aleksandar Vucic era, though low turnout gives his opponents a talking point.",
+      "category": "Politics",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "OpenAI claims full proof of a famous unsolved math problem",
+      "summary": "OpenAI published eight papers totaling 2,478 pages that it says prove the full Birch and Swinnerton-Dyer conjecture, a decades-old question about the equations called elliptic curves. An earlier version, released December 19, proved a narrower part, and an MIT mathematician reported that its computer-checked proof passed his tests. The new, broader claim has not been independently confirmed, and the papers have not been peer reviewed.",
+      "why": "The narrower part is one of seven problems that carry a $1 million prize, and a confirmed proof would be strong evidence that AI can do original research at the highest level.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "CASRAI",
+          "url": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026"
+        },
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Holiday crowd crushes kill dozens in Nigeria and Cameroon",
+      "summary": "Three crushes in Nigeria on Friday and Saturday killed at least 51 people in total: 19 as crowds gathered for food and other aid in the south, 20 at a Christmas gathering in Bauchi State and 12 at a homecoming event in Ebonyi State. In Cameroon, at least 21 people died Saturday outside a stadium in Yaounde before a concert by French rapper Tiakola. Both governments have ordered investigations.",
+      "why": "Amnesty International linked the Nigerian deaths to the country's economic crisis, a central issue with elections due next month.",
+      "category": "World",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "Al Jazeera (Nigeria)",
+          "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12"
+        },
+        {
+          "name": "Al Jazeera (Cameroon)",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Beirut explosions spark fear of new Israeli strikes",
+      "summary": "Three blasts destroyed buildings in Beirut's southern suburbs, a Hezbollah stronghold, at about 1:20 a.m. Monday. Two Lebanese security sources told Reuters that Israel was responsible, but Israel's military denied it, and a Hezbollah lawmaker blamed a chemical fire at a shoe factory and said no one was hurt. On Sunday, Israel did strike eastern Lebanon's Bekaa Valley, destroying a building in Nabi Chit and wounding several civil defence workers.",
+      "why": "The strikes came a day after Israel killed Hezbollah's military chief, and Hezbollah is warning of \"dangerous consequences.\"",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/blasts-rock-hezbollahs-beirut-stronghold-caused-by-fire-at-factory-not-idf-strikes"
+        },
+        {
+          "name": "Al Jazeera (Bekaa)",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "China is writing its first comprehensive AI law",
+      "summary": "A draft went to China's top legislature for a first reading on Monday, covering AI development, governance and international cooperation. It would sort AI systems into tiers with legal liability for safety failures. China now has only separate rules for specific uses, and no effective date has been given."
+    },
+    {
+      "title": "National park rules shift again on January 1",
+      "summary": "US residents get five fee-free days in 2027: February 15, June 14, August 25, October 27 and November 11. Visitors from abroad on commercial road tours will pay a $100 surcharge per person at 11 major parks, including Yellowstone, Yosemite and Zion, and an annual pass will no longer cover it."
+    },
+    {
+      "title": "Social Security's full retirement age reaches 67",
+      "summary": "The decades-long phase-in finishes in January, so 67 is now the standard age for everyone born in 1960 or later. Benefits also rise 3.6% for 2027, about $75 a month on average, and the income subject to the payroll tax rises to $192,300."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Aggressor state",
+      "meaning": "A label a government uses to formally accuse another country of attacking it, often to justify self-defense and seek UN action, though it is not itself a declaration of war."
+    },
+    {
+      "term": "AUMF",
+      "meaning": "Authorization for Use of Military Force, a vote by Congress permitting military action without a formal declaration of war; Republican Senator Mike Lee is asking why none was sought for Cuba."
+    },
+    {
+      "term": "Millennium Prize Problems",
+      "meaning": "Seven famous math problems named in 2000 by the Clay Mathematics Institute, each with a $1 million prize."
+    },
+    {
+      "term": "FP-7",
+      "meaning": "A Ukrainian-made ballistic missile from the company Fire Point, used in recent strikes inside Russia."
+    }
+  ]
+}
