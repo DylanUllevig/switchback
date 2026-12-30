@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-30",
+  "generated": "2026-12-30T05:41:52-06:00",
+  "lede": "Trump claimed progress in talks with Cuba as allies declined to back his strike, Russia battered Ukraine's power grid hours before a New Year truce, and the Houthis threatened Saudi Arabia's Red Sea ports.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Trump claims progress in Cuba talks as allies refuse to back the strike",
+      "summary": "President Trump said Tuesday that Secretary of State Marco Rubio was having \"extremely good talks\" with people in Havana, and that his goal was to drive communism out of the hemisphere. Cuban President Miguel Díaz-Canel said Cuba had not sought talks and has no offensive weapons aimed at the US. At an emergency UN Security Council meeting, Britain and France declined to support Monday's bombing of Havana's port, and UN chief António Guterres called it a violation of international law. Cuban officials say one person was injured.",
+      "why": "Trump has not ruled out more strikes, and US officials told Reuters that intelligence does not show Cuba is able to attack the US.",
+      "category": "Conflict",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "Reuters via West Hawaii Today",
+          "url": "https://www.westhawaiitoday.com/2026/12/30/top-news/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism/"
+        },
+        {
+          "name": "AFP via Express Tribune",
+          "url": "https://tribune.com.pk/story/2648096/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Russia hits Ukraine's power grid hours before the New Year truce",
+      "summary": "President Zelensky said Russia fired about 55 missiles and 350 drones overnight into Wednesday, aimed at power, heating and water systems. At least one person was killed near Kyiv, and more than 420,000 families were without electricity. A blackout in Kryvyi Rih trapped 223 miners underground; the city's defense chief later said all had been brought up. A 48-hour truce was due to start late Wednesday, and 700 prisoners from each side were due to be exchanged.",
+      "why": "The holiday truces and prisoner swaps are among the few things the two sides have agreed on, but attacks have surged in the gaps between them.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94225"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+        },
+        {
+          "name": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/"
+        },
+        {
+          "name": "JBizNews",
+          "url": "https://jbiznews.com/kryvyi-rih-miners-rescued-russian-strikes-blackout/"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Houthis threaten all Saudi ports on the Red Sea",
+      "summary": "Yemen's Houthis called for the immediate evacuation of seven Saudi Red Sea ports, including Jeddah and Yanbu, and warned that ships that do not comply could be targeted. They also claimed attacks on energy sites in Najran and Jazan, an Aramco pumping station near Yanbu and Abha airport, which Saudi Arabia did not immediately confirm. A UK monitor said an unidentified projectile hit a tanker at the Jazan refinery; the crew was safe. The Saudi-led coalition said it bombed missile and drone workshops in Yemen.",
+      "why": "The Red Sea ports let Saudi Arabia ship oil without using the Strait of Hormuz, so a real threat there would squeeze both routes at once.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Iran warns South Korea over naval mission as more tankers burn",
+      "summary": "South Korea's parliament voted 215 to 14 to extend its anti-piracy naval unit through 2027 and widen its area to waters south of Oman, adding mine-clearing equipment. Iran said the move breaks international law and that Seoul would be held responsible for the consequences. Iran's Revolutionary Guard also said two tankers it accused of smuggling oil had exploded and caught fire in the Strait of Hormuz. Brent crude still fell to about $88 a barrel after an industry report showed US stockpiles rising.",
+      "why": "South Korea gets 60 to 70 percent of its crude oil through the strait, and the vote draws another US ally closer to the war.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera (with Reuters)",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz"
+        },
+        {
+          "name": "Al Jazeera live",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Ethiopia says Sudan's army is trying to drag it into the civil war",
+      "summary": "Ethiopia's foreign minister, Gedion Timothewos, accused Sudan's army on Tuesday of shelling Ethiopian border towns and carrying out drone strikes along the frontier. Sudan says paramilitary fighters attacked its positions from Ethiopian soil, and on Sunday it declared Ethiopia an \"aggressor state\" and closed a key crossing. AP could not verify either side's claims. The UN says the fighting threatens more than 55,000 refugees and 150,000 displaced people in Sudan's Gedaref state.",
+      "why": "Each government now openly accuses the other of attacks, which raises the risk of a direct war between two of Africa's largest countries.",
+      "category": "Conflict",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "AP via WSLS",
+          "url": "https://www.wsls.com/news/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "North Korea stole a record $7 billion in crypto this year, Seoul says",
+      "summary": "South Korea's spy agency said North Korean hackers took 9.3 trillion won, about $7 billion, in cryptocurrency from overseas firms in 2026. Most of it came from an October theft of about $6.3 billion from the exchange Binance, which the FBI blamed on North Korea. An early investigation found the hacker got in through an engineer's compromised laptop. North Korea denies the allegations.",
+      "why": "The largest crypto heist before this was $1.5 billion, and Seoul says North Korea uses hacking to get around sanctions and raise foreign currency.",
+      "category": "Tech & AI",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Al Jazeera via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/north-korea-stole-record-7bn-045925104.html"
+        },
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/29/north-korea-crypto-theft/"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Oracle is reportedly borrowing nearly $16 billion to buy OpenAI's chips",
+      "summary": "Broadcom has agreed to lend Oracle up to $15.7 billion to buy the custom Jalapeño chips that OpenAI designed with Broadcom, The Information reported Tuesday. Oracle could own the chips and lease them back to OpenAI. Reuters could not verify the report. It follows a Financial Times report that OpenAI burned $13.5 billion in cash last quarter and missed internal targets, though it still plans to go public in the first half of 2027.",
+      "why": "The AI build-out increasingly runs on loans between a few linked companies, so trouble at one could spread to the others.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo"
+        },
+        {
+          "name": "24/7 Wall St. via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-fall-4-openai-141209273.html"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Climate change played a role in 19 of 24 extreme weather events studied",
+      "summary": "The research group World Weather Attribution looked closely at 24 of 2026's floods, storms, heat waves and other disasters, and found climate change made 19 of them more severe or more likely. Two were inconclusive and three showed no evidence of a change. In Europe, 44% of 854 cities analyzed broke their all-time heat stress records this summer. The EU's Copernicus service says 2026 is on course to be the warmest or second-warmest year on record.",
+      "why": "November was the first month ever to average more than 2°C above pre-industrial levels, and the UN says passing 1.5°C over the long term can no longer be avoided.",
+      "category": "Climate",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "More than 5,700 people died trying to reach Spain this year",
+      "summary": "The Spanish migration group Caminando Fronteras documented 5,735 deaths through December 15, nearly 3,900 of them on the Atlantic route to the Canary Islands. About 2,700 had set out from The Gambia, up from 160 in 2025. Spain counted 29,081 arrivals by the Atlantic route from January to November, compared with 16,807 in the same period last year.",
+      "why": "Tighter controls on shorter crossings are pushing people onto a longer and deadlier route, just as Spain prepares for a new government that wants stricter migration policy.",
+      "category": "World",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Al Jazeera (with AFP)",
+          "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "US widens Tesla door handle probe to nearly 3.7 million vehicles",
+      "summary": "The US auto safety regulator expanded its investigation Monday from 174,000 Model Y cars to the Model S, 3, X, Y and Cybertruck. It is concerned that the electronic handles can fail when the 12-volt battery loses power, trapping people inside. Of 34 complaints, 29 involved someone reportedly trapped, and one an injury. Tesla said it will add warning labels and a software update that lowers the windows after a crash.",
+      "why": "It now covers almost every Tesla in the country, and China has already recalled 2.9 million Teslas in a similar action.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "Spain's right is two weeks from taking power",
+      "summary": "Conservative leader Alberto Núñez Feijóo faces a vote to become prime minister on January 13, with an expected 186 votes when he needs 176. He depends on the far-right party Vox, which has not decided whether to join the cabinet; if it does, it would be the first far-right party in Spain's national government since the return to democracy in the 1970s."
+    },
+    {
+      "title": "Europe's teen social media bans start to take effect",
+      "summary": "Greece bars children under 15 from platforms such as Instagram and TikTok starting January 1, and adults there may be asked to prove their age too. Britain plans to begin its under-16 ban in May 2027, while France's under-15 version was struck down by its Constitutional Council in August."
+    },
+    {
+      "title": "China now controls exports of advanced robots",
+      "summary": "Since December 29, companies need a license to export four-legged and other legged robots from China that pass certain weight, speed or range limits. Most two-legged robots are exempt, but the software and know-how behind all legged robots are covered."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Investiture vote",
+      "meaning": "The vote in Spain's parliament that makes a candidate prime minister, needing 176 of 350 votes in the first round or simply more yes than no votes in a second round 48 hours later."
+    },
+    {
+      "term": "World Weather Attribution",
+      "meaning": "A group of scientists that studies how much climate change affected the strength or likelihood of specific weather disasters."
+    },
+    {
+      "term": "Jalapeño",
+      "meaning": "OpenAI's first custom chip, designed with Broadcom and unveiled in June 2026, built to run AI models rather than train them."
+    }
+  ]
+}
