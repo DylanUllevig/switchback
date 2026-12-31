@@ -1,219 +1,227 @@
 {
-  "date": "2026-12-30",
-  "generated": "2026-12-30T05:41:52-06:00",
-  "lede": "Trump claimed progress in talks with Cuba as allies declined to back his strike, Russia battered Ukraine's power grid hours before a New Year truce, and the Houthis threatened Saudi Arabia's Red Sea ports.",
+  "date": "2026-12-31",
+  "generated": "2026-12-31T05:41:21-06:00",
+  "lede": "The year ends with Trump weighing new strikes on Iran as tankers hit mines near Hormuz, a New Year truce starting in Ukraine, and a US ban on top AI chip sales to China about to become law.",
   "items": [
     {
       "rank": 1,
-      "title": "Trump claims progress in Cuba talks as allies refuse to back the strike",
-      "summary": "President Trump said Tuesday that Secretary of State Marco Rubio was having \"extremely good talks\" with people in Havana, and that his goal was to drive communism out of the hemisphere. Cuban President Miguel Díaz-Canel said Cuba had not sought talks and has no offensive weapons aimed at the US. At an emergency UN Security Council meeting, Britain and France declined to support Monday's bombing of Havana's port, and UN chief António Guterres called it a violation of international law. Cuban officials say one person was injured.",
-      "why": "Trump has not ruled out more strikes, and US officials told Reuters that intelligence does not show Cuba is able to attack the US.",
+      "title": "Trump weighs new strikes on Iran as more tankers hit mines",
+      "summary": "President Trump was due to meet his national security team at Mar-a-Lago on Wednesday to weigh resuming major combat operations against Iran in the coming days, Axios reported. One US official said he had not decided, and the New York Times said he has considered and backed away from strikes several times this year. Iran's military said seven oil tankers hit naval mines overnight near the Strait of Hormuz, making 13 in two days. Brent crude jumped more than 5% on Thursday to about $89 a barrel.",
+      "why": "Renewed US strikes could bring heavier Iranian attacks on shipping in a strait that carried about a fifth of the world's oil before the war.",
       "category": "Conflict",
-      "region": "Americas",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "Reuters via West Hawaii Today",
-          "url": "https://www.westhawaiitoday.com/2026/12/30/top-news/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism/"
-        },
-        {
-          "name": "AFP via Express Tribune",
-          "url": "https://tribune.com.pk/story/2648096/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/oil-prices-jump-4-5-074719471.html"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Russia hits Ukraine's power grid hours before the New Year truce",
-      "summary": "President Zelensky said Russia fired about 55 missiles and 350 drones overnight into Wednesday, aimed at power, heating and water systems. At least one person was killed near Kyiv, and more than 420,000 families were without electricity. A blackout in Kryvyi Rih trapped 223 miners underground; the city's defense chief later said all had been brought up. A 48-hour truce was due to start late Wednesday, and 700 prisoners from each side were due to be exchanged.",
-      "why": "The holiday truces and prisoner swaps are among the few things the two sides have agreed on, but attacks have surged in the gaps between them.",
+      "title": "Ukraine's New Year truce begins as the two sides swap 1,400 prisoners",
+      "summary": "A 48-hour ceasefire began at midnight Moscow time on Thursday. Russia accused Ukraine of 420 violations but said firing along the front had eased overall; Ukraine had not immediately responded. Each side handed over 350 prisoners on Wednesday and 350 more on Thursday. Just before the truce, a Ukrainian drone attack killed 19 people in Lgov, in Russia's Kursk region, according to the regional governor.",
+      "why": "The Kremlin says new US-brokered peace talks could start in January, though neither side has moved on the main dispute over the Donbas region.",
       "category": "Conflict",
       "region": "Europe",
       "sources": [
         {
-          "name": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/94225"
+          "name": "Reuters via Yahoo News",
+          "url": "https://ca.news.yahoo.com/russia-accuses-ukraine-violating-truce-103438210.html"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+          "name": "AP via Yahoo News",
+          "url": "https://ca.news.yahoo.com/russia-ukraine-enter-2-day-100307331.html"
         },
         {
-          "name": "AP via ClickOnDetroit",
-          "url": "https://www.clickondetroit.com/news/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/"
-        },
-        {
-          "name": "JBizNews",
-          "url": "https://jbiznews.com/kryvyi-rih-miners-rescued-russian-strikes-blackout/"
+          "name": "Al Jazeera (with Reuters)",
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Houthis threaten all Saudi ports on the Red Sea",
-      "summary": "Yemen's Houthis called for the immediate evacuation of seven Saudi Red Sea ports, including Jeddah and Yanbu, and warned that ships that do not comply could be targeted. They also claimed attacks on energy sites in Najran and Jazan, an Aramco pumping station near Yanbu and Abha airport, which Saudi Arabia did not immediately confirm. A UK monitor said an unidentified projectile hit a tanker at the Jazan refinery; the crew was safe. The Saudi-led coalition said it bombed missile and drone workshops in Yemen.",
-      "why": "The Red Sea ports let Saudi Arabia ship oil without using the Strait of Hormuz, so a real threat there would squeeze both routes at once.",
-      "category": "Conflict",
-      "region": "Middle East",
+      "title": "US ban on top AI chip sales to China is about to become law",
+      "summary": "The Export Controls Modernization Act becomes law at the start of January without Trump's signature; reports differ on whether the date is January 1 or 2. It stops licenses for the most advanced AI chips to China and several other countries, while older chips such as Nvidia's H200 can still be sold. Chinese government advisers told Bloomberg that Beijing will probably answer with small steps first and hold back harsher ones.",
+      "why": "China's official line is still \"resolute countermeasures,\" and it controls much of the world's supply of rare earths.",
+      "category": "Tech & AI",
+      "region": "Global",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/bill-barring-advanced-ai-chip-214000690.html"
         },
         {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
+          "name": "The Next Web (citing Bloomberg)",
+          "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan"
+        },
+        {
+          "name": "The Storm Media",
+          "url": "https://world.storm.mg/articles/1196227"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "Iran warns South Korea over naval mission as more tankers burn",
-      "summary": "South Korea's parliament voted 215 to 14 to extend its anti-piracy naval unit through 2027 and widen its area to waters south of Oman, adding mine-clearing equipment. Iran said the move breaks international law and that Seoul would be held responsible for the consequences. Iran's Revolutionary Guard also said two tankers it accused of smuggling oil had exploded and caught fire in the Strait of Hormuz. Brent crude still fell to about $88 a barrel after an industry report showed US stockpiles rising.",
-      "why": "South Korea gets 60 to 70 percent of its crude oil through the strait, and the vote draws another US ally closer to the war.",
+      "title": "Ethiopia says Sudanese shelling killed scores of civilians",
+      "summary": "Ethiopia's foreign ministry said late Wednesday that Sudan's army killed \"scores of civilians\" in shelling and drone strikes on the Metema border district on Sunday. Sudan called the claim baseless and asked the UN for a fact-finding mission and a demilitarized buffer zone. Across the border in Gadarif, a drone strike on a hotel killed Al Jazeera cameraman Eltayib Hassan; no one has been confirmed as responsible.",
+      "why": "Ethiopia now also accuses Eritrea of sending troops into Sudan, which would pull a third country into the conflict.",
       "category": "Conflict",
-      "region": "Middle East",
+      "region": "Africa",
       "sources": [
         {
-          "name": "Al Jazeera (with Reuters)",
-          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz"
+          "name": "Reuters via Arab News",
+          "url": "https://www.arabnews.com/middle-east/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town-3018393"
         },
         {
-          "name": "Al Jazeera live",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+          "name": "Reuters via Cyprus Mail",
+          "url": "https://cyprus-mail.com/2026/12/31/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town"
         },
         {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Ethiopia says Sudan's army is trying to drag it into the civil war",
-      "summary": "Ethiopia's foreign minister, Gedion Timothewos, accused Sudan's army on Tuesday of shelling Ethiopian border towns and carrying out drone strikes along the frontier. Sudan says paramilitary fighters attacked its positions from Ethiopian soil, and on Sunday it declared Ethiopia an \"aggressor state\" and closed a key crossing. AP could not verify either side's claims. The UN says the fighting threatens more than 55,000 refugees and 150,000 displaced people in Sudan's Gedaref state.",
-      "why": "Each government now openly accuses the other of attacks, which raises the risk of a direct war between two of Africa's largest countries.",
-      "category": "Conflict",
-      "region": "Africa",
+      "title": "Cuba denies it is negotiating with the US",
+      "summary": "Deputy Foreign Minister Carlos Fernández de Cossío said Wednesday that there is \"no negotiation or structured dialogue\" with Washington, only ordinary communication. Trump had said a day earlier that Secretary of State Marco Rubio was having \"extremely good talks\" with Cuban officials. A UN committee asked Cuba to take urgent steps to locate opposition leader Manuel Cuesta Morúa, who was taken from his home hours after Monday's US strike on Havana's port.",
+      "why": "The two governments disagree on whether talks even exist, and rights groups report growing repression on the island since the strike.",
+      "category": "Politics",
+      "region": "Americas",
       "sources": [
         {
-          "name": "AP via WSLS",
-          "url": "https://www.wsls.com/news/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting/"
+          "name": "ANI via Business Standard",
+          "url": "https://www.business-standard.com/world-news/cuba-denies-talks-with-us-contradicts-trump-s-claims-of-ongoing-dialogue-126123100068_1.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "North Korea stole a record $7 billion in crypto this year, Seoul says",
-      "summary": "South Korea's spy agency said North Korean hackers took 9.3 trillion won, about $7 billion, in cryptocurrency from overseas firms in 2026. Most of it came from an October theft of about $6.3 billion from the exchange Binance, which the FBI blamed on North Korea. An early investigation found the hacker got in through an engineer's compromised laptop. North Korea denies the allegations.",
-      "why": "The largest crypto heist before this was $1.5 billion, and Seoul says North Korea uses hacking to get around sanctions and raise foreign currency.",
+      "title": "Hacker copies code for two of Google's Gemini AI models",
+      "summary": "Google said an attacker used a compromised employee credential to enter a cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. It found no sign that customer or training data was accessed. Google has not said whether the model weights, the part needed to run a copy, were also taken.",
+      "why": "Google's own safety report says Carbon could help people develop a biological weapon or launch major cyberattacks if its outside safety filters were removed.",
       "category": "Tech & AI",
-      "region": "Asia-Pacific",
+      "region": "Global",
       "sources": [
         {
-          "name": "Al Jazeera via Yahoo News",
-          "url": "https://www.yahoo.com/news/world/articles/north-korea-stole-record-7bn-045925104.html"
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
         },
         {
-          "name": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/29/north-korea-crypto-theft/"
+          "name": "ABC News (Australia)",
+          "url": "https://abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "Oracle is reportedly borrowing nearly $16 billion to buy OpenAI's chips",
-      "summary": "Broadcom has agreed to lend Oracle up to $15.7 billion to buy the custom Jalapeño chips that OpenAI designed with Broadcom, The Information reported Tuesday. Oracle could own the chips and lease them back to OpenAI. Reuters could not verify the report. It follows a Financial Times report that OpenAI burned $13.5 billion in cash last quarter and missed internal targets, though it still plans to go public in the first half of 2027.",
-      "why": "The AI build-out increasingly runs on loans between a few linked companies, so trouble at one could spread to the others.",
-      "category": "Tech & AI",
-      "region": "US",
+      "title": "Xi's New Year speech calls for reunification after Trump's Taiwan remark",
+      "summary": "In his New Year message, Chinese President Xi Jinping said he hoped more people in Taiwan would support \"the great cause of our motherland's reunification.\" The speech came days after Trump, arguing against the chip law, wrote that most chips are made in \"China (Taiwan!)\" and told lawmakers that Taiwan is part of China. Taiwan's government rejected that, and Beijing called hopes of independence with outside help \"wishful thinking.\"",
+      "why": "The US has long avoided taking a position on who owns Taiwan, so a change in wording from the president matters to everyone in the region.",
+      "category": "Politics",
+      "region": "Asia-Pacific",
       "sources": [
         {
-          "name": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061"
+          "name": "Dot Dot News (full text)",
+          "url": "https://english.dotdotnews.com/a/202612/31/AP6b363b22e4b0769bc1d21971.html"
         },
         {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo"
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
         },
         {
-          "name": "24/7 Wall St. via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-fall-4-openai-141209273.html"
+          "name": "Newsweek via AOL",
+          "url": "https://www.aol.co.uk/articles/china-uses-trump-taiwan-issue-123024000.html"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "Climate change played a role in 19 of 24 extreme weather events studied",
-      "summary": "The research group World Weather Attribution looked closely at 24 of 2026's floods, storms, heat waves and other disasters, and found climate change made 19 of them more severe or more likely. Two were inconclusive and three showed no evidence of a change. In Europe, 44% of 854 cities analyzed broke their all-time heat stress records this summer. The EU's Copernicus service says 2026 is on course to be the warmest or second-warmest year on record.",
-      "why": "November was the first month ever to average more than 2°C above pre-industrial levels, and the UN says passing 1.5°C over the long term can no longer be avoided.",
-      "category": "Climate",
-      "region": "Global",
+      "title": "Ebola cases in Congo pass 14,000",
+      "summary": "Congolese health authorities have confirmed more than 14,000 cases and 7,184 deaths since the outbreak began in April, the UN said Wednesday. The latest daily report listed 55 new cases, all in Ituri and North Kivu provinces, and 43 deaths, 28 of them outside treatment centers. Four other provinces have gone 42 days without a case, the threshold for being declared Ebola-free.",
+      "why": "The outbreak is shrinking geographically but still spreading in two conflict zones, where fighting and mistrust keep health teams away.",
+      "category": "Health",
+      "region": "Africa",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169090"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "More than 5,700 people died trying to reach Spain this year",
-      "summary": "The Spanish migration group Caminando Fronteras documented 5,735 deaths through December 15, nearly 3,900 of them on the Atlantic route to the Canary Islands. About 2,700 had set out from The Gambia, up from 160 in 2025. Spain counted 29,081 arrivals by the Atlantic route from January to November, compared with 16,807 in the same period last year.",
-      "why": "Tighter controls on shorter crossings are pushing people onto a longer and deadlier route, just as Spain prepares for a new government that wants stricter migration policy.",
-      "category": "World",
-      "region": "Europe",
+      "title": "Israel strikes northern Lebanon for the first time since June truce",
+      "summary": "An Israeli drone fired three missiles at a Syrian-registered bus in Tripoli, Lebanon's second-largest city, on Wednesday. They missed, and no one was hurt. Israel said the bus carried weapons for Hezbollah, which denied it; the Lebanese army said a first inspection found none.",
+      "why": "It extends an escalation that began when Israel killed Hezbollah's top commander last week, and puts more strain on the US-brokered ceasefire.",
+      "category": "Conflict",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "Al Jazeera (with AFP)",
-          "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "US widens Tesla door handle probe to nearly 3.7 million vehicles",
-      "summary": "The US auto safety regulator expanded its investigation Monday from 174,000 Model Y cars to the Model S, 3, X, Y and Cybertruck. It is concerned that the electronic handles can fail when the 12-volt battery loses power, trapping people inside. Of 34 complaints, 29 involved someone reportedly trapped, and one an injury. Tesla said it will add warning labels and a software update that lowers the windows after a crash.",
-      "why": "It now covers almost every Tesla in the country, and China has already recalled 2.9 million Teslas in a similar action.",
+      "title": "Snap will pay up to $500 million and limit teen use",
+      "summary": "Snapchat's parent company settled with 33 US states, four territories and Washington, DC, over claims that it was designed to keep young users hooked and misled the public about safety. It will pay $350 million, rising to $500 million if more states join, and admitted no wrongdoing. Users aged 13 to 17 will get default daily time limits, restricted night access and fewer notifications during school hours.",
+      "why": "Together with Meta's much larger settlement, worth up to $18 billion, it is changing how teen accounts work across major US apps.",
       "category": "Tech & AI",
       "region": "US",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country"
+          "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "Spain's right is two weeks from taking power",
-      "summary": "Conservative leader Alberto Núñez Feijóo faces a vote to become prime minister on January 13, with an expected 186 votes when he needs 176. He depends on the far-right party Vox, which has not decided whether to join the cabinet; if it does, it would be the first far-right party in Spain's national government since the return to democracy in the 1970s."
+      "title": "Democrats take over Congress on Sunday",
+      "summary": "The new Congress convenes January 3 with Democrats holding 260 of 435 House seats and a 56-seat Senate majority, counting two allied independents. Hakeem Jeffries is his party's nominee for House speaker, and Trump will face a Congress run entirely by the other party."
     },
     {
-      "title": "Europe's teen social media bans start to take effect",
-      "summary": "Greece bars children under 15 from platforms such as Instagram and TikTok starting January 1, and adults there may be asked to prove their age too. Britain plans to begin its under-16 ban in May 2027, while France's under-15 version was struck down by its Constitutional Council in August."
+      "title": "Wall Street is ending a weak year",
+      "summary": "The S&P 500 closed Wednesday up about 7% for 2026 but heading for a fourth straight monthly loss, and Nvidia is down about 27% for the year. The Federal Reserve has raised rates twice this year, the 10-year Treasury yield is about 5.07%, and traders see an 85% chance of another increase in January."
     },
     {
-      "title": "China now controls exports of advanced robots",
-      "summary": "Since December 29, companies need a license to export four-legged and other legged robots from China that pass certain weight, speed or range limits. Most two-legged robots are exempt, but the software and know-how behind all legged robots are covered."
+      "title": "Minimum wages rise in 16 states on January 1",
+      "summary": "Michigan has the largest increase, from $13.73 to $15 an hour, while California goes to $17.40 and Washington to $17.73. The federal standard deduction for 2027 income also rises, to $16,600 for single filers and $33,200 for married couples filing jointly."
+    },
+    {
+      "title": "Americans will soon need online approval to visit Europe",
+      "summary": "The EU now plans to launch its ETIAS travel authorization in the second quarter of 2027, after missing a late-2026 target. It will cost 20 euros, last up to three years, and apply to visitors who don't need a visa, including Americans."
     }
   ],
   "glossary": [
     {
-      "term": "Investiture vote",
-      "meaning": "The vote in Spain's parliament that makes a candidate prime minister, needing 176 of 350 votes in the first round or simply more yes than no votes in a second round 48 hours later."
+      "term": "Model weights",
+      "meaning": "The learned numbers inside an AI model; anyone who has them can run a copy without the maker's safeguards."
     },
     {
-      "term": "World Weather Attribution",
-      "meaning": "A group of scientists that studies how much climate change affected the strength or likelihood of specific weather disasters."
+      "term": "ETIAS",
+      "meaning": "The European Travel Information and Authorisation System, an online pre-travel approval for visa-exempt visitors to most of Europe."
     },
     {
-      "term": "Jalapeño",
-      "meaning": "OpenAI's first custom chip, designed with Broadcom and unveiled in June 2026, built to run AI models rather than train them."
+      "term": "TPLF",
+      "meaning": "The Tigray People's Liberation Front, the party that fought Ethiopia's government in the 2020-22 Tigray war and which Ethiopia now says has forces in Sudan."
     }
   ]
 }

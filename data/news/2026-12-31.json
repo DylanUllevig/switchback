@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-31T05:41:21-06:00",
+  "lede": "The year ends with Trump weighing new strikes on Iran as tankers hit mines near Hormuz, a New Year truce starting in Ukraine, and a US ban on top AI chip sales to China about to become law.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Trump weighs new strikes on Iran as more tankers hit mines",
+      "summary": "President Trump was due to meet his national security team at Mar-a-Lago on Wednesday to weigh resuming major combat operations against Iran in the coming days, Axios reported. One US official said he had not decided, and the New York Times said he has considered and backed away from strikes several times this year. Iran's military said seven oil tankers hit naval mines overnight near the Strait of Hormuz, making 13 in two days. Brent crude jumped more than 5% on Thursday to about $89 a barrel.",
+      "why": "Renewed US strikes could bring heavier Iranian attacks on shipping in a strait that carried about a fifth of the world's oil before the war.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/oil-prices-jump-4-5-074719471.html"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Ukraine's New Year truce begins as the two sides swap 1,400 prisoners",
+      "summary": "A 48-hour ceasefire began at midnight Moscow time on Thursday. Russia accused Ukraine of 420 violations but said firing along the front had eased overall; Ukraine had not immediately responded. Each side handed over 350 prisoners on Wednesday and 350 more on Thursday. Just before the truce, a Ukrainian drone attack killed 19 people in Lgov, in Russia's Kursk region, according to the regional governor.",
+      "why": "The Kremlin says new US-brokered peace talks could start in January, though neither side has moved on the main dispute over the Donbas region.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "Reuters via Yahoo News",
+          "url": "https://ca.news.yahoo.com/russia-accuses-ukraine-violating-truce-103438210.html"
+        },
+        {
+          "name": "AP via Yahoo News",
+          "url": "https://ca.news.yahoo.com/russia-ukraine-enter-2-day-100307331.html"
+        },
+        {
+          "name": "Al Jazeera (with Reuters)",
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "US ban on top AI chip sales to China is about to become law",
+      "summary": "The Export Controls Modernization Act becomes law at the start of January without Trump's signature; reports differ on whether the date is January 1 or 2. It stops licenses for the most advanced AI chips to China and several other countries, while older chips such as Nvidia's H200 can still be sold. Chinese government advisers told Bloomberg that Beijing will probably answer with small steps first and hold back harsher ones.",
+      "why": "China's official line is still \"resolute countermeasures,\" and it controls much of the world's supply of rare earths.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/bill-barring-advanced-ai-chip-214000690.html"
+        },
+        {
+          "name": "The Next Web (citing Bloomberg)",
+          "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan"
+        },
+        {
+          "name": "The Storm Media",
+          "url": "https://world.storm.mg/articles/1196227"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Ethiopia says Sudanese shelling killed scores of civilians",
+      "summary": "Ethiopia's foreign ministry said late Wednesday that Sudan's army killed \"scores of civilians\" in shelling and drone strikes on the Metema border district on Sunday. Sudan called the claim baseless and asked the UN for a fact-finding mission and a demilitarized buffer zone. Across the border in Gadarif, a drone strike on a hotel killed Al Jazeera cameraman Eltayib Hassan; no one has been confirmed as responsible.",
+      "why": "Ethiopia now also accuses Eritrea of sending troops into Sudan, which would pull a third country into the conflict.",
+      "category": "Conflict",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "Reuters via Arab News",
+          "url": "https://www.arabnews.com/middle-east/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town-3018393"
+        },
+        {
+          "name": "Reuters via Cyprus Mail",
+          "url": "https://cyprus-mail.com/2026/12/31/ethiopia-says-sudan-shelling-killed-scores-of-civilians-in-border-town"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Cuba denies it is negotiating with the US",
+      "summary": "Deputy Foreign Minister Carlos Fernández de Cossío said Wednesday that there is \"no negotiation or structured dialogue\" with Washington, only ordinary communication. Trump had said a day earlier that Secretary of State Marco Rubio was having \"extremely good talks\" with Cuban officials. A UN committee asked Cuba to take urgent steps to locate opposition leader Manuel Cuesta Morúa, who was taken from his home hours after Monday's US strike on Havana's port.",
+      "why": "The two governments disagree on whether talks even exist, and rights groups report growing repression on the island since the strike.",
+      "category": "Politics",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "ANI via Business Standard",
+          "url": "https://www.business-standard.com/world-news/cuba-denies-talks-with-us-contradicts-trump-s-claims-of-ongoing-dialogue-126123100068_1.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Hacker copies code for two of Google's Gemini AI models",
+      "summary": "Google said an attacker used a compromised employee credential to enter a cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. It found no sign that customer or training data was accessed. Google has not said whether the model weights, the part needed to run a copy, were also taken.",
+      "why": "Google's own safety report says Carbon could help people develop a biological weapon or launch major cyberattacks if its outside safety filters were removed.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Xi's New Year speech calls for reunification after Trump's Taiwan remark",
+      "summary": "In his New Year message, Chinese President Xi Jinping said he hoped more people in Taiwan would support \"the great cause of our motherland's reunification.\" The speech came days after Trump, arguing against the chip law, wrote that most chips are made in \"China (Taiwan!)\" and told lawmakers that Taiwan is part of China. Taiwan's government rejected that, and Beijing called hopes of independence with outside help \"wishful thinking.\"",
+      "why": "The US has long avoided taking a position on who owns Taiwan, so a change in wording from the president matters to everyone in the region.",
+      "category": "Politics",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Dot Dot News (full text)",
+          "url": "https://english.dotdotnews.com/a/202612/31/AP6b363b22e4b0769bc1d21971.html"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
+        },
+        {
+          "name": "Newsweek via AOL",
+          "url": "https://www.aol.co.uk/articles/china-uses-trump-taiwan-issue-123024000.html"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Ebola cases in Congo pass 14,000",
+      "summary": "Congolese health authorities have confirmed more than 14,000 cases and 7,184 deaths since the outbreak began in April, the UN said Wednesday. The latest daily report listed 55 new cases, all in Ituri and North Kivu provinces, and 43 deaths, 28 of them outside treatment centers. Four other provinces have gone 42 days without a case, the threshold for being declared Ebola-free.",
+      "why": "The outbreak is shrinking geographically but still spreading in two conflict zones, where fighting and mistrust keep health teams away.",
+      "category": "Health",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169090"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Israel strikes northern Lebanon for the first time since June truce",
+      "summary": "An Israeli drone fired three missiles at a Syrian-registered bus in Tripoli, Lebanon's second-largest city, on Wednesday. They missed, and no one was hurt. Israel said the bus carried weapons for Hezbollah, which denied it; the Lebanese army said a first inspection found none.",
+      "why": "It extends an escalation that began when Israel killed Hezbollah's top commander last week, and puts more strain on the US-brokered ceasefire.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Snap will pay up to $500 million and limit teen use",
+      "summary": "Snapchat's parent company settled with 33 US states, four territories and Washington, DC, over claims that it was designed to keep young users hooked and misled the public about safety. It will pay $350 million, rising to $500 million if more states join, and admitted no wrongdoing. Users aged 13 to 17 will get default daily time limits, restricted night access and fewer notifications during school hours.",
+      "why": "Together with Meta's much larger settlement, worth up to $18 billion, it is changing how teen accounts work across major US apps.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "Democrats take over Congress on Sunday",
+      "summary": "The new Congress convenes January 3 with Democrats holding 260 of 435 House seats and a 56-seat Senate majority, counting two allied independents. Hakeem Jeffries is his party's nominee for House speaker, and Trump will face a Congress run entirely by the other party."
+    },
+    {
+      "title": "Wall Street is ending a weak year",
+      "summary": "The S&P 500 closed Wednesday up about 7% for 2026 but heading for a fourth straight monthly loss, and Nvidia is down about 27% for the year. The Federal Reserve has raised rates twice this year, the 10-year Treasury yield is about 5.07%, and traders see an 85% chance of another increase in January."
+    },
+    {
+      "title": "Minimum wages rise in 16 states on January 1",
+      "summary": "Michigan has the largest increase, from $13.73 to $15 an hour, while California goes to $17.40 and Washington to $17.73. The federal standard deduction for 2027 income also rises, to $16,600 for single filers and $33,200 for married couples filing jointly."
+    },
+    {
+      "title": "Americans will soon need online approval to visit Europe",
+      "summary": "The EU now plans to launch its ETIAS travel authorization in the second quarter of 2027, after missing a late-2026 target. It will cost 20 euros, last up to three years, and apply to visitors who don't need a visa, including Americans."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Model weights",
+      "meaning": "The learned numbers inside an AI model; anyone who has them can run a copy without the maker's safeguards."
+    },
+    {
+      "term": "ETIAS",
+      "meaning": "The European Travel Information and Authorisation System, an online pre-travel approval for visa-exempt visitors to most of Europe."
+    },
+    {
+      "term": "TPLF",
+      "meaning": "The Tigray People's Liberation Front, the party that fought Ethiopia's government in the 2020-22 Tigray war and which Ethiopia now says has forces in Sudan."
+    }
+  ]
+}
