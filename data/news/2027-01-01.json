@@ -1,0 +1,247 @@
+{
+  "date": "2027-01-01",
+  "generated": "2027-01-01T05:41:23-06:00",
+  "lede": "2027 opens with Trump saying no strike on Iran is imminent, Russia and Ukraine trading blame over a shaky truce, and new US trade barriers against both Canada and China.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "Trump says nothing is imminent on Iran as Tehran plans regional talks",
+      "summary": "President Trump said Thursday there was \"nothing imminent\" planned against Iran, a day after his security team met at Mar-a-Lago to discuss new strikes, but he did not rule them out. Foreign Minister Abbas Araqchi said Iran was \"ready for war, more ready than any time before.\" Iran expects the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan in Tehran for talks that Axios says are set for Sunday. Iran's military said nine tankers caught fire after hitting mines near Hormuz on Thursday, which Reuters could not verify.",
+      "why": "The talks offer a possible way out of a 10-month war that has choked Gulf oil exports and pushed up prices worldwide.",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Reuters via GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/"
+        },
+        {
+          "name": "Reuters via West Hawaii Today",
+          "url": "https://www.westhawaiitoday.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Ukraine says six killed since New Year truce began",
+      "summary": "Ukraine's General Staff said Russian attacks have killed six people and wounded 15 since the US-brokered ceasefire started on Thursday. It counted more than 5,700 Russian violations, mostly by drones along the front, while Russia accused Ukraine of more than 4,000. The truce runs until midnight Moscow time on January 2, and another is set for January 6 to 8, for Orthodox Christmas.",
+      "why": "Both sides resumed attacks when a similar Christmas truce expired, so these pauses have not yet shown they can lead to a lasting ceasefire.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "AP via WSLS",
+          "url": "https://www.wsls.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Trump raises tariff on Canadian cars and parts to 35%",
+      "summary": "Trump ordered the US tariff on Canadian passenger vehicles and core auto parts raised from 25% to 35%. It starts within a week of a Federal Register notice that has no announced date. Vehicles and parts that qualify under the US-Mexico-Canada trade pact pay it only on their non-US content. Prime Minister Mark Carney called it \"entirely unjustified\" and said Canada will respond if it takes effect.",
+      "why": "Auto production is tightly linked across the border, and the US already says it does not want to renew the three-country trade pact in its current form.",
+      "category": "Economy",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+        },
+        {
+          "name": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
+        },
+        {
+          "name": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/will-canada-retaliate-trump-35-percent-car-tariff-carney-response-what-next"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "US bans Chinese cars for 15 years as AI chip law arrives",
+      "summary": "Trump signed the Connected Vehicle Security Act on Wednesday. It bars the import, manufacture and sale of vehicles linked to China, Russia, Iran or North Korea, along with some car software and hardware, for at least 15 years. China said it \"firmly opposes\" the move. A separate law blocking sales of the most advanced AI chips to China is also taking effect without Trump's signature; reports still differ on whether the date is January 1 or 2.",
+      "why": "The two laws write the US-China technology split into statute, which is much harder to trade away in negotiations than a president's order.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+        },
+        {
+          "name": "CNN",
+          "url": "https://edition.cnn.com/2026/12/31/business/trump-china-car-ban-hnk"
+        },
+        {
+          "name": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Avalanche buries village in Indian Kashmir, killing at least 42",
+      "summary": "An avalanche hit a remote village in the Gurez Valley, near the border with Pakistan, late Sunday and cut it off so completely that authorities learned of it only days later. The death toll reached 42 on Friday, with searchers still looking for the missing. Officials had earlier feared at least 65 dead. The Indian army said 107 people had been rescued.",
+      "why": "The region is in its worst winter storm in more than 50 years, and forecasters expect more rain and snow next week.",
+      "category": "Climate",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Greater Kashmir",
+          "url": "https://www.greaterkashmir.com/jammu-kashmir/gurez-avalanche-death-toll-rises-to-42-cm-omar-to-survey-affected-area-12975500"
+        },
+        {
+          "name": "AFP via Yahoo News",
+          "url": "https://www.yahoo.com/news/weather-news/articles/indian-kashmir-avalanche-toll-30-050740594.html"
+        },
+        {
+          "name": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/world/5359157-trump-says-he-was-briefed-israeli-intelligence-cuban-drones-could-target-florida"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Stocks end 2026 on a slide as oil, copper and bond yields jump",
+      "summary": "The S&P 500 fell 0.9% on Thursday, its fourth straight daily loss, and finished 2026 up 6.1%. Oil rose more than 5% on reports that Trump was weighing strikes on Iran, and the 10-year Treasury yield climbed to 5.21%. US copper futures jumped about 10% after Trump announced a 15% tariff on refined copper starting January 1, rising to 30% in 2028.",
+      "why": "Higher yields feed into mortgages and other loans, and costlier oil and copper make it harder for the Federal Reserve to stop raising rates.",
+      "category": "Economy",
+      "region": "US",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "name": "Latin Times",
+          "url": "https://www.latintimes.com/us-refined-copper-tariff-chile-2027-603774"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "US tells Americans to consider leaving Cuba",
+      "summary": "The US Embassy in Havana advised Americans to consider leaving, and the State Department issued a rare security alert for the whole Caribbean. Trump confirmed he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate. Two sources told Reuters that US intelligence has not corroborated that report. Iran, the alleged supplier of the drones, called the claim an \"absolute lie.\"",
+      "why": "The drone threat is the main US justification for Monday's strike on Havana, and House Democrats plan a war powers resolution when they take over next week.",
+      "category": "Politics",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803"
+        },
+        {
+          "name": "Reuters via The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/news/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-4373331"
+        },
+        {
+          "name": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/world/5359157-trump-says-he-was-briefed-israeli-intelligence-cuban-drones-could-target-florida"
+        },
+        {
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/us-tells-americans-consider-leaving-cuba-embassy-alert/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "UN peacekeepers begin leaving Lebanon after nearly 50 years",
+      "summary": "The mandate of the UN force in southern Lebanon, UNIFIL, ended Thursday, and its withdrawal starts on New Year's Day. It has a year to wind down. The force reported 17 Israeli airstrikes in southern Lebanon on Tuesday alone. The Security Council has until the end of March to agree on what security arrangements should follow.",
+      "why": "The main neutral observers on the Israel-Lebanon border are leaving while Israel and Hezbollah are still fighting.",
+      "category": "World",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169098"
+        },
+        {
+          "name": "AP via Audacy",
+          "url": "https://www.audacy.com/newsradiowrva/news/world/mideast-iran-yemen-saudi-december-31-2026-a1b7ead821411f0d34101360d4d8e21c"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "UN condemns massacre at a chapel in northern Mozambique",
+      "summary": "Suspected jihadists raided a Catholic chapel in Niassa province on December 20 and seized 50 men, according to the regional bishop, who said 34 were later found beheaded. Police put the number still missing at 16. A UN spokesperson called the attack \"particularly gruesome\" and said more than 5,900 people have fled their homes across six districts.",
+      "why": "It shows the Islamic State-linked insurgency, long centered on gas-rich Cabo Delgado province, hitting hard in neighboring Niassa.",
+      "category": "Conflict",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169098"
+        },
+        {
+          "name": "AOL",
+          "url": "https://www.aol.com/articles/mozambique-government-responds-beheadings-34-130917000.html"
+        },
+        {
+          "name": "Daily News Egypt",
+          "url": "https://africa.dailynewsegypt.com/niassa-church-attack-death-toll/"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Anthropic says it blocked hackers around the time Google was breached",
+      "summary": "Anthropic, maker of the Claude AI models, confirmed it stopped break-in attempts similar to the one in which an attacker copied code from two Google Gemini models on December 24 and 25. A person familiar with the matter told Reuters there was no sign anything was taken. French AI company Mistral also reported a security incident in its testing environments. Reuters could not confirm whether the same attacker was behind the Google and Anthropic attempts.",
+      "why": "Anthropic's CEO says AI companies need far stronger security even if it slows development, because stolen models could be misused without safeguards.",
+      "category": "Tech & AI",
+      "region": "Global",
+      "sources": [
+        {
+          "name": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "Medicaid work rules are now in force",
+      "summary": "From January 1, many adults aged 19 to 64 on expanded Medicaid must show 80 hours a month of work, school, training or volunteering, or earn at least $580 a month, unless they are exempt. Federal officials can grant states extra time, and the health research group KFF projects 5.3 million more uninsured people by 2034."
+    },
+    {
+      "title": "2027 could be the hottest year yet",
+      "summary": "Forecasts made in November had 2026 finishing first or second among the warmest years on record, and the EU's Copernicus service put the odds of it passing 1.5°C above pre-industrial levels at over 99%. A very strong El Niño was expected to peak around December, so much of its warming should show up in 2027; final 2026 figures are still to come."
+    },
+    {
+      "title": "The US has banned betting on war and death",
+      "summary": "Trump signed the Death Bets Act on Monday, barring US-regulated platforms from taking bets on war, terrorism, assassinations and deaths. It does not cover Polymarket's international site, where 61 new accounts made about $143,000 betting on the Cuba strike."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "UNIFIL",
+      "meaning": "The United Nations Interim Force in Lebanon, the peacekeeping mission that has watched the border with Israel since 1978."
+    },
+    {
+      "term": "USMCA",
+      "meaning": "The US-Mexico-Canada Agreement, the trade pact that replaced NAFTA in 2020 and lets qualifying goods avoid many tariffs."
+    },
+    {
+      "term": "Prediction market",
+      "meaning": "A site such as Polymarket where people bet money on whether real-world events will happen."
+    }
+  ]
+}
