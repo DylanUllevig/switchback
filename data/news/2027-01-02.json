@@ -1,0 +1,235 @@
+{
+  "date": "2027-01-02",
+  "generated": "2027-01-02T05:42:00-06:00",
+  "lede": "The US and Israel have resumed full-scale strikes on Iran, leaving its supreme leader's fate unknown and Gulf energy shipping in danger a day before Democrats take over Congress.",
+  "items": [
+    {
+      "rank": 1,
+      "title": "US and Israel restart the war on Iran and target its supreme leader",
+      "summary": "The US and Israel launched a major new wave of strikes late Friday that Iran's Red Crescent says hit at least 27 of 31 provinces. Supreme Leader Mojtaba Khamenei was a target. Axios reports that Israel believes he was killed, other reports say Iran's foreign minister has told regional leaders he survived, and nothing has been confirmed. Iran did confirm the deaths of Saeed Jalili, a senior adviser and former nuclear negotiator, and diplomat Ali Bagheri Kani. At least 37 people were reported killed in Iran by Saturday morning.",
+      "why": "It ends months of stop-start diplomacy, and Trump told the New York Times \"We're not looking for a deal.\"",
+      "category": "Conflict",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/israel-tells-us-it-believes-iranian-leader-mojtaba-khamenei-killed-in-airstrike-report-1.500803083"
+        },
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/khamenei-alive-irans-araghchi-tells-regional-leaders-after-us-israeli-strikes-report-3235748"
+        },
+        {
+          "name": "AFP via The Journal",
+          "url": "https://www.thejournal.ie/us-israel-launch-wave-of-new-strikes-on-iran-7272587-Jan2027/"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Iran fires on Gulf states and orders oil tankers to stay away",
+      "summary": "Iran launched missiles and drones at Israel and at Gulf states that host US forces. Falling debris killed three people in Kuwait and one in the UAE, and the US embassy in Riyadh was hit. Iran's Revolutionary Guards banned oil tankers from docking at Gulf terminals from Saturday evening, and Qatar suspended operations at two ports, including Ras Laffan, its main gas export hub. Brent crude settled at $90.33 on Thursday, and regular futures trading has not reopened since the strikes began.",
+      "why": "The Gulf supplies much of the world's oil and gas, so fuel prices could jump when markets reopen on Sunday.",
+      "category": "Economy",
+      "region": "Middle East",
+      "sources": [
+        {
+          "name": "IntelliNews",
+          "url": "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+        },
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/liveblog/202701023937"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Strikes set up a clash with the new Democratic Congress",
+      "summary": "Democrats take control of both chambers of Congress on Sunday and say they will try to stop the war. Incoming House Speaker Hakeem Jeffries promised binding legislation next week, and incoming Senate Majority Leader Chuck Schumer called the war \"disastrous.\" A senior US official said eight top congressional leaders were told before the strikes, but Senator Chris Coons said Trump did not consult Congress. Representative Ro Khanna plans to introduce articles of impeachment on Sunday.",
+      "why": "Congress will test how far it can limit a president who has struck both Cuba and Iran within a week.",
+      "category": "Politics",
+      "region": "US",
+      "sources": [
+        {
+          "name": "AFP via Kuwait Times",
+          "url": "https://kuwaittimes.com/article/56543/world/trumps-iran-strikes-set-up-clash-with-democratic-congress/"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Ukraine's New Year truce ends, and Russian attacks resume within hours",
+      "summary": "The 48-hour truce expired late Friday. Ukraine says Russian violations killed 16 civilians and wounded 44, and it counted 9,775 breaches; Russia accused Ukraine of 4,007. Ukraine's air force said Russia then attacked overnight with guided missiles and 107 drones, 92 of which were stopped. A third truce is planned for January 6 to 8, Orthodox Christmas.",
+      "why": "A Kremlin aide says new US-brokered talks could come as early as January, though a US official said nothing is confirmed.",
+      "category": "Conflict",
+      "region": "Europe",
+      "sources": [
+        {
+          "name": "AFP via The Journal",
+          "url": "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94360"
+        },
+        {
+          "name": "The Nation (Pakistan)",
+          "url": "https://www.nation.com.pk/02-Jan-2027/russia-ukraine-accuse-thousands-new-year-truce-violations"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Congo and rebels pause fighting for a month as Ebola spreads",
+      "summary": "Congo's government and the rebel Front for the Refoundation of the Nation, which took over from the M23 coalition in October, agreed on Thursday to a one-month humanitarian pause that can be renewed. Qatar, the US and the African Union helped broker it. Congolese health authorities have recorded more than 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces.",
+      "why": "Fighting has kept health teams from reaching patients in what is already the second-deadliest Ebola outbreak on record.",
+      "category": "Health",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "UN News via Eurasia Review",
+          "url": "https://www.eurasiareview.com/02012027-dr-congo-un-chief-urges-all-sides-to-honor-one-month-humanitarian-pause/"
+        },
+        {
+          "name": "The Independent via Newswav",
+          "url": "https://newswav.com/article/dr-congo-s-ebola-outbreak-could-become-the-deadliest-ever-in-2027-A2701_F5ROQQ"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Ethiopian border town empties as Sudan's war spills over",
+      "summary": "Residents say Metema, an Ethiopian border town with an official population of 178,000, is completely deserted after days of bombardment. Ethiopia blames Sudan's army, which denies it and says rebel RSF fighters are attacking from Ethiopian soil. In the Sudanese city of Gadarif, drones struck a hotel, killing three people, including an Al Jazeera journalist. The UN says more than 150,000 people fled Gadarif state in December.",
+      "why": "Each government accuses the other of backing its enemies, which raises the risk of a direct war between two of Africa's largest countries.",
+      "category": "Conflict",
+      "region": "Africa",
+      "sources": [
+        {
+          "name": "AFP via The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/news/ethiopians-flee-border-town-after-sudan-bombardments-4375571"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Incoming House speaker calls for a pause on advanced AI",
+      "summary": "Hakeem Jeffries told the Financial Times that development of the most advanced AI models should pause \"until we can center the safety of the American people and humanity.\" Politico called him the highest-ranking US official to urge slowing the technology. Democratic leaders have asked the CEOs of Anthropic, OpenAI, SpaceX, Meta and Google to testify at a possible February hearing.",
+      "why": "AI regulation is moving to the center of US politics, although Trump has rejected substantive rules.",
+      "category": "Tech & AI",
+      "region": "US",
+      "sources": [
+        {
+          "name": "Politico via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/jeffries-calls-slow-down-ai-181226061.html"
+        },
+        {
+          "name": "Bloomberg via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2027/jan/01/top-democrat-jeffries-calls-for-ai-development-pau/"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "China publishes its full draft AI law",
+      "summary": "The 81-article draft, released for public comment until January 29, requires AI to stay under human control. Providers of \"critical AI\" would need pre-launch testing and emergency shutdown systems. Companies could be fined up to 10 million yuan (about $1.5 million), and officials could order dangerous systems destroyed. The draft also lets Beijing act against countries that put discriminatory limits on Chinese AI.",
+      "why": "It would be China's first comprehensive AI law, and it comes as the US cuts off sales of its most advanced AI chips.",
+      "category": "Tech & AI",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "Inside AI",
+          "url": "https://insideai.news/news/ai-policy-and-regulation/china-draft-ai-law/18049/"
+        },
+        {
+          "name": "Ministry of Cyber Affairs",
+          "url": "https://ministryofcyberaffairs.com/news/china-draft-ai-law-sets-security-duties-critical-ai-rules-and-fines-up-to-1-49-million-comments-open-until-29-january-2027-6b03d8e9-a86e-4296-9646-cd552166e858"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Kashmir avalanche toll climbs to 72",
+      "summary": "Police say avalanches in Indian-controlled Kashmir have killed at least 72 people, up from 42 reported on Friday. The worst hit the village of G G Sheikh in the Gurez Valley last Sunday, killing 49, with at least six still missing. Rescuers were not alerted for four days, until survivors reached an area with cellphone coverage.",
+      "why": "The delay shows how exposed remote mountain communities are when heavy snow cuts roads and phone service.",
+      "category": "Climate",
+      "region": "Asia-Pacific",
+      "sources": [
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/International/wireStory/kashmir-avalanches-death-toll-rises-72-missing-139310236"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Colombian airstrike kills 31 as a bomb hits an army base",
+      "summary": "President Abelardo de la Espriella said a military strike in the northern region of La Guajira killed at least 31 people, and that it targeted a drug trafficking group, the Conquistadores de la Sierra Nevada. The same day, a vehicle bomb outside an army base in Pamplona killed a 10-year-old girl and an elderly woman and injured six.",
+      "why": "Since taking office in August, De la Espriella has ended talks with armed groups and ordered 16 such strikes, with strong backing from Trump.",
+      "category": "Conflict",
+      "region": "Americas",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31"
+        },
+        {
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-january-2-2027/"
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "title": "Europe has cut off Russian liquefied gas",
+      "summary": "An EU ban on Russian liquefied natural gas, including long-term contracts, took effect on January 1, and pipeline gas is due to follow by autumn. Russia's share of EU gas imports had already fallen from 45% in 2021 to 13% in 2026."
+    },
+    {
+      "title": "Common encryption is being retired early",
+      "summary": "US security agencies said on December 30 that mathematical discoveries by AI labs have raised concerns about some widely used encryption, and told organizations to stop using the weakest types immediately. Certain uses of two very common ones, P-256 and Ed25519, will be disallowed under US federal standards after 2027."
+    },
+    {
+      "title": "State AI laws are now in force",
+      "summary": "Since January 1, New York requires the largest AI developers to report critical safety incidents within 72 hours. Colorado now requires companies that use AI in major decisions about people to tell them, explain bad outcomes and offer a human review."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Mojtaba Khamenei",
+      "meaning": "Iran's supreme leader since March 2026, when he succeeded his father, Ali Khamenei, who was killed in the war's opening strikes; he has not been seen in public since."
+    },
+    {
+      "term": "Ras Laffan",
+      "meaning": "The Qatari port and industrial complex that handles the country's liquefied natural gas exports."
+    },
+    {
+      "term": "Post-quantum cryptography",
+      "meaning": "Newer encryption designed to withstand attacks from future quantum computers."
+    }
+  ]
+}

@@ -1,247 +1,235 @@
 {
-  "date": "2027-01-01",
-  "generated": "2027-01-01T05:41:23-06:00",
-  "lede": "2027 opens with Trump saying no strike on Iran is imminent, Russia and Ukraine trading blame over a shaky truce, and new US trade barriers against both Canada and China.",
+  "date": "2027-01-02",
+  "generated": "2027-01-02T05:42:00-06:00",
+  "lede": "The US and Israel have resumed full-scale strikes on Iran, leaving its supreme leader's fate unknown and Gulf energy shipping in danger a day before Democrats take over Congress.",
   "items": [
     {
       "rank": 1,
-      "title": "Trump says nothing is imminent on Iran as Tehran plans regional talks",
-      "summary": "President Trump said Thursday there was \"nothing imminent\" planned against Iran, a day after his security team met at Mar-a-Lago to discuss new strikes, but he did not rule them out. Foreign Minister Abbas Araqchi said Iran was \"ready for war, more ready than any time before.\" Iran expects the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan in Tehran for talks that Axios says are set for Sunday. Iran's military said nine tankers caught fire after hitting mines near Hormuz on Thursday, which Reuters could not verify.",
-      "why": "The talks offer a possible way out of a 10-month war that has choked Gulf oil exports and pushed up prices worldwide.",
+      "title": "US and Israel restart the war on Iran and target its supreme leader",
+      "summary": "The US and Israel launched a major new wave of strikes late Friday that Iran's Red Crescent says hit at least 27 of 31 provinces. Supreme Leader Mojtaba Khamenei was a target. Axios reports that Israel believes he was killed, other reports say Iran's foreign minister has told regional leaders he survived, and nothing has been confirmed. Iran did confirm the deaths of Saeed Jalili, a senior adviser and former nuclear negotiator, and diplomat Ali Bagheri Kani. At least 37 people were reported killed in Iran by Saturday morning.",
+      "why": "It ends months of stop-start diplomacy, and Trump told the New York Times \"We're not looking for a deal.\"",
       "category": "Conflict",
       "region": "Middle East",
       "sources": [
         {
-          "name": "Reuters via GMA News",
-          "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/"
-        },
-        {
-          "name": "Reuters via West Hawaii Today",
-          "url": "https://www.westhawaiitoday.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/"
-        },
-        {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+          "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/israel-tells-us-it-believes-iranian-leader-mojtaba-khamenei-killed-in-airstrike-report-1.500803083"
+        },
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/region/khamenei-alive-irans-araghchi-tells-regional-leaders-after-us-israeli-strikes-report-3235748"
+        },
+        {
+          "name": "AFP via The Journal",
+          "url": "https://www.thejournal.ie/us-israel-launch-wave-of-new-strikes-on-iran-7272587-Jan2027/"
         }
       ]
     },
     {
       "rank": 2,
-      "title": "Ukraine says six killed since New Year truce began",
-      "summary": "Ukraine's General Staff said Russian attacks have killed six people and wounded 15 since the US-brokered ceasefire started on Thursday. It counted more than 5,700 Russian violations, mostly by drones along the front, while Russia accused Ukraine of more than 4,000. The truce runs until midnight Moscow time on January 2, and another is set for January 6 to 8, for Orthodox Christmas.",
-      "why": "Both sides resumed attacks when a similar Christmas truce expired, so these pauses have not yet shown they can lead to a lasting ceasefire.",
-      "category": "Conflict",
-      "region": "Europe",
+      "title": "Iran fires on Gulf states and orders oil tankers to stay away",
+      "summary": "Iran launched missiles and drones at Israel and at Gulf states that host US forces. Falling debris killed three people in Kuwait and one in the UAE, and the US embassy in Riyadh was hit. Iran's Revolutionary Guards banned oil tankers from docking at Gulf terminals from Saturday evening, and Qatar suspended operations at two ports, including Ras Laffan, its main gas export hub. Brent crude settled at $90.33 on Thursday, and regular futures trading has not reopened since the strikes began.",
+      "why": "The Gulf supplies much of the world's oil and gas, so fuel prices could jump when markets reopen on Sunday.",
+      "category": "Economy",
+      "region": "Middle East",
       "sources": [
         {
-          "name": "AP via WSLS",
-          "url": "https://www.wsls.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/"
+          "name": "IntelliNews",
+          "url": "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/"
         },
         {
           "name": "ABC News (Australia)",
-          "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+        },
+        {
+          "name": "Iran International",
+          "url": "https://www.iranintl.com/en/liveblog/202701023937"
         }
       ]
     },
     {
       "rank": 3,
-      "title": "Trump raises tariff on Canadian cars and parts to 35%",
-      "summary": "Trump ordered the US tariff on Canadian passenger vehicles and core auto parts raised from 25% to 35%. It starts within a week of a Federal Register notice that has no announced date. Vehicles and parts that qualify under the US-Mexico-Canada trade pact pay it only on their non-US content. Prime Minister Mark Carney called it \"entirely unjustified\" and said Canada will respond if it takes effect.",
-      "why": "Auto production is tightly linked across the border, and the US already says it does not want to renew the three-country trade pact in its current form.",
-      "category": "Economy",
-      "region": "Americas",
+      "title": "Strikes set up a clash with the new Democratic Congress",
+      "summary": "Democrats take control of both chambers of Congress on Sunday and say they will try to stop the war. Incoming House Speaker Hakeem Jeffries promised binding legislation next week, and incoming Senate Majority Leader Chuck Schumer called the war \"disastrous.\" A senior US official said eight top congressional leaders were told before the strikes, but Senator Chris Coons said Trump did not consult Congress. Representative Ro Khanna plans to introduce articles of impeachment on Sunday.",
+      "why": "Congress will test how far it can limit a president who has struck both Cuba and Iran within a week.",
+      "category": "Politics",
+      "region": "US",
       "sources": [
         {
-          "name": "White House",
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+          "name": "AFP via Kuwait Times",
+          "url": "https://kuwaittimes.com/article/56543/world/trumps-iran-strikes-set-up-clash-with-democratic-congress/"
         },
         {
-          "name": "BNN Bloomberg",
-          "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
-        },
-        {
-          "name": "Nacionale",
-          "url": "https://www.nacionale.com/en/articles/will-canada-retaliate-trump-35-percent-car-tariff-carney-response-what-next"
+          "name": "Axios",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
         }
       ]
     },
     {
       "rank": 4,
-      "title": "US bans Chinese cars for 15 years as AI chip law arrives",
-      "summary": "Trump signed the Connected Vehicle Security Act on Wednesday. It bars the import, manufacture and sale of vehicles linked to China, Russia, Iran or North Korea, along with some car software and hardware, for at least 15 years. China said it \"firmly opposes\" the move. A separate law blocking sales of the most advanced AI chips to China is also taking effect without Trump's signature; reports still differ on whether the date is January 1 or 2.",
-      "why": "The two laws write the US-China technology split into statute, which is much harder to trade away in negotiations than a president's order.",
-      "category": "Tech & AI",
-      "region": "Global",
+      "title": "Ukraine's New Year truce ends, and Russian attacks resume within hours",
+      "summary": "The 48-hour truce expired late Friday. Ukraine says Russian violations killed 16 civilians and wounded 44, and it counted 9,775 breaches; Russia accused Ukraine of 4,007. Ukraine's air force said Russia then attacked overnight with guided missiles and 107 drones, 92 of which were stopped. A third truce is planned for January 6 to 8, Orthodox Christmas.",
+      "why": "A Kremlin aide says new US-brokered talks could come as early as January, though a US official said nothing is confirmed.",
+      "category": "Conflict",
+      "region": "Europe",
       "sources": [
         {
-          "name": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+          "name": "AFP via The Journal",
+          "url": "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/"
         },
         {
-          "name": "CNN",
-          "url": "https://edition.cnn.com/2026/12/31/business/trump-china-car-ban-hnk"
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94360"
         },
         {
-          "name": "Chip Dispatch",
-          "url": "https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s"
+          "name": "The Nation (Pakistan)",
+          "url": "https://www.nation.com.pk/02-Jan-2027/russia-ukraine-accuse-thousands-new-year-truce-violations"
         }
       ]
     },
     {
       "rank": 5,
-      "title": "Avalanche buries village in Indian Kashmir, killing at least 42",
-      "summary": "An avalanche hit a remote village in the Gurez Valley, near the border with Pakistan, late Sunday and cut it off so completely that authorities learned of it only days later. The death toll reached 42 on Friday, with searchers still looking for the missing. Officials had earlier feared at least 65 dead. The Indian army said 107 people had been rescued.",
-      "why": "The region is in its worst winter storm in more than 50 years, and forecasters expect more rain and snow next week.",
-      "category": "Climate",
-      "region": "Asia-Pacific",
+      "title": "Congo and rebels pause fighting for a month as Ebola spreads",
+      "summary": "Congo's government and the rebel Front for the Refoundation of the Nation, which took over from the M23 coalition in October, agreed on Thursday to a one-month humanitarian pause that can be renewed. Qatar, the US and the African Union helped broker it. Congolese health authorities have recorded more than 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces.",
+      "why": "Fighting has kept health teams from reaching patients in what is already the second-deadliest Ebola outbreak on record.",
+      "category": "Health",
+      "region": "Africa",
       "sources": [
         {
-          "name": "Greater Kashmir",
-          "url": "https://www.greaterkashmir.com/jammu-kashmir/gurez-avalanche-death-toll-rises-to-42-cm-omar-to-survey-affected-area-12975500"
+          "name": "UN News via Eurasia Review",
+          "url": "https://www.eurasiareview.com/02012027-dr-congo-un-chief-urges-all-sides-to-honor-one-month-humanitarian-pause/"
         },
         {
-          "name": "AFP via Yahoo News",
-          "url": "https://www.yahoo.com/news/weather-news/articles/indian-kashmir-avalanche-toll-30-050740594.html"
-        },
-        {
-          "name": "Asharq Al-Awsat",
-          "url": "https://english.aawsat.com/world/5359157-trump-says-he-was-briefed-israeli-intelligence-cuban-drones-could-target-florida"
+          "name": "The Independent via Newswav",
+          "url": "https://newswav.com/article/dr-congo-s-ebola-outbreak-could-become-the-deadliest-ever-in-2027-A2701_F5ROQQ"
         }
       ]
     },
     {
       "rank": 6,
-      "title": "Stocks end 2026 on a slide as oil, copper and bond yields jump",
-      "summary": "The S&P 500 fell 0.9% on Thursday, its fourth straight daily loss, and finished 2026 up 6.1%. Oil rose more than 5% on reports that Trump was weighing strikes on Iran, and the 10-year Treasury yield climbed to 5.21%. US copper futures jumped about 10% after Trump announced a 15% tariff on refined copper starting January 1, rising to 30% in 2028.",
-      "why": "Higher yields feed into mortgages and other loans, and costlier oil and copper make it harder for the Federal Reserve to stop raising rates.",
-      "category": "Economy",
-      "region": "US",
+      "title": "Ethiopian border town empties as Sudan's war spills over",
+      "summary": "Residents say Metema, an Ethiopian border town with an official population of 178,000, is completely deserted after days of bombardment. Ethiopia blames Sudan's army, which denies it and says rebel RSF fighters are attacking from Ethiopian soil. In the Sudanese city of Gadarif, drones struck a hotel, killing three people, including an Al Jazeera journalist. The UN says more than 150,000 people fled Gadarif state in December.",
+      "why": "Each government accuses the other of backing its enemies, which raises the risk of a direct war between two of Africa's largest countries.",
+      "category": "Conflict",
+      "region": "Africa",
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+          "name": "AFP via The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/news/ethiopians-flee-border-town-after-sudan-bombardments-4375571"
         },
         {
-          "name": "StockTitan",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
-        },
-        {
-          "name": "Latin Times",
-          "url": "https://www.latintimes.com/us-refined-copper-tariff-chile-2027-603774"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount"
         }
       ]
     },
     {
       "rank": 7,
-      "title": "US tells Americans to consider leaving Cuba",
-      "summary": "The US Embassy in Havana advised Americans to consider leaving, and the State Department issued a rare security alert for the whole Caribbean. Trump confirmed he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate. Two sources told Reuters that US intelligence has not corroborated that report. Iran, the alleged supplier of the drones, called the claim an \"absolute lie.\"",
-      "why": "The drone threat is the main US justification for Monday's strike on Havana, and House Democrats plan a war powers resolution when they take over next week.",
-      "category": "Politics",
-      "region": "Americas",
+      "title": "Incoming House speaker calls for a pause on advanced AI",
+      "summary": "Hakeem Jeffries told the Financial Times that development of the most advanced AI models should pause \"until we can center the safety of the American people and humanity.\" Politico called him the highest-ranking US official to urge slowing the technology. Democratic leaders have asked the CEOs of Anthropic, OpenAI, SpaceX, Meta and Google to testify at a possible February hearing.",
+      "why": "AI regulation is moving to the center of US politics, although Trump has rejected substantive rules.",
+      "category": "Tech & AI",
+      "region": "US",
       "sources": [
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803"
+          "name": "Politico via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/jeffries-calls-slow-down-ai-181226061.html"
         },
         {
-          "name": "Reuters via The Daily Star",
-          "url": "https://www.thedailystar.net/news/world/news/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-4373331"
-        },
-        {
-          "name": "Asharq Al-Awsat",
-          "url": "https://english.aawsat.com/world/5359157-trump-says-he-was-briefed-israeli-intelligence-cuban-drones-could-target-florida"
-        },
-        {
-          "name": "Rio Times",
-          "url": "https://www.riotimesonline.com/us-tells-americans-consider-leaving-cuba-embassy-alert/"
+          "name": "Bloomberg via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2027/jan/01/top-democrat-jeffries-calls-for-ai-development-pau/"
         }
       ]
     },
     {
       "rank": 8,
-      "title": "UN peacekeepers begin leaving Lebanon after nearly 50 years",
-      "summary": "The mandate of the UN force in southern Lebanon, UNIFIL, ended Thursday, and its withdrawal starts on New Year's Day. It has a year to wind down. The force reported 17 Israeli airstrikes in southern Lebanon on Tuesday alone. The Security Council has until the end of March to agree on what security arrangements should follow.",
-      "why": "The main neutral observers on the Israel-Lebanon border are leaving while Israel and Hezbollah are still fighting.",
-      "category": "World",
-      "region": "Middle East",
+      "title": "China publishes its full draft AI law",
+      "summary": "The 81-article draft, released for public comment until January 29, requires AI to stay under human control. Providers of \"critical AI\" would need pre-launch testing and emergency shutdown systems. Companies could be fined up to 10 million yuan (about $1.5 million), and officials could order dangerous systems destroyed. The draft also lets Beijing act against countries that put discriminatory limits on Chinese AI.",
+      "why": "It would be China's first comprehensive AI law, and it comes as the US cuts off sales of its most advanced AI chips.",
+      "category": "Tech & AI",
+      "region": "Asia-Pacific",
       "sources": [
         {
-          "name": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1169098"
+          "name": "Inside AI",
+          "url": "https://insideai.news/news/ai-policy-and-regulation/china-draft-ai-law/18049/"
         },
         {
-          "name": "AP via Audacy",
-          "url": "https://www.audacy.com/newsradiowrva/news/world/mideast-iran-yemen-saudi-december-31-2026-a1b7ead821411f0d34101360d4d8e21c"
+          "name": "Ministry of Cyber Affairs",
+          "url": "https://ministryofcyberaffairs.com/news/china-draft-ai-law-sets-security-duties-critical-ai-rules-and-fines-up-to-1-49-million-comments-open-until-29-january-2027-6b03d8e9-a86e-4296-9646-cd552166e858"
         }
       ]
     },
     {
       "rank": 9,
-      "title": "UN condemns massacre at a chapel in northern Mozambique",
-      "summary": "Suspected jihadists raided a Catholic chapel in Niassa province on December 20 and seized 50 men, according to the regional bishop, who said 34 were later found beheaded. Police put the number still missing at 16. A UN spokesperson called the attack \"particularly gruesome\" and said more than 5,900 people have fled their homes across six districts.",
-      "why": "It shows the Islamic State-linked insurgency, long centered on gas-rich Cabo Delgado province, hitting hard in neighboring Niassa.",
-      "category": "Conflict",
-      "region": "Africa",
+      "title": "Kashmir avalanche toll climbs to 72",
+      "summary": "Police say avalanches in Indian-controlled Kashmir have killed at least 72 people, up from 42 reported on Friday. The worst hit the village of G G Sheikh in the Gurez Valley last Sunday, killing 49, with at least six still missing. Rescuers were not alerted for four days, until survivors reached an area with cellphone coverage.",
+      "why": "The delay shows how exposed remote mountain communities are when heavy snow cuts roads and phone service.",
+      "category": "Climate",
+      "region": "Asia-Pacific",
       "sources": [
         {
-          "name": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1169098"
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/International/wireStory/kashmir-avalanches-death-toll-rises-72-missing-139310236"
         },
         {
-          "name": "AOL",
-          "url": "https://www.aol.com/articles/mozambique-government-responds-beheadings-34-130917000.html"
-        },
-        {
-          "name": "Daily News Egypt",
-          "url": "https://africa.dailynewsegypt.com/niassa-church-attack-death-toll/"
+          "name": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
         }
       ]
     },
     {
       "rank": 10,
-      "title": "Anthropic says it blocked hackers around the time Google was breached",
-      "summary": "Anthropic, maker of the Claude AI models, confirmed it stopped break-in attempts similar to the one in which an attacker copied code from two Google Gemini models on December 24 and 25. A person familiar with the matter told Reuters there was no sign anything was taken. French AI company Mistral also reported a security incident in its testing environments. Reuters could not confirm whether the same attacker was behind the Google and Anthropic attempts.",
-      "why": "Anthropic's CEO says AI companies need far stronger security even if it slows development, because stolen models could be misused without safeguards.",
-      "category": "Tech & AI",
-      "region": "Global",
+      "title": "Colombian airstrike kills 31 as a bomb hits an army base",
+      "summary": "President Abelardo de la Espriella said a military strike in the northern region of La Guajira killed at least 31 people, and that it targeted a drug trafficking group, the Conquistadores de la Sierra Nevada. The same day, a vehicle bomb outside an army base in Pamplona killed a 10-year-old girl and an elderly woman and injured six.",
+      "why": "Since taking office in August, De la Espriella has ended talks with armed groups and ordered 16 such strikes, with strong backing from Trump.",
+      "category": "Conflict",
+      "region": "Americas",
       "sources": [
         {
-          "name": "Reuters via TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31"
         },
         {
-          "name": "BleepingComputer",
-          "url": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-january-2-2027/"
         }
       ]
     }
   ],
   "shifts": [
     {
-      "title": "Medicaid work rules are now in force",
-      "summary": "From January 1, many adults aged 19 to 64 on expanded Medicaid must show 80 hours a month of work, school, training or volunteering, or earn at least $580 a month, unless they are exempt. Federal officials can grant states extra time, and the health research group KFF projects 5.3 million more uninsured people by 2034."
+      "title": "Europe has cut off Russian liquefied gas",
+      "summary": "An EU ban on Russian liquefied natural gas, including long-term contracts, took effect on January 1, and pipeline gas is due to follow by autumn. Russia's share of EU gas imports had already fallen from 45% in 2021 to 13% in 2026."
     },
     {
-      "title": "2027 could be the hottest year yet",
-      "summary": "Forecasts made in November had 2026 finishing first or second among the warmest years on record, and the EU's Copernicus service put the odds of it passing 1.5°C above pre-industrial levels at over 99%. A very strong El Niño was expected to peak around December, so much of its warming should show up in 2027; final 2026 figures are still to come."
+      "title": "Common encryption is being retired early",
+      "summary": "US security agencies said on December 30 that mathematical discoveries by AI labs have raised concerns about some widely used encryption, and told organizations to stop using the weakest types immediately. Certain uses of two very common ones, P-256 and Ed25519, will be disallowed under US federal standards after 2027."
     },
     {
-      "title": "The US has banned betting on war and death",
-      "summary": "Trump signed the Death Bets Act on Monday, barring US-regulated platforms from taking bets on war, terrorism, assassinations and deaths. It does not cover Polymarket's international site, where 61 new accounts made about $143,000 betting on the Cuba strike."
+      "title": "State AI laws are now in force",
+      "summary": "Since January 1, New York requires the largest AI developers to report critical safety incidents within 72 hours. Colorado now requires companies that use AI in major decisions about people to tell them, explain bad outcomes and offer a human review."
     }
   ],
   "glossary": [
     {
-      "term": "UNIFIL",
-      "meaning": "The United Nations Interim Force in Lebanon, the peacekeeping mission that has watched the border with Israel since 1978."
+      "term": "Mojtaba Khamenei",
+      "meaning": "Iran's supreme leader since March 2026, when he succeeded his father, Ali Khamenei, who was killed in the war's opening strikes; he has not been seen in public since."
     },
     {
-      "term": "USMCA",
-      "meaning": "The US-Mexico-Canada Agreement, the trade pact that replaced NAFTA in 2020 and lets qualifying goods avoid many tariffs."
+      "term": "Ras Laffan",
+      "meaning": "The Qatari port and industrial complex that handles the country's liquefied natural gas exports."
     },
     {
-      "term": "Prediction market",
-      "meaning": "A site such as Polymarket where people bet money on whether real-world events will happen."
+      "term": "Post-quantum cryptography",
+      "meaning": "Newer encryption designed to withstand attacks from future quantum computers."
     }
   ]
 }
